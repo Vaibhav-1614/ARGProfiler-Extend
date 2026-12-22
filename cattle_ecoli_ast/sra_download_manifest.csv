@@ -1,0 +1,3 @@
+genome_id,sra_accession,status,n_fastq,read_count,base_count,fastq_urls,local_dir
+562.5419,SRR2239650,ok,2,1510763,627461372,ftp.sra.ebi.ac.uk/vol1/fastq/SRR223/000/SRR2239650/SRR2239650_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR223/000/SRR2239650/SRR2239650_2.fastq.gz,reads/cattle_ecoli_sra/SRR2239650
+562.5420,SRR2239649,ok,2,1464786,614116796,ftp.sra.ebi.ac.uk/vol1/fastq/SRR223/009/SRR2239649/SRR2239649_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR223/009/SRR2239649/SRR2239649_2.fastq.gz,reads/cattle_ecoli_sra/SRR2239649

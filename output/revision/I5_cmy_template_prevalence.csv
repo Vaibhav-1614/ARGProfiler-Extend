@@ -1,0 +1,5 @@
+template,annotation,reads_76_strain_cohort,reads_all_75,assembly_all_47
+pan_12468_v1.0.1,megares|meg_1974|drugs|betalactams|class_c_betalactamases|cmy,14,14,0
+pan_1927_v1.0.1,amrfinderplus|446899258|wp_000976514.1|ng_048814.1|1|1|blacmy-2|blacmy|class_c_beta-lactamase_cmy-2|card_amr|g,1,1,0
+pan_9467_v1.0.1,megares|meg_1989|drugs|betalactams|class_c_betalactamases|cmy,2,2,15
+pan_87_v1.0.1,amrfinderplus|1028104508|wp_063859829.1|ng_048817.1|1|1|blacmy-22|blacmy|class_c_beta-lactamase_cmy-22|arganno,1,1,0

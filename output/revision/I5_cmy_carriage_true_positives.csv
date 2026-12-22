@@ -1,0 +1,13 @@
+antibiotic,carriage_definition,resistant_strains,resistant_carriers,susceptible_strains,susceptible_carriers,mean_TP_per_repeat,mean_TP_carriers,mean_TP_non_carriers,sensitivity_in_carriers,sensitivity_in_non_carriers,false_positive_rate_in_carriers,false_positive_rate_in_non_carriers
+amoxicillin_clavulanic_acid,top template pan_12468 (>=95% coverage),26,14,47,0,17.9,11.9,6.0,0.85,0.5,,0.07659574468085106
+amoxicillin_clavulanic_acid,any CMY template (>=95% coverage),26,17,47,0,17.9,13.0,4.9,0.7647058823529411,0.5444444444444444,,0.07659574468085106
+amoxicillin_clavulanic_acid,any CMY template reported by KMA (any coverage),26,23,47,0,17.9,16.3,1.6,0.7086956521739131,0.5333333333333333,,0.07659574468085106
+ceftriaxone,top template pan_12468 (>=95% coverage),24,14,51,0,16.3,12.8,3.5,0.9142857142857143,0.35,,0.0392156862745098
+ceftriaxone,any CMY template (>=95% coverage),24,17,51,0,16.3,13.5,2.8,0.7941176470588235,0.4,,0.0392156862745098
+ceftriaxone,any CMY template reported by KMA (any coverage),24,23,51,0,16.3,15.4,0.9,0.6695652173913044,0.9,,0.0392156862745098
+cefoxitin,top template pan_12468 (>=95% coverage),24,14,50,0,15.3,12.8,2.5,0.9142857142857143,0.25,,0.034
+cefoxitin,any CMY template (>=95% coverage),24,17,50,0,15.3,13.7,1.6,0.8058823529411765,0.22857142857142856,,0.034
+cefoxitin,any CMY template reported by KMA (any coverage),24,23,50,0,15.3,15.3,0.0,0.6652173913043479,0.0,,0.034
+ceftiofur,top template pan_12468 (>=95% coverage),23,13,52,0,14.8,11.0,3.8,0.8461538461538461,0.38,,0.05384615384615385
+ceftiofur,any CMY template (>=95% coverage),23,16,52,0,14.8,11.6,3.2,0.725,0.45714285714285713,,0.05384615384615385
+ceftiofur,any CMY template reported by KMA (any coverage),23,22,52,0,14.8,13.9,0.9,0.6318181818181818,0.9,,0.05384615384615385

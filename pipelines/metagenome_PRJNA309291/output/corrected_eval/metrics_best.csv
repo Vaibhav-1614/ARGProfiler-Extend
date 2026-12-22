@@ -1,0 +1,6 @@
+scheme,n,best_model,accuracy_mean,accuracy_sd,macro_f1_mean,roc_auc_mean,auc_ci95,perm_observed_acc,perm_null_mean_acc,perm_pvalue
+Flat labels + engineered,60,Logistic regression,0.504,0.118,0.492,0.505,"[0.21, 0.76]",0.5,0.501,0.5425
+Post-only + engineered,30,Logistic regression,0.432,0.158,0.397,0.39,"[0.00, 0.78]",0.4,0.501,0.8641
+Delta + class-level,30,Logistic regression,0.583,0.185,0.559,0.619,"[0.16, 1.00]",0.633,0.51,0.1658
+Delta + gene-level,30,Logistic regression,0.785,0.157,0.774,0.834,"[0.56, 1.00]",0.7,0.495,0.022
+Combined class+gene delta,30,Logistic regression,0.787,0.153,0.775,0.848,"[0.56, 1.00]",0.7,0.494,0.029

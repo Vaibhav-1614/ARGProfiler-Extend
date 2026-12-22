@@ -1,0 +1,4 @@
+dataset,n_files,hits_reported_by_kma,hits_kept_cov95,template_identity_median,template_identity_p5,template_identity_min,pct_kept_template_identity_ge90,pct_kept_template_identity_ge95,query_identity_median,query_identity_p5,query_identity_min,pct_kept_query_identity_ge90,depth_median,depth_p5,depth_min,max_p_value
+metagenomes (60 runs),60,22839,6536,98.71,91.2,81.57,96.66462668298654,84.0422276621787,99.16499999999999,92.035,85.62,97.2766217870257,9.135000000000002,2.0475,0.96,0.97
+"isolates, reads",75,21414,16483,99.0,90.045,79.78,95.00091002851423,91.07565370381604,99.03,90.192,83.22,95.05551173936783,43.1,15.2,0.95,0.77
+"isolates, assemblies",47,9469,9353,99.06,93.718,83.56,97.00630813642681,92.8365230407356,99.05,93.86,83.63,97.39121137602909,1.0,1.0,0.96,1e-15

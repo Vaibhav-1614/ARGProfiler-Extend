@@ -1,0 +1,11 @@
+model,feature,importance
+sklearn,class_other_or_unknown_count,0.8550808080187782
+sklearn,class_trimethoprim_ratio,0.48676963776687737
+sklearn,class_fluoroquinolone_count,0.3891097912414042
+sklearn,total_ARG_hits,0.3795709821939047
+sklearn,class_efflux_count,0.3539705895405139
+sklearn,class_richness,0.3351334163371103
+sklearn,class_phenicol_count,0.32082239551356195
+sklearn,class_sulfonamide_ratio,0.31392561531349844
+sklearn,class_sulfonamide_count,0.31392561531349833
+sklearn,class_aminoglycoside_count,0.3109975428205189

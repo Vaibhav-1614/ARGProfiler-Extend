@@ -1,0 +1,31 @@
+model,rank,ARG,drug_class,score,score_type
+Logistic regression,1,pan_7471_v1.0.1,other_or_unknown,0.24478275164643504,coefficient |w|
+Logistic regression,2,pan_8474_v1.0.1,aminoglycoside,0.2439038370394536,coefficient |w|
+Logistic regression,3,pan_12998_v1.0.1,tetracycline,0.21109796629534505,coefficient |w|
+Logistic regression,4,pan_12459_v1.0.1,macrolide,0.20528067161980418,coefficient |w|
+Logistic regression,5,pan_5960_v1.0.1,tetracycline,0.20452818293839128,coefficient |w|
+Logistic regression,6,pan_8472_v1.0.1,other_or_unknown,0.20138433409109324,coefficient |w|
+Logistic regression,7,pan_11858_v1.0.1,other_or_unknown,0.19974218871963617,coefficient |w|
+Logistic regression,8,pan_5238_v1.0.1,aminoglycoside,0.18979829047896507,coefficient |w|
+Logistic regression,9,pan_2449_v1.0.1,macrolide,0.18290105374666446,coefficient |w|
+Logistic regression,10,pan_7218_v1.0.1,macrolide,0.18036756968045642,coefficient |w|
+XGBoost,1,pan_6480_v1.0.1,other_or_unknown,0.06363920867443085,gain importance
+XGBoost,2,pan_4266_v1.0.1,macrolide,0.05820344761013985,gain importance
+XGBoost,3,pan_20_v1.0.1,beta_lactam,0.05706990137696266,gain importance
+XGBoost,4,pan_7218_v1.0.1,macrolide,0.0561315082013607,gain importance
+XGBoost,5,pan_12277_v1.0.1,other_or_unknown,0.055591028183698654,gain importance
+XGBoost,6,pan_7797_v1.0.1,tetracycline,0.044363584369421005,gain importance
+XGBoost,7,pan_9869_v1.0.1,macrolide,0.04376145079731941,gain importance
+XGBoost,8,pan_8472_v1.0.1,other_or_unknown,0.042363446205854416,gain importance
+XGBoost,9,pan_5775_v1.0.1,macrolide,0.03758527338504791,gain importance
+XGBoost,10,pan_4961_v1.0.1,other_or_unknown,0.037038225680589676,gain importance
+LightGBM,1,pan_10354_v1.0.1,tetracycline,0.0,gain importance
+LightGBM,2,pan_10436_v1.0.1,tetracycline,0.0,gain importance
+LightGBM,3,pan_10660_v1.0.1,other_or_unknown,0.0,gain importance
+LightGBM,4,pan_11136_v1.0.1,tetracycline,0.0,gain importance
+LightGBM,5,pan_11795_v1.0.1,other_or_unknown,0.0,gain importance
+LightGBM,6,pan_11969_v1.0.1,tetracycline,0.0,gain importance
+LightGBM,7,pan_12239_v1.0.1,other_or_unknown,0.0,gain importance
+LightGBM,8,pan_12459_v1.0.1,macrolide,0.0,gain importance
+LightGBM,9,pan_12523_v1.0.1,other_or_unknown,0.0,gain importance
+LightGBM,10,pan_12524_v1.0.1,aminoglycoside,0.0,gain importance

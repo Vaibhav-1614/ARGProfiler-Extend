@@ -1,0 +1,2 @@
+Resistant	0
+Susceptible	1

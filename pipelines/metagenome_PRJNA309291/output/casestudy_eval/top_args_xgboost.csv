@@ -1,0 +1,11 @@
+model,rank,ARG,drug_class,score,score_type
+XGBoost,1,pan_6480_v1.0.1,other_or_unknown,0.06363921,gain importance
+XGBoost,2,pan_4266_v1.0.1,macrolide,0.058203448,gain importance
+XGBoost,3,pan_20_v1.0.1,beta_lactam,0.0570699,gain importance
+XGBoost,4,pan_7218_v1.0.1,macrolide,0.05613151,gain importance
+XGBoost,5,pan_12277_v1.0.1,other_or_unknown,0.05559103,gain importance
+XGBoost,6,pan_7797_v1.0.1,tetracycline,0.044363584,gain importance
+XGBoost,7,pan_9869_v1.0.1,macrolide,0.04376145,gain importance
+XGBoost,8,pan_8472_v1.0.1,other_or_unknown,0.042363446,gain importance
+XGBoost,9,pan_5775_v1.0.1,macrolide,0.037585273,gain importance
+XGBoost,10,pan_4961_v1.0.1,other_or_unknown,0.037038226,gain importance

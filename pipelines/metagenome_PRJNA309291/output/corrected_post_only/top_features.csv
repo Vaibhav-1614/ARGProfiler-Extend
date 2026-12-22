@@ -1,0 +1,11 @@
+model,feature,importance
+sklearn,class_richness,0.8103051561283676
+sklearn,class_trimethoprim_count,0.5960919158256904
+sklearn,class_trimethoprim_ratio,0.5223083631045634
+sklearn,class_phenicol_count,0.423223798511498
+sklearn,class_phenicol_ratio,0.35160502091192347
+sklearn,class_sulfonamide_ratio,0.3509804405168776
+sklearn,class_sulfonamide_count,0.3509804405168775
+sklearn,class_beta_lactam_ratio,0.34283717663659913
+sklearn,class_other_or_unknown_count,0.22123405041983257
+sklearn,class_fluoroquinolone_ratio,0.1962404775412125

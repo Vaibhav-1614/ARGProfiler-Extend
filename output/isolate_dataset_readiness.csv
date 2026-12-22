@@ -1,0 +1,12 @@
+antibiotic,n_labelled,Resistant,Susceptible,minority_class,usable
+amoxicillin_clavulanic_acid,117,43,74,43,True
+ceftriaxone,121,41,80,41,True
+cefoxitin,119,40,79,40,True
+ceftiofur,120,39,81,39,True
+chloramphenicol,122,84,38,38,True
+ampicillin,122,89,33,33,True
+nalidixic_acid,122,33,89,33,True
+trimethoprim_sulfamethoxazole,122,25,97,25,True
+tetracycline,122,104,18,18,True
+sulfisoxazole,122,106,16,16,True
+kanamycin,120,15,105,15,True

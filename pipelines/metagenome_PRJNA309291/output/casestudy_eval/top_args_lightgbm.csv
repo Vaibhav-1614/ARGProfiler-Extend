@@ -1,0 +1,11 @@
+model,rank,ARG,drug_class,score,score_type
+LightGBM,1,pan_10354_v1.0.1,tetracycline,0,gain importance
+LightGBM,2,pan_10436_v1.0.1,tetracycline,0,gain importance
+LightGBM,3,pan_10660_v1.0.1,other_or_unknown,0,gain importance
+LightGBM,4,pan_11136_v1.0.1,tetracycline,0,gain importance
+LightGBM,5,pan_11795_v1.0.1,other_or_unknown,0,gain importance
+LightGBM,6,pan_11969_v1.0.1,tetracycline,0,gain importance
+LightGBM,7,pan_12239_v1.0.1,other_or_unknown,0,gain importance
+LightGBM,8,pan_12459_v1.0.1,macrolide,0,gain importance
+LightGBM,9,pan_12523_v1.0.1,other_or_unknown,0,gain importance
+LightGBM,10,pan_12524_v1.0.1,aminoglycoside,0,gain importance

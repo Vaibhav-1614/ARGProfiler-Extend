@@ -1,0 +1,405 @@
+genome_id,assembly_url,sra_accession,biosample_accession,collection_year,isolation_country,isolation_source,genome_quality
+1416674.5,ftp://ftp.bvbrc.org/genomes/1416674.5/1416674.5.fna,,SAMN02390173,2012,USA,Dairy Cattle,Good
+1416674.6,ftp://ftp.bvbrc.org/genomes/1416674.6/1416674.6.fna,,SAMN02390173,2012,USA,Dairy Cattle,Good
+1416674.7,ftp://ftp.bvbrc.org/genomes/1416674.7/1416674.7.fna,,SAMN02390173,2012,USA,Dairy Cattle,
+1416674.8,ftp://ftp.bvbrc.org/genomes/1416674.8/1416674.8.fna,,SAMN02390173,,USA,Dairy Cattle,
+83334.181,ftp://ftp.bvbrc.org/genomes/83334.181/83334.181.fna,,SAMN04235870,2006,Iran,feces,Good
+83334.318,ftp://ftp.bvbrc.org/genomes/83334.318/83334.318.fna,,SAMN10531266,1996,USA,,Good
+83334.319,ftp://ftp.bvbrc.org/genomes/83334.319/83334.319.fna,,SAMN10531265,1996,USA,,Good
+83334.320,ftp://ftp.bvbrc.org/genomes/83334.320/83334.320.fna,,SAMN10531264,1994,USA,Calf,Good
+562.75847,ftp://ftp.bvbrc.org/genomes/562.75847/562.75847.fna,,SAMN17199865,2017,India,,Good
+562.77349,ftp://ftp.bvbrc.org/genomes/562.77349/562.77349.fna,,SAMN16989362,2018,Chile,bovine,Good
+562.77350,ftp://ftp.bvbrc.org/genomes/562.77350/562.77350.fna,,SAMN16989354,2018,Chile,bovine,Good
+562.77351,ftp://ftp.bvbrc.org/genomes/562.77351/562.77351.fna,,SAMN16989355,2018,Chile,bovine,Good
+562.77352,ftp://ftp.bvbrc.org/genomes/562.77352/562.77352.fna,,SAMN16989364,2018,Chile,bovine,Good
+562.77353,ftp://ftp.bvbrc.org/genomes/562.77353/562.77353.fna,,SAMN16989359,2018,Chile,bovine,Good
+562.77354,ftp://ftp.bvbrc.org/genomes/562.77354/562.77354.fna,,SAMN16989356,2018,Chile,bovine,Good
+562.77355,ftp://ftp.bvbrc.org/genomes/562.77355/562.77355.fna,,SAMN16989361,2018,Chile,bovine,Good
+562.77356,ftp://ftp.bvbrc.org/genomes/562.77356/562.77356.fna,,SAMN16989358,2018,Chile,bovine,Good
+562.77357,ftp://ftp.bvbrc.org/genomes/562.77357/562.77357.fna,,SAMN16989363,2018,Chile,bovine,Good
+562.77358,ftp://ftp.bvbrc.org/genomes/562.77358/562.77358.fna,,SAMN16989351,2018,Chile,bovine,Good
+562.77359,ftp://ftp.bvbrc.org/genomes/562.77359/562.77359.fna,,SAMN16989357,2018,Chile,bovine,Good
+562.77360,ftp://ftp.bvbrc.org/genomes/562.77360/562.77360.fna,,SAMN16989350,2018,Chile,bovine,Good
+562.77361,ftp://ftp.bvbrc.org/genomes/562.77361/562.77361.fna,,SAMN16989353,2018,Chile,bovine,Good
+562.77362,ftp://ftp.bvbrc.org/genomes/562.77362/562.77362.fna,,SAMN16989352,2018,Chile,bovine,Good
+562.77363,ftp://ftp.bvbrc.org/genomes/562.77363/562.77363.fna,,SAMN16989348,2018,Chile,bovine,Good
+562.77364,ftp://ftp.bvbrc.org/genomes/562.77364/562.77364.fna,,SAMN16989349,2018,Chile,bovine,Good
+562.77365,ftp://ftp.bvbrc.org/genomes/562.77365/562.77365.fna,,SAMN16989345,2018,Chile,bovine,Good
+562.77366,ftp://ftp.bvbrc.org/genomes/562.77366/562.77366.fna,,SAMN16989360,2018,Chile,bovine,Good
+562.77367,ftp://ftp.bvbrc.org/genomes/562.77367/562.77367.fna,,SAMN16989346,2018,Chile,bovine,Good
+562.77368,ftp://ftp.bvbrc.org/genomes/562.77368/562.77368.fna,,SAMN16989347,2018,Chile,bovine,Good
+562.89974,ftp://ftp.bvbrc.org/genomes/562.89974/562.89974.fna,,SAMN20824181,2012,China,cattle,Good
+562.149289,ftp://ftp.bvbrc.org/genomes/562.149289/562.149289.fna,,SAMN38910733,,,feces,Good
+562.152938,ftp://ftp.bvbrc.org/genomes/562.152938/562.152938.fna,,SAMN41698141,2020,China,feces,Good
+562.152939,ftp://ftp.bvbrc.org/genomes/562.152939/562.152939.fna,,SAMN41698215,2020,China,feces,Good
+562.156888,ftp://ftp.bvbrc.org/genomes/562.156888/562.156888.fna,,SAMN41725544,2024,China,,Good
+562.158106,ftp://ftp.bvbrc.org/genomes/562.158106/562.158106.fna,,SAMN42505388,2021,Hungary,cattle,Good
+562.158107,ftp://ftp.bvbrc.org/genomes/562.158107/562.158107.fna,,SAMN42505390,2022,Hungary,cattle,Poor
+562.160602,ftp://ftp.bvbrc.org/genomes/562.160602/562.160602.fna,,SAMN44959675,2022,India,milk,Good
+562.161293,ftp://ftp.bvbrc.org/genomes/562.161293/562.161293.fna,,SAMN44670285,2023,Peru,Puno,Good
+562.161295,ftp://ftp.bvbrc.org/genomes/562.161295/562.161295.fna,,SAMN44670283,2023,Peru,Puno,Good
+562.161296,ftp://ftp.bvbrc.org/genomes/562.161296/562.161296.fna,,SAMN44670281,2023,Peru,Puno,Good
+562.161297,ftp://ftp.bvbrc.org/genomes/562.161297/562.161297.fna,,SAMN44670282,2023,Peru,Puno,Good
+562.161298,ftp://ftp.bvbrc.org/genomes/562.161298/562.161298.fna,,SAMN44670284,2023,Peru,Puno,Good
+562.161299,ftp://ftp.bvbrc.org/genomes/562.161299/562.161299.fna,,SAMN44670280,2023,Peru,Puno,Good
+562.161300,ftp://ftp.bvbrc.org/genomes/562.161300/562.161300.fna,,SAMN44670278,2023,Peru,Puno,Good
+562.161301,ftp://ftp.bvbrc.org/genomes/562.161301/562.161301.fna,,SAMN44670279,2023,Peru,Puno,Good
+562.161302,ftp://ftp.bvbrc.org/genomes/562.161302/562.161302.fna,,SAMN44670276,2023,Peru,Puno,Good
+562.161303,ftp://ftp.bvbrc.org/genomes/562.161303/562.161303.fna,,SAMN44670277,2023,Peru,Puno,Good
+562.161454,ftp://ftp.bvbrc.org/genomes/562.161454/562.161454.fna,,SAMN45706896,2018,United Kingdom,Slurry Solids,Good
+562.161455,ftp://ftp.bvbrc.org/genomes/562.161455/562.161455.fna,,SAMN45706895,2018,United Kingdom,Slurry Solids,Good
+562.161456,ftp://ftp.bvbrc.org/genomes/562.161456/562.161456.fna,,SAMN45706893,2018,United Kingdom,Slurry Solids,Good
+562.161457,ftp://ftp.bvbrc.org/genomes/562.161457/562.161457.fna,,SAMN45706894,2018,United Kingdom,Slurry Solids,Good
+562.161458,ftp://ftp.bvbrc.org/genomes/562.161458/562.161458.fna,,SAMN45706891,2018,United Kingdom,Slurry Solids,Good
+562.161459,ftp://ftp.bvbrc.org/genomes/562.161459/562.161459.fna,,SAMN45706892,2018,United Kingdom,Slurry Solids,Good
+562.161460,ftp://ftp.bvbrc.org/genomes/562.161460/562.161460.fna,,SAMN45706890,2018,United Kingdom,Slurry Solids,Good
+562.161461,ftp://ftp.bvbrc.org/genomes/562.161461/562.161461.fna,,SAMN45706889,2018,United Kingdom,Slurry Solids,Good
+562.161462,ftp://ftp.bvbrc.org/genomes/562.161462/562.161462.fna,,SAMN45706887,2018,United Kingdom,Muck heap effluent,Good
+562.161463,ftp://ftp.bvbrc.org/genomes/562.161463/562.161463.fna,,SAMN45706888,2018,United Kingdom,Slurry Solids,Good
+562.161464,ftp://ftp.bvbrc.org/genomes/562.161464/562.161464.fna,,SAMN45706886,2018,United Kingdom,Muck heap effluent,Good
+562.161465,ftp://ftp.bvbrc.org/genomes/562.161465/562.161465.fna,,SAMN45706885,2018,United Kingdom,Muck heap effluent,Good
+562.161466,ftp://ftp.bvbrc.org/genomes/562.161466/562.161466.fna,,SAMN45706883,2018,United Kingdom,Muck heap effluent,Good
+562.161467,ftp://ftp.bvbrc.org/genomes/562.161467/562.161467.fna,,SAMN45706884,2018,United Kingdom,Muck heap effluent,Good
+562.161468,ftp://ftp.bvbrc.org/genomes/562.161468/562.161468.fna,,SAMN45706882,2018,United Kingdom,Muck heap effluent,Good
+562.161469,ftp://ftp.bvbrc.org/genomes/562.161469/562.161469.fna,,SAMN45706880,2018,United Kingdom,Muck heap effluent,Good
+562.161470,ftp://ftp.bvbrc.org/genomes/562.161470/562.161470.fna,,SAMN45706881,2018,United Kingdom,Muck heap effluent,Good
+562.161471,ftp://ftp.bvbrc.org/genomes/562.161471/562.161471.fna,,SAMN45706879,2017,United Kingdom,Muck heap effluent,Good
+562.161472,ftp://ftp.bvbrc.org/genomes/562.161472/562.161472.fna,,SAMN45706878,2017,United Kingdom,Muck heap effluent,Good
+562.161473,ftp://ftp.bvbrc.org/genomes/562.161473/562.161473.fna,,SAMN45706877,2017,United Kingdom,Muck heap effluent,Good
+562.161474,ftp://ftp.bvbrc.org/genomes/562.161474/562.161474.fna,,SAMN45706875,2017,United Kingdom,Muck heap effluent,Good
+562.161475,ftp://ftp.bvbrc.org/genomes/562.161475/562.161475.fna,,SAMN45706876,2017,United Kingdom,Muck heap effluent,Good
+562.161476,ftp://ftp.bvbrc.org/genomes/562.161476/562.161476.fna,,SAMN45706872,2017,United Kingdom,Muck heap effluent,Good
+562.161477,ftp://ftp.bvbrc.org/genomes/562.161477/562.161477.fna,,SAMN45706874,2017,United Kingdom,Muck heap effluent,Good
+562.161478,ftp://ftp.bvbrc.org/genomes/562.161478/562.161478.fna,,SAMN45706873,2017,United Kingdom,Muck heap effluent,Good
+562.161479,ftp://ftp.bvbrc.org/genomes/562.161479/562.161479.fna,,SAMN45706870,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161480,ftp://ftp.bvbrc.org/genomes/562.161480/562.161480.fna,,SAMN45706871,2017,United Kingdom,Muck heap effluent,Good
+562.161481,ftp://ftp.bvbrc.org/genomes/562.161481/562.161481.fna,,SAMN45706869,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161482,ftp://ftp.bvbrc.org/genomes/562.161482/562.161482.fna,,SAMN45706868,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161483,ftp://ftp.bvbrc.org/genomes/562.161483/562.161483.fna,,SAMN45706867,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161484,ftp://ftp.bvbrc.org/genomes/562.161484/562.161484.fna,,SAMN45706866,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161485,ftp://ftp.bvbrc.org/genomes/562.161485/562.161485.fna,,SAMN45706864,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161486,ftp://ftp.bvbrc.org/genomes/562.161486/562.161486.fna,,SAMN45706865,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161487,ftp://ftp.bvbrc.org/genomes/562.161487/562.161487.fna,,SAMN45706863,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161488,ftp://ftp.bvbrc.org/genomes/562.161488/562.161488.fna,,SAMN45706861,2017,United Kingdom,Slurry Tank,Good
+562.161489,ftp://ftp.bvbrc.org/genomes/562.161489/562.161489.fna,,SAMN45706862,2017,United Kingdom,Heifer shed 1 (older cows),Good
+562.161490,ftp://ftp.bvbrc.org/genomes/562.161490/562.161490.fna,,SAMN45706859,2017,United Kingdom,Slurry Tank,Good
+562.161491,ftp://ftp.bvbrc.org/genomes/562.161491/562.161491.fna,,SAMN45706860,2017,United Kingdom,Slurry Tank,Good
+562.161938,ftp://ftp.bvbrc.org/genomes/562.161938/562.161938.fna,,SAMN17613153,2020,Bangladesh,cow dung,Poor
+562.162209,ftp://ftp.bvbrc.org/genomes/562.162209/562.162209.fna,,SAMEA8953303,2014,Zimbabwe,ZIMBABWE,Good
+562.162210,ftp://ftp.bvbrc.org/genomes/562.162210/562.162210.fna,,SAMEA8953307,2014,Zimbabwe,ZIMBABWE,Good
+562.162212,ftp://ftp.bvbrc.org/genomes/562.162212/562.162212.fna,,SAMEA8953308,2014,Zimbabwe,ZIMBABWE,Good
+562.162215,ftp://ftp.bvbrc.org/genomes/562.162215/562.162215.fna,,SAMEA8953305,2014,Zimbabwe,ZIMBABWE,Good
+562.162221,ftp://ftp.bvbrc.org/genomes/562.162221/562.162221.fna,,SAMEA8953304,2014,Zimbabwe,ZIMBABWE,Good
+562.16323,ftp://ftp.bvbrc.org/genomes/562.16323/562.16323.fna,,SAMN06554468,1998,Germany,cattle,Good
+562.16328,ftp://ftp.bvbrc.org/genomes/562.16328/562.16328.fna,,SAMN06563569,1998,Germany,cattle,Good
+562.16329,ftp://ftp.bvbrc.org/genomes/562.16329/562.16329.fna,,SAMN06563579,1998,Germany,Cattle,Good
+562.164264,ftp://ftp.bvbrc.org/genomes/562.164264/562.164264.fna,,SAMD00840458,2023,Japan,,Good
+562.164514,ftp://ftp.bvbrc.org/genomes/562.164514/562.164514.fna,,SAMN32262403,2020,China,,Good
+562.16459,ftp://ftp.bvbrc.org/genomes/562.16459/562.16459.fna,,SAMN06670998,2015,USA,feces,Good
+562.16460,ftp://ftp.bvbrc.org/genomes/562.16460/562.16460.fna,,SAMN06670997,2015,USA,feces,Good
+562.16461,ftp://ftp.bvbrc.org/genomes/562.16461/562.16461.fna,,SAMN06670999,2015,USA,feces,Good
+562.16462,ftp://ftp.bvbrc.org/genomes/562.16462/562.16462.fna,,SAMN06670996,2015,USA,feces,Good
+562.16463,ftp://ftp.bvbrc.org/genomes/562.16463/562.16463.fna,,SAMN06670995,2015,USA,feces,Good
+562.16464,ftp://ftp.bvbrc.org/genomes/562.16464/562.16464.fna,,SAMN06670993,2015,USA,feces,Good
+562.164681,ftp://ftp.bvbrc.org/genomes/562.164681/562.164681.fna,,SAMN44530545,2023,Germany,caecal content calf,Good
+562.17598,ftp://ftp.bvbrc.org/genomes/562.17598/562.17598.fna,,SAMN05004391,,Canada,,Poor
+562.185698,ftp://ftp.bvbrc.org/genomes/562.185698/562.185698.fna,,SAMN50665879,2023,Turkey,feces,
+562.187559,ftp://ftp.bvbrc.org/genomes/562.187559/562.187559.fna,,SAMN53512887,2023,China,visceral organs of a calf at a beef cattle farm,
+562.187982,ftp://ftp.bvbrc.org/genomes/562.187982/562.187982.fna,,SAMN54676497,2023,China,feces,
+562.19167,ftp://ftp.bvbrc.org/genomes/562.19167/562.19167.fna,,SAMN06131776,2016,Israel,stool,Good
+562.25123,ftp://ftp.bvbrc.org/genomes/562.25123/562.25123.fna,,SAMN04992329,1998,USA,"bovine, cow-Food Sample",Good
+562.25126,ftp://ftp.bvbrc.org/genomes/562.25126/562.25126.fna,,SAMN04992327,1998,USA,"bovine, cow-Food Sample",Good
+562.25127,ftp://ftp.bvbrc.org/genomes/562.25127/562.25127.fna,,SAMN04992326,1998,USA,"bovine, cow-Food Sample",Good
+562.25128,ftp://ftp.bvbrc.org/genomes/562.25128/562.25128.fna,,SAMN04992325,1998,USA,"bovine, cow-Food Sample",Good
+562.25129,ftp://ftp.bvbrc.org/genomes/562.25129/562.25129.fna,,SAMN04992324,1998,USA,"bovine, cow-Food Sample",Good
+562.26272,ftp://ftp.bvbrc.org/genomes/562.26272/562.26272.fna,,,2011,USA,cattle,Good
+562.26273,ftp://ftp.bvbrc.org/genomes/562.26273/562.26273.fna,,,2011,USA,cattle,Good
+562.26274,ftp://ftp.bvbrc.org/genomes/562.26274/562.26274.fna,,,2011,USA,cattle,Good
+562.26275,ftp://ftp.bvbrc.org/genomes/562.26275/562.26275.fna,,,2011,USA,cattle,Good
+562.26276,ftp://ftp.bvbrc.org/genomes/562.26276/562.26276.fna,,,2011,USA,cattle,Good
+562.26277,ftp://ftp.bvbrc.org/genomes/562.26277/562.26277.fna,,,2011,USA,cattle,Good
+562.26278,ftp://ftp.bvbrc.org/genomes/562.26278/562.26278.fna,,,2011,USA,cattle,Good
+562.26279,ftp://ftp.bvbrc.org/genomes/562.26279/562.26279.fna,,,2011,USA,cattle,Good
+562.26280,ftp://ftp.bvbrc.org/genomes/562.26280/562.26280.fna,,,2011,USA,cattle,Good
+562.26281,ftp://ftp.bvbrc.org/genomes/562.26281/562.26281.fna,,,2011,USA,cattle,Good
+562.26282,ftp://ftp.bvbrc.org/genomes/562.26282/562.26282.fna,,,2011,USA,cattle,Good
+562.26283,ftp://ftp.bvbrc.org/genomes/562.26283/562.26283.fna,,,2011,USA,cattle,Good
+562.26284,ftp://ftp.bvbrc.org/genomes/562.26284/562.26284.fna,,,2011,USA,cattle,Good
+562.26285,ftp://ftp.bvbrc.org/genomes/562.26285/562.26285.fna,,,2011,USA,cattle,Good
+562.26286,ftp://ftp.bvbrc.org/genomes/562.26286/562.26286.fna,,,2011,USA,cattle,Good
+562.26287,ftp://ftp.bvbrc.org/genomes/562.26287/562.26287.fna,,,2011,USA,cattle,Good
+562.26288,ftp://ftp.bvbrc.org/genomes/562.26288/562.26288.fna,,,2011,USA,cattle,Good
+562.26289,ftp://ftp.bvbrc.org/genomes/562.26289/562.26289.fna,,,2011,USA,cattle,Good
+562.26290,ftp://ftp.bvbrc.org/genomes/562.26290/562.26290.fna,,,2011,USA,cattle,Good
+562.26291,ftp://ftp.bvbrc.org/genomes/562.26291/562.26291.fna,,,2011,USA,cattle,Good
+562.26292,ftp://ftp.bvbrc.org/genomes/562.26292/562.26292.fna,,,2011,USA,cattle,Good
+562.26293,ftp://ftp.bvbrc.org/genomes/562.26293/562.26293.fna,,,2011,USA,cattle,Good
+562.26294,ftp://ftp.bvbrc.org/genomes/562.26294/562.26294.fna,,,2011,USA,cattle,Good
+562.26295,ftp://ftp.bvbrc.org/genomes/562.26295/562.26295.fna,,,2011,USA,cattle,Good
+562.26296,ftp://ftp.bvbrc.org/genomes/562.26296/562.26296.fna,,,2011,USA,cattle,Good
+562.26297,ftp://ftp.bvbrc.org/genomes/562.26297/562.26297.fna,,,2011,USA,cattle,Good
+562.26298,ftp://ftp.bvbrc.org/genomes/562.26298/562.26298.fna,,,2011,USA,cattle,Good
+562.26299,ftp://ftp.bvbrc.org/genomes/562.26299/562.26299.fna,,,2011,USA,cattle,Good
+562.26300,ftp://ftp.bvbrc.org/genomes/562.26300/562.26300.fna,,,2011,USA,cattle,Good
+562.26301,ftp://ftp.bvbrc.org/genomes/562.26301/562.26301.fna,,,2011,USA,cattle,Good
+562.26302,ftp://ftp.bvbrc.org/genomes/562.26302/562.26302.fna,,,2011,USA,cattle,Good
+562.26303,ftp://ftp.bvbrc.org/genomes/562.26303/562.26303.fna,,,2011,USA,cattle,Good
+562.26304,ftp://ftp.bvbrc.org/genomes/562.26304/562.26304.fna,,,2011,USA,cattle,Good
+562.26305,ftp://ftp.bvbrc.org/genomes/562.26305/562.26305.fna,,,2011,USA,cattle,Good
+562.26306,ftp://ftp.bvbrc.org/genomes/562.26306/562.26306.fna,,,2011,USA,cattle,Good
+562.26307,ftp://ftp.bvbrc.org/genomes/562.26307/562.26307.fna,,,2011,USA,cattle,Good
+562.26308,ftp://ftp.bvbrc.org/genomes/562.26308/562.26308.fna,,,2011,USA,cattle,Good
+562.26309,ftp://ftp.bvbrc.org/genomes/562.26309/562.26309.fna,,,2011,USA,cattle,Good
+562.26310,ftp://ftp.bvbrc.org/genomes/562.26310/562.26310.fna,,,2011,USA,cattle,Good
+562.26311,ftp://ftp.bvbrc.org/genomes/562.26311/562.26311.fna,,,2011,USA,cattle,Good
+562.26312,ftp://ftp.bvbrc.org/genomes/562.26312/562.26312.fna,,,2011,USA,cattle,Good
+562.26313,ftp://ftp.bvbrc.org/genomes/562.26313/562.26313.fna,,,2011,USA,cattle,Good
+562.26314,ftp://ftp.bvbrc.org/genomes/562.26314/562.26314.fna,,,2011,USA,cattle,Good
+562.26315,ftp://ftp.bvbrc.org/genomes/562.26315/562.26315.fna,,,2011,USA,cattle,Good
+562.26316,ftp://ftp.bvbrc.org/genomes/562.26316/562.26316.fna,,,2011,USA,cattle,Good
+562.26317,ftp://ftp.bvbrc.org/genomes/562.26317/562.26317.fna,,,2011,USA,cattle,Good
+562.26318,ftp://ftp.bvbrc.org/genomes/562.26318/562.26318.fna,,,2011,USA,cattle,Good
+562.28138,ftp://ftp.bvbrc.org/genomes/562.28138/562.28138.fna,,SAMN07767837,2004,Canada,cattle,
+562.28139,ftp://ftp.bvbrc.org/genomes/562.28139/562.28139.fna,,SAMN07806871,2004,USA,cattle,
+562.28141,ftp://ftp.bvbrc.org/genomes/562.28141/562.28141.fna,,SAMN07716515,2004,USA,cattle,
+562.39516,ftp://ftp.bvbrc.org/genomes/562.39516/562.39516.fna,,SAMEA3529258,,,not available: to be reported later,Good
+562.46013,ftp://ftp.bvbrc.org/genomes/562.46013/562.46013.fna,,SAMN11334867,2016,USA,feces,Good
+562.46015,ftp://ftp.bvbrc.org/genomes/562.46015/562.46015.fna,,SAMN11334869,2016,USA,feces,Good
+562.46019,ftp://ftp.bvbrc.org/genomes/562.46019/562.46019.fna,,SAMN11334864,2016,USA,feces,Good
+562.46032,ftp://ftp.bvbrc.org/genomes/562.46032/562.46032.fna,,SAMN11334882,2016,USA,feces,Good
+562.46033,ftp://ftp.bvbrc.org/genomes/562.46033/562.46033.fna,,SAMN11334870,2016,USA,feces,Good
+562.46034,ftp://ftp.bvbrc.org/genomes/562.46034/562.46034.fna,,SAMN11334862,2016,USA,feces,Good
+562.46035,ftp://ftp.bvbrc.org/genomes/562.46035/562.46035.fna,,SAMN11334856,2016,USA,feces,Good
+562.46036,ftp://ftp.bvbrc.org/genomes/562.46036/562.46036.fna,,SAMN11334865,2016,USA,feces,Good
+562.46037,ftp://ftp.bvbrc.org/genomes/562.46037/562.46037.fna,,SAMN11334879,2016,USA,feces,Good
+562.46038,ftp://ftp.bvbrc.org/genomes/562.46038/562.46038.fna,,SAMN11334885,2016,USA,feces,Good
+562.46039,ftp://ftp.bvbrc.org/genomes/562.46039/562.46039.fna,,SAMN11334881,2016,USA,feces,Good
+562.46043,ftp://ftp.bvbrc.org/genomes/562.46043/562.46043.fna,,SAMN11334880,2016,USA,feces,Good
+562.46045,ftp://ftp.bvbrc.org/genomes/562.46045/562.46045.fna,,SAMN11334857,2016,USA,feces,Good
+562.46049,ftp://ftp.bvbrc.org/genomes/562.46049/562.46049.fna,,SAMN11334861,2016,USA,feces,Good
+562.46050,ftp://ftp.bvbrc.org/genomes/562.46050/562.46050.fna,,SAMN11334863,2016,USA,feces,Good
+562.46051,ftp://ftp.bvbrc.org/genomes/562.46051/562.46051.fna,,SAMN11334866,2016,USA,feces,Good
+562.46052,ftp://ftp.bvbrc.org/genomes/562.46052/562.46052.fna,,SAMN11334878,2016,USA,feces,Good
+562.46053,ftp://ftp.bvbrc.org/genomes/562.46053/562.46053.fna,,SAMN11334875,2016,USA,feces,Good
+562.46054,ftp://ftp.bvbrc.org/genomes/562.46054/562.46054.fna,,SAMN11334883,2016,USA,feces,Good
+562.46055,ftp://ftp.bvbrc.org/genomes/562.46055/562.46055.fna,,SAMN11334872,2016,USA,feces,Good
+562.46056,ftp://ftp.bvbrc.org/genomes/562.46056/562.46056.fna,,SAMN11334873,2016,USA,feces,Good
+562.46057,ftp://ftp.bvbrc.org/genomes/562.46057/562.46057.fna,,SAMN11334871,2016,USA,feces,Good
+562.46058,ftp://ftp.bvbrc.org/genomes/562.46058/562.46058.fna,,SAMN11334876,2016,USA,feces,Good
+562.46059,ftp://ftp.bvbrc.org/genomes/562.46059/562.46059.fna,,SAMN11334858,2016,USA,feces,Good
+562.46060,ftp://ftp.bvbrc.org/genomes/562.46060/562.46060.fna,,SAMN11334886,2016,USA,feces,Good
+562.46061,ftp://ftp.bvbrc.org/genomes/562.46061/562.46061.fna,,SAMN11334859,2016,USA,feces,Good
+562.46062,ftp://ftp.bvbrc.org/genomes/562.46062/562.46062.fna,,SAMN11334877,2016,USA,feces,Good
+562.46063,ftp://ftp.bvbrc.org/genomes/562.46063/562.46063.fna,,SAMN11334868,2016,USA,feces,Good
+562.46064,ftp://ftp.bvbrc.org/genomes/562.46064/562.46064.fna,,SAMN11334874,2016,USA,feces,Good
+562.46065,ftp://ftp.bvbrc.org/genomes/562.46065/562.46065.fna,,SAMN11334884,2016,USA,feces,Good
+562.46066,ftp://ftp.bvbrc.org/genomes/562.46066/562.46066.fna,,SAMN11334860,2016,USA,feces,Good
+562.46072,ftp://ftp.bvbrc.org/genomes/562.46072/562.46072.fna,,SAMN11334544,2017,USA,feces,Good
+562.46073,ftp://ftp.bvbrc.org/genomes/562.46073/562.46073.fna,,SAMN11334549,2017,USA,feces,Good
+562.46074,ftp://ftp.bvbrc.org/genomes/562.46074/562.46074.fna,,SAMN11334548,2017,USA,feces,Good
+562.46075,ftp://ftp.bvbrc.org/genomes/562.46075/562.46075.fna,,SAMN11334559,2017,USA,feces,Good
+562.46076,ftp://ftp.bvbrc.org/genomes/562.46076/562.46076.fna,,SAMN11334545,2017,USA,feces,Good
+562.46077,ftp://ftp.bvbrc.org/genomes/562.46077/562.46077.fna,,SAMN11334558,2017,USA,feces,Good
+562.46078,ftp://ftp.bvbrc.org/genomes/562.46078/562.46078.fna,,SAMN11334547,2017,USA,feces,Good
+562.46079,ftp://ftp.bvbrc.org/genomes/562.46079/562.46079.fna,,SAMN11334551,2017,USA,feces,Good
+562.46080,ftp://ftp.bvbrc.org/genomes/562.46080/562.46080.fna,,SAMN11334531,2017,USA,feces,Good
+562.46081,ftp://ftp.bvbrc.org/genomes/562.46081/562.46081.fna,,SAMN11334550,2017,USA,feces,Good
+562.46082,ftp://ftp.bvbrc.org/genomes/562.46082/562.46082.fna,,SAMN11334564,2017,USA,feces,Good
+562.46083,ftp://ftp.bvbrc.org/genomes/562.46083/562.46083.fna,,SAMN11334562,2017,USA,feces,Good
+562.46084,ftp://ftp.bvbrc.org/genomes/562.46084/562.46084.fna,,SAMN11334557,2017,USA,feces,Good
+562.46085,ftp://ftp.bvbrc.org/genomes/562.46085/562.46085.fna,,SAMN11334563,2017,USA,feces,Good
+562.46086,ftp://ftp.bvbrc.org/genomes/562.46086/562.46086.fna,,SAMN11334556,2017,USA,feces,Good
+562.46087,ftp://ftp.bvbrc.org/genomes/562.46087/562.46087.fna,,SAMN11334555,2017,USA,feces,Good
+562.46088,ftp://ftp.bvbrc.org/genomes/562.46088/562.46088.fna,,SAMN11334554,2017,USA,feces,Good
+562.46089,ftp://ftp.bvbrc.org/genomes/562.46089/562.46089.fna,,SAMN11334553,2017,USA,feces,Good
+562.46090,ftp://ftp.bvbrc.org/genomes/562.46090/562.46090.fna,,SAMN11334552,2017,USA,feces,Good
+562.46091,ftp://ftp.bvbrc.org/genomes/562.46091/562.46091.fna,,SAMN11334543,2017,USA,feces,Good
+562.46092,ftp://ftp.bvbrc.org/genomes/562.46092/562.46092.fna,,SAMN11334542,2017,USA,feces,Good
+562.46093,ftp://ftp.bvbrc.org/genomes/562.46093/562.46093.fna,,SAMN11334541,2017,USA,feces,Good
+562.46094,ftp://ftp.bvbrc.org/genomes/562.46094/562.46094.fna,,SAMN11334540,2017,USA,feces,Good
+562.46095,ftp://ftp.bvbrc.org/genomes/562.46095/562.46095.fna,,SAMN11334538,2017,USA,feces,Good
+562.46096,ftp://ftp.bvbrc.org/genomes/562.46096/562.46096.fna,,SAMN11334537,2017,USA,feces,Good
+562.46097,ftp://ftp.bvbrc.org/genomes/562.46097/562.46097.fna,,SAMN11334539,2017,USA,feces,Good
+562.46098,ftp://ftp.bvbrc.org/genomes/562.46098/562.46098.fna,,SAMN11334535,2017,USA,feces,Good
+562.46099,ftp://ftp.bvbrc.org/genomes/562.46099/562.46099.fna,,SAMN11334536,2017,USA,feces,Good
+562.46100,ftp://ftp.bvbrc.org/genomes/562.46100/562.46100.fna,,SAMN11334534,2017,USA,feces,Good
+562.46101,ftp://ftp.bvbrc.org/genomes/562.46101/562.46101.fna,,SAMN11334533,2017,USA,feces,Good
+562.46102,ftp://ftp.bvbrc.org/genomes/562.46102/562.46102.fna,,SAMN11334560,2017,USA,feces,Good
+562.46103,ftp://ftp.bvbrc.org/genomes/562.46103/562.46103.fna,,SAMN11334546,2017,USA,feces,Good
+562.46104,ftp://ftp.bvbrc.org/genomes/562.46104/562.46104.fna,,SAMN11334561,2017,USA,feces,Good
+562.46105,ftp://ftp.bvbrc.org/genomes/562.46105/562.46105.fna,,SAMN11334532,2017,USA,feces,Good
+562.46712,ftp://ftp.bvbrc.org/genomes/562.46712/562.46712.fna,,SAMN08773055,2011,,cattle,Good
+562.46713,ftp://ftp.bvbrc.org/genomes/562.46713/562.46713.fna,,SAMN08773052,2011,,cattle,Good
+562.46714,ftp://ftp.bvbrc.org/genomes/562.46714/562.46714.fna,,SAMN08773053,2011,,cattle,Good
+562.46715,ftp://ftp.bvbrc.org/genomes/562.46715/562.46715.fna,,SAMN08773054,2011,,cattle,Good
+562.46716,ftp://ftp.bvbrc.org/genomes/562.46716/562.46716.fna,,SAMN08773051,2011,,cattle,Good
+562.46717,ftp://ftp.bvbrc.org/genomes/562.46717/562.46717.fna,,SAMN08773048,2006,,cattle,Good
+562.46718,ftp://ftp.bvbrc.org/genomes/562.46718/562.46718.fna,,SAMN08773044,2006,,cattle,Good
+562.46719,ftp://ftp.bvbrc.org/genomes/562.46719/562.46719.fna,,SAMN08773043,2006,,cattle,Good
+562.46720,ftp://ftp.bvbrc.org/genomes/562.46720/562.46720.fna,,SAMN08773042,2006,,cattle,Good
+562.46721,ftp://ftp.bvbrc.org/genomes/562.46721/562.46721.fna,,SAMN08773041,2006,,cattle,Good
+562.46722,ftp://ftp.bvbrc.org/genomes/562.46722/562.46722.fna,,SAMN08773040,2006,,cattle,Good
+562.46723,ftp://ftp.bvbrc.org/genomes/562.46723/562.46723.fna,,SAMN08773039,2006,,cattle,Good
+562.46724,ftp://ftp.bvbrc.org/genomes/562.46724/562.46724.fna,,SAMN08773037,2006,,cattle,Good
+562.46725,ftp://ftp.bvbrc.org/genomes/562.46725/562.46725.fna,,SAMN08773036,2006,,cattle,Good
+562.46726,ftp://ftp.bvbrc.org/genomes/562.46726/562.46726.fna,,SAMN08773035,2006,,cattle,Good
+562.46727,ftp://ftp.bvbrc.org/genomes/562.46727/562.46727.fna,,SAMN08773032,2006,,cattle,Good
+562.46728,ftp://ftp.bvbrc.org/genomes/562.46728/562.46728.fna,,SAMN08773029,2006,,cattle,Good
+562.46729,ftp://ftp.bvbrc.org/genomes/562.46729/562.46729.fna,,SAMN08773027,2006,,cattle,Good
+562.46730,ftp://ftp.bvbrc.org/genomes/562.46730/562.46730.fna,,SAMN08773028,2006,,cattle,Good
+562.46731,ftp://ftp.bvbrc.org/genomes/562.46731/562.46731.fna,,SAMN08773050,2009,,cattle,Good
+562.46732,ftp://ftp.bvbrc.org/genomes/562.46732/562.46732.fna,,SAMN08773049,2009,,cattle,Good
+562.46733,ftp://ftp.bvbrc.org/genomes/562.46733/562.46733.fna,,SAMN08773047,2006,,cattle,Good
+562.46734,ftp://ftp.bvbrc.org/genomes/562.46734/562.46734.fna,,SAMN08773046,2006,,cattle,Good
+562.46735,ftp://ftp.bvbrc.org/genomes/562.46735/562.46735.fna,,SAMN08773045,2006,,cattle,Good
+562.46736,ftp://ftp.bvbrc.org/genomes/562.46736/562.46736.fna,,SAMN08773038,2006,,cattle,Good
+562.46737,ftp://ftp.bvbrc.org/genomes/562.46737/562.46737.fna,,SAMN08773034,2006,,cattle,Good
+562.46738,ftp://ftp.bvbrc.org/genomes/562.46738/562.46738.fna,,SAMN08773033,2006,,cattle,Good
+562.46739,ftp://ftp.bvbrc.org/genomes/562.46739/562.46739.fna,,SAMN08773031,2006,,cattle,Good
+562.46740,ftp://ftp.bvbrc.org/genomes/562.46740/562.46740.fna,,SAMN08773030,2006,,cattle,Good
+562.46741,ftp://ftp.bvbrc.org/genomes/562.46741/562.46741.fna,,SAMN08773026,2006,,cattle,Good
+562.46742,ftp://ftp.bvbrc.org/genomes/562.46742/562.46742.fna,,SAMN08773024,2003,,cattle,Good
+562.46743,ftp://ftp.bvbrc.org/genomes/562.46743/562.46743.fna,,SAMN08773021,2003,,cattle,Good
+562.46744,ftp://ftp.bvbrc.org/genomes/562.46744/562.46744.fna,,SAMN08773020,2003,,cattle,Good
+562.46745,ftp://ftp.bvbrc.org/genomes/562.46745/562.46745.fna,,SAMN08773018,2003,,cattle,Good
+562.46746,ftp://ftp.bvbrc.org/genomes/562.46746/562.46746.fna,,SAMN08773017,2003,,cattle,Good
+562.46747,ftp://ftp.bvbrc.org/genomes/562.46747/562.46747.fna,,SAMN08773023,2003,,cattle,Good
+562.46748,ftp://ftp.bvbrc.org/genomes/562.46748/562.46748.fna,,SAMN08773025,2006,,cattle,Good
+562.46749,ftp://ftp.bvbrc.org/genomes/562.46749/562.46749.fna,,SAMN08773022,2003,,cattle,Good
+562.46750,ftp://ftp.bvbrc.org/genomes/562.46750/562.46750.fna,,SAMN08773019,2003,,cattle,Good
+562.51584,ftp://ftp.bvbrc.org/genomes/562.51584/562.51584.fna,,SAMN10177965,,New Zealand,bovine,Good
+562.52633,ftp://ftp.bvbrc.org/genomes/562.52633/562.52633.fna,,SAMN11633027,2002,USA,cattle,Good
+562.52634,ftp://ftp.bvbrc.org/genomes/562.52634/562.52634.fna,,SAMN11633026,2006,USA,cattle,Good
+562.52635,ftp://ftp.bvbrc.org/genomes/562.52635/562.52635.fna,,SAMN11633025,2002,USA,cattle,Good
+562.52639,ftp://ftp.bvbrc.org/genomes/562.52639/562.52639.fna,,SAMN11633021,1996,France,cattle,Good
+562.52642,ftp://ftp.bvbrc.org/genomes/562.52642/562.52642.fna,,SAMN11633018,1996,France,cattle,Good
+562.5419,ftp://ftp.bvbrc.org/genomes/562.5419/562.5419.fna,SRR2239650,SAMN03177690,2011,USA,cattle,Good
+562.5420,ftp://ftp.bvbrc.org/genomes/562.5420/562.5420.fna,SRR2239649,SAMN03177689,2011,USA,cattle,Good
+562.5421,ftp://ftp.bvbrc.org/genomes/562.5421/562.5421.fna,SRR2239648,SAMN03177688,2011,USA,cattle,Good
+562.5422,ftp://ftp.bvbrc.org/genomes/562.5422/562.5422.fna,SRR2239647,SAMN03177687,2012,USA,cattle,Good
+562.5423,ftp://ftp.bvbrc.org/genomes/562.5423/562.5423.fna,SRR2239646,SAMN03177686,2012,USA,cattle,Good
+562.5424,ftp://ftp.bvbrc.org/genomes/562.5424/562.5424.fna,SRR2239645,SAMN03177685,2012,USA,cattle,Good
+562.5425,ftp://ftp.bvbrc.org/genomes/562.5425/562.5425.fna,SRR2239644,SAMN03177684,2012,USA,cattle,Good
+562.5426,ftp://ftp.bvbrc.org/genomes/562.5426/562.5426.fna,SRR2239642,SAMN03177682,2012,USA,cattle,Good
+562.5427,ftp://ftp.bvbrc.org/genomes/562.5427/562.5427.fna,SRR2239641,SAMN03177681,2012,USA,cattle,Good
+562.5428,ftp://ftp.bvbrc.org/genomes/562.5428/562.5428.fna,SRR2239640,SAMN03177680,2012,USA,cattle,Good
+562.5429,ftp://ftp.bvbrc.org/genomes/562.5429/562.5429.fna,SRR2239636,SAMN03177676,2012,USA,cattle,Good
+562.5430,ftp://ftp.bvbrc.org/genomes/562.5430/562.5430.fna,SRR2239635,SAMN03177675,2012,USA,cattle,Good
+562.5431,ftp://ftp.bvbrc.org/genomes/562.5431/562.5431.fna,SRR2239634,SAMN03177674,2012,USA,cattle,Good
+562.5432,ftp://ftp.bvbrc.org/genomes/562.5432/562.5432.fna,SRR2239633,SAMN03177673,2012,USA,cattle,Good
+562.5433,ftp://ftp.bvbrc.org/genomes/562.5433/562.5433.fna,SRR2239632,SAMN03177672,2012,USA,cattle,Good
+562.5434,ftp://ftp.bvbrc.org/genomes/562.5434/562.5434.fna,SRR2239631,SAMN03177671,2012,USA,cattle,Good
+562.5435,ftp://ftp.bvbrc.org/genomes/562.5435/562.5435.fna,SRR2239630,SAMN03177670,2012,USA,cattle,Good
+562.5436,ftp://ftp.bvbrc.org/genomes/562.5436/562.5436.fna,SRR2239629,SAMN03177669,2012,USA,cattle,Good
+562.5437,ftp://ftp.bvbrc.org/genomes/562.5437/562.5437.fna,SRR2239628,SAMN03177668,2012,USA,cattle,Good
+562.5438,ftp://ftp.bvbrc.org/genomes/562.5438/562.5438.fna,SRR2239627,SAMN03177667,2012,USA,cattle,Good
+562.5439,ftp://ftp.bvbrc.org/genomes/562.5439/562.5439.fna,SRR2239625,SAMN03177665,2012,USA,cattle,Good
+562.5440,ftp://ftp.bvbrc.org/genomes/562.5440/562.5440.fna,SRR2239624,SAMN03177664,2012,USA,cattle,Good
+562.5441,ftp://ftp.bvbrc.org/genomes/562.5441/562.5441.fna,SRR2239623,SAMN03177663,2012,USA,cattle,Good
+562.5442,ftp://ftp.bvbrc.org/genomes/562.5442/562.5442.fna,SRR2239622,SAMN03177662,2012,USA,cattle,Good
+562.5443,ftp://ftp.bvbrc.org/genomes/562.5443/562.5443.fna,SRR2239621,SAMN03177661,2012,USA,cattle,Good
+562.5444,ftp://ftp.bvbrc.org/genomes/562.5444/562.5444.fna,SRR2239620,SAMN03177660,2012,USA,cattle,Good
+562.5445,ftp://ftp.bvbrc.org/genomes/562.5445/562.5445.fna,SRR2239619,SAMN03177659,2012,USA,cattle,Good
+562.5446,ftp://ftp.bvbrc.org/genomes/562.5446/562.5446.fna,SRR2239617,SAMN03177657,2012,USA,cattle,Good
+562.5447,ftp://ftp.bvbrc.org/genomes/562.5447/562.5447.fna,SRR2239616,SAMN03177656,2012,USA,cattle,Good
+562.5448,ftp://ftp.bvbrc.org/genomes/562.5448/562.5448.fna,SRR2239613,SAMN03177653,2012,USA,cattle,Good
+562.5449,ftp://ftp.bvbrc.org/genomes/562.5449/562.5449.fna,SRR2239609,SAMN03177649,2012,USA,cattle,Good
+562.5450,ftp://ftp.bvbrc.org/genomes/562.5450/562.5450.fna,SRR2239608,SAMN03177648,2012,USA,cattle,Good
+562.5451,ftp://ftp.bvbrc.org/genomes/562.5451/562.5451.fna,SRR2239607,SAMN03177647,2012,USA,cattle,Good
+562.5452,ftp://ftp.bvbrc.org/genomes/562.5452/562.5452.fna,SRR2239606,SAMN03177646,2011,USA,cattle,Good
+562.5453,ftp://ftp.bvbrc.org/genomes/562.5453/562.5453.fna,SRR2239605,SAMN03177645,2011,USA,cattle,Good
+562.5454,ftp://ftp.bvbrc.org/genomes/562.5454/562.5454.fna,SRR2239604,SAMN03177644,2011,USA,cattle,Good
+562.5455,ftp://ftp.bvbrc.org/genomes/562.5455/562.5455.fna,SRR2239600,SAMN03177640,2011,USA,cattle,Good
+562.5456,ftp://ftp.bvbrc.org/genomes/562.5456/562.5456.fna,SRR2239599,SAMN03177639,2011,USA,cattle,Good
+562.5457,ftp://ftp.bvbrc.org/genomes/562.5457/562.5457.fna,SRR2239597,SAMN03177637,2011,USA,cattle,Good
+562.5458,ftp://ftp.bvbrc.org/genomes/562.5458/562.5458.fna,SRR2239595,SAMN03177635,2011,USA,cattle,Good
+562.5459,ftp://ftp.bvbrc.org/genomes/562.5459/562.5459.fna,SRR2239593,SAMN03177633,2011,USA,cattle,Good
+562.5460,ftp://ftp.bvbrc.org/genomes/562.5460/562.5460.fna,SRR2239592,SAMN03177632,2011,USA,cattle,Good
+562.5461,ftp://ftp.bvbrc.org/genomes/562.5461/562.5461.fna,SRR2239591,SAMN03177631,2011,USA,cattle,Good
+562.5462,ftp://ftp.bvbrc.org/genomes/562.5462/562.5462.fna,SRR2239589,SAMN03177629,2011,USA,cattle,Good
+562.5463,ftp://ftp.bvbrc.org/genomes/562.5463/562.5463.fna,SRR2239588,SAMN03177628,2011,USA,cattle,Good
+562.5464,ftp://ftp.bvbrc.org/genomes/562.5464/562.5464.fna,SRR2239587,SAMN03177627,2011,USA,cattle,Good
+562.5465,ftp://ftp.bvbrc.org/genomes/562.5465/562.5465.fna,SRR2239585,SAMN03177625,2011,USA,cattle,Good
+562.5466,ftp://ftp.bvbrc.org/genomes/562.5466/562.5466.fna,SRR2239584,SAMN03177624,2011,USA,cattle,Good
+562.5467,ftp://ftp.bvbrc.org/genomes/562.5467/562.5467.fna,SRR2239583,SAMN03177623,2011,USA,cattle,Good
+562.5468,ftp://ftp.bvbrc.org/genomes/562.5468/562.5468.fna,SRR2239581,SAMN03177621,2011,USA,cattle,Good
+562.5469,ftp://ftp.bvbrc.org/genomes/562.5469/562.5469.fna,SRR2239578,SAMN03177619,2011,USA,cattle,Good
+562.5470,ftp://ftp.bvbrc.org/genomes/562.5470/562.5470.fna,SRR2239577,SAMN03177617,2011,USA,cattle,Good
+562.5471,ftp://ftp.bvbrc.org/genomes/562.5471/562.5471.fna,SRR2239576,SAMN03177616,2011,USA,cattle,Good
+562.5671,ftp://ftp.bvbrc.org/genomes/562.5671/562.5671.fna,SRR2239643,SAMN03177683,2012,USA,cattle,Good
+562.5676,ftp://ftp.bvbrc.org/genomes/562.5676/562.5676.fna,SRR2239639,SAMN03177679,2012,USA,cattle,Good
+562.5681,ftp://ftp.bvbrc.org/genomes/562.5681/562.5681.fna,SRR2239638,SAMN03177678,2012,USA,cattle,Good
+562.56853,ftp://ftp.bvbrc.org/genomes/562.56853/562.56853.fna,ERS2025493,SAMEA104407551,2012,Germany,cattle,Good
+562.5686,ftp://ftp.bvbrc.org/genomes/562.5686/562.5686.fna,SRR2239637,SAMN03177677,2012,USA,cattle,Good
+562.56877,ftp://ftp.bvbrc.org/genomes/562.56877/562.56877.fna,ERS2025519,SAMEA104407577,2014,Germany,cattle,Good
+562.5689,ftp://ftp.bvbrc.org/genomes/562.5689/562.5689.fna,SRR2239626,SAMN03177666,2012,USA,cattle,Good
+562.5690,ftp://ftp.bvbrc.org/genomes/562.5690/562.5690.fna,SRR2239618,SAMN03177658,2012,USA,cattle,Good
+562.5691,ftp://ftp.bvbrc.org/genomes/562.5691/562.5691.fna,SRR2239615,SAMN03177655,2012,USA,cattle,Good
+562.5692,ftp://ftp.bvbrc.org/genomes/562.5692/562.5692.fna,SRR2239614,SAMN03177654,2012,USA,cattle,Good
+562.5693,ftp://ftp.bvbrc.org/genomes/562.5693/562.5693.fna,SRR2239612,SAMN03177652,2012,USA,cattle,Good
+562.5694,ftp://ftp.bvbrc.org/genomes/562.5694/562.5694.fna,SRR2239611,SAMN03177651,2012,USA,cattle,Good
+562.5695,ftp://ftp.bvbrc.org/genomes/562.5695/562.5695.fna,SRR2239610,SAMN03177650,2012,USA,cattle,Good
+562.5696,ftp://ftp.bvbrc.org/genomes/562.5696/562.5696.fna,SRR2239603,SAMN03177643,2011,USA,cattle,Good
+562.5697,ftp://ftp.bvbrc.org/genomes/562.5697/562.5697.fna,SRR2239602,SAMN03177642,2011,USA,cattle,Good
+562.5698,ftp://ftp.bvbrc.org/genomes/562.5698/562.5698.fna,SRR2239598,SAMN03177638,2011,USA,cattle,Good
+562.5699,ftp://ftp.bvbrc.org/genomes/562.5699/562.5699.fna,SRR2239596,SAMN03177636,2011,USA,cattle,Good
+562.5700,ftp://ftp.bvbrc.org/genomes/562.5700/562.5700.fna,SRR2239594,SAMN03177634,2011,USA,cattle,Good
+562.5701,ftp://ftp.bvbrc.org/genomes/562.5701/562.5701.fna,SRR2239590,SAMN03177630,2011,USA,cattle,Good
+562.5702,ftp://ftp.bvbrc.org/genomes/562.5702/562.5702.fna,SRR2239586,SAMN03177626,2011,USA,cattle,Good
+562.5703,ftp://ftp.bvbrc.org/genomes/562.5703/562.5703.fna,SRR2239582,SAMN03177622,2011,USA,cattle,Good
+562.5704,ftp://ftp.bvbrc.org/genomes/562.5704/562.5704.fna,SRR2239580,SAMN03177620,2011,USA,cattle,Good
+562.5705,ftp://ftp.bvbrc.org/genomes/562.5705/562.5705.fna,SRR2239579,SAMN03177618,2011,USA,cattle,Good
+562.5706,ftp://ftp.bvbrc.org/genomes/562.5706/562.5706.fna,SRR2239575,SAMN03177615,2011,USA,cattle,Good
+562.5708,ftp://ftp.bvbrc.org/genomes/562.5708/562.5708.fna,SRR2239601,SAMN03177641,2011,USA,cattle,Good
+562.59208,ftp://ftp.bvbrc.org/genomes/562.59208/562.59208.fna,,SAMN14470515,2019,Brazil,urine,Good
+562.59209,ftp://ftp.bvbrc.org/genomes/562.59209/562.59209.fna,,SAMN14470510,2019,Brazil,urine,Good
+562.59210,ftp://ftp.bvbrc.org/genomes/562.59210/562.59210.fna,,SAMN14486423,2019,Brazil,urine,Good
+562.59211,ftp://ftp.bvbrc.org/genomes/562.59211/562.59211.fna,,SAMN14470514,2019,Brazil,urine,Good
+562.59212,ftp://ftp.bvbrc.org/genomes/562.59212/562.59212.fna,,SAMN14470512,2019,Brazil,urine,Good
+562.62845,ftp://ftp.bvbrc.org/genomes/562.62845/562.62845.fna,,SAMN14087151,2018,Belgium,feces,Good
+562.62847,ftp://ftp.bvbrc.org/genomes/562.62847/562.62847.fna,,SAMN14087161,2018,Belgium,feces,Good
+562.62848,ftp://ftp.bvbrc.org/genomes/562.62848/562.62848.fna,,SAMN14087149,2018,Belgium,feces,Good
+562.62849,ftp://ftp.bvbrc.org/genomes/562.62849/562.62849.fna,,SAMN14087146,2017,Belgium,feces,Good
+562.62850,ftp://ftp.bvbrc.org/genomes/562.62850/562.62850.fna,,SAMN14087147,2018,Belgium,feces,Good
+562.62851,ftp://ftp.bvbrc.org/genomes/562.62851/562.62851.fna,,SAMN14087040,2017,Belgium,feces,Good
+562.62852,ftp://ftp.bvbrc.org/genomes/562.62852/562.62852.fna,,SAMN14087041,2017,Belgium,feces,Good
+562.62853,ftp://ftp.bvbrc.org/genomes/562.62853/562.62853.fna,,SAMN13876258,1987,Belgium,feces,Good
+562.62854,ftp://ftp.bvbrc.org/genomes/562.62854/562.62854.fna,,SAMN14087012,2017,Belgium,feces,Good
+562.62855,ftp://ftp.bvbrc.org/genomes/562.62855/562.62855.fna,,SAMN13876256,1987,Belgium,feces,Good
+562.62856,ftp://ftp.bvbrc.org/genomes/562.62856/562.62856.fna,,SAMN14087013,2018,Belgium,feces,Good
+562.62857,ftp://ftp.bvbrc.org/genomes/562.62857/562.62857.fna,,SAMN14087039,2016,Belgium,feces,Good
+562.62858,ftp://ftp.bvbrc.org/genomes/562.62858/562.62858.fna,,SAMN14087032,2016,Belgium,feces,Good
+562.62860,ftp://ftp.bvbrc.org/genomes/562.62860/562.62860.fna,,SAMN14087033,2016,Belgium,feces,Good
+562.62861,ftp://ftp.bvbrc.org/genomes/562.62861/562.62861.fna,,SAMN14087011,2017,Belgium,feces,Good
+562.62874,ftp://ftp.bvbrc.org/genomes/562.62874/562.62874.fna,,SAMN14087009,2017,Belgium,feces,Good
+562.62875,ftp://ftp.bvbrc.org/genomes/562.62875/562.62875.fna,,SAMN14087010,2017,Belgium,feces,Good
+562.62876,ftp://ftp.bvbrc.org/genomes/562.62876/562.62876.fna,,SAMN14086995,2017,Belgium,feces,Good
+562.62877,ftp://ftp.bvbrc.org/genomes/562.62877/562.62877.fna,,SAMN14086270,2016,Belgium,feces,Good
+562.62878,ftp://ftp.bvbrc.org/genomes/562.62878/562.62878.fna,,SAMN14086269,2015,Belgium,feces,Good
+562.62879,ftp://ftp.bvbrc.org/genomes/562.62879/562.62879.fna,,SAMN13876249,2015,Belgium,feces,Good
+562.62880,ftp://ftp.bvbrc.org/genomes/562.62880/562.62880.fna,,SAMN14086249,2015,Belgium,feces,Good
+562.62881,ftp://ftp.bvbrc.org/genomes/562.62881/562.62881.fna,,SAMN14087589,2014,Belgium,feces,Good
+562.62882,ftp://ftp.bvbrc.org/genomes/562.62882/562.62882.fna,,SAMN14086250,2015,Belgium,feces,Good
+562.62883,ftp://ftp.bvbrc.org/genomes/562.62883/562.62883.fna,,SAMN14086255,2015,Belgium,feces,Good
+562.62884,ftp://ftp.bvbrc.org/genomes/562.62884/562.62884.fna,,SAMN14086251,2015,Belgium,feces,Good
+562.62885,ftp://ftp.bvbrc.org/genomes/562.62885/562.62885.fna,,SAMN14086268,2015,Belgium,feces,Good
+562.62886,ftp://ftp.bvbrc.org/genomes/562.62886/562.62886.fna,,SAMN14086265,2015,Belgium,feces,Good
+562.62887,ftp://ftp.bvbrc.org/genomes/562.62887/562.62887.fna,,SAMN14086266,2015,Belgium,feces,Good
+562.62888,ftp://ftp.bvbrc.org/genomes/562.62888/562.62888.fna,,SAMN13876235,2012,Belgium,feces,Good
+562.62889,ftp://ftp.bvbrc.org/genomes/562.62889/562.62889.fna,,SAMN13876234,2010,Belgium,feces,Good
+562.62890,ftp://ftp.bvbrc.org/genomes/562.62890/562.62890.fna,,SAMN13876233,2009,Belgium,feces,Good
+562.62891,ftp://ftp.bvbrc.org/genomes/562.62891/562.62891.fna,,SAMN13876229,2009,Belgium,feces,Good
+562.67286,ftp://ftp.bvbrc.org/genomes/562.67286/562.67286.fna,,SAMN16454173,,USA,,Good
+562.112329,ftp://ftp.bvbrc.org/genomes/562.112329/562.112329.fna,,SAMN31185483,2022,Russia,intestine contents,Good
+562.112395,ftp://ftp.bvbrc.org/genomes/562.112395/562.112395.fna,,SAMN31310212,2020,India,,Good
+562.112397,ftp://ftp.bvbrc.org/genomes/562.112397/562.112397.fna,,SAMN31310211,2020,India,,Good
+562.114678,ftp://ftp.bvbrc.org/genomes/562.114678/562.114678.fna,,SAMN07767837,2004,Canada,cattle,Good
+562.114679,ftp://ftp.bvbrc.org/genomes/562.114679/562.114679.fna,,SAMN07806871,2004,USA,cattle,Good
+562.114681,ftp://ftp.bvbrc.org/genomes/562.114681/562.114681.fna,,SAMN07716515,2004,USA,cattle,Good
+562.134968,ftp://ftp.bvbrc.org/genomes/562.134968/562.134968.fna,,SAMN30195842,2015,Brazil,feces,Good
+562.137430,ftp://ftp.bvbrc.org/genomes/562.137430/562.137430.fna,,SAMN30195841,2015,Brazil,feces,Good
+562.138840,ftp://ftp.bvbrc.org/genomes/562.138840/562.138840.fna,,SAMN38703811,2016,China,Anal swab,Good
+562.202604,ftp://ftp.bvbrc.org/genomes/562.202604/562.202604.fna,,SAMN08407839,2017,USA,,Good
+562.204734,ftp://ftp.bvbrc.org/genomes/562.204734/562.204734.fna,,SAMN07617823,2017,USA,,Good
+562.204751,ftp://ftp.bvbrc.org/genomes/562.204751/562.204751.fna,,SAMN07617824,2017,USA,,Good
+562.206795,ftp://ftp.bvbrc.org/genomes/562.206795/562.206795.fna,,SAMN06563299,2006,USA,feces,Good

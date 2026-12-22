@@ -1,0 +1,11 @@
+model,rank,ARG,drug_class,score,score_type
+Logistic regression,1,pan_7471_v1.0.1,other_or_unknown,0.24478275164643504,coefficient |w|
+Logistic regression,2,pan_8474_v1.0.1,aminoglycoside,0.2439038370394536,coefficient |w|
+Logistic regression,3,pan_12998_v1.0.1,tetracycline,0.21109796629534505,coefficient |w|
+Logistic regression,4,pan_12459_v1.0.1,macrolide,0.20528067161980418,coefficient |w|
+Logistic regression,5,pan_5960_v1.0.1,tetracycline,0.20452818293839128,coefficient |w|
+Logistic regression,6,pan_8472_v1.0.1,other_or_unknown,0.20138433409109324,coefficient |w|
+Logistic regression,7,pan_11858_v1.0.1,other_or_unknown,0.19974218871963617,coefficient |w|
+Logistic regression,8,pan_5238_v1.0.1,aminoglycoside,0.18979829047896507,coefficient |w|
+Logistic regression,9,pan_2449_v1.0.1,macrolide,0.18290105374666446,coefficient |w|
+Logistic regression,10,pan_7218_v1.0.1,macrolide,0.18036756968045642,coefficient |w|

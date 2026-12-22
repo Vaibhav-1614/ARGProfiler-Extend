@@ -1,0 +1,16 @@
+antibiotic,Resistant,Intermediate,Susceptible,intermediate_MIC_values_mg_per_L
+amoxicillin/clavulanic acid,26,3,47,"16, 16, 16"
+ampicillin,55,0,21,
+azithromycin,1,0,75,
+cefoxitin,24,2,50,"16, 16"
+ceftiofur,23,1,52,4
+ceftriaxone,24,1,51,2
+chloramphenicol,55,0,21,
+ciprofloxacin,8,2,66,"0.5, 0.5"
+gentamicin,3,0,73,
+kanamycin,10,1,65,32
+nalidixic acid,21,0,55,
+streptomycin,75,0,1,
+sulfisoxazole,68,0,8,
+tetracycline,67,0,9,
+trimethoprim/sulfamethoxazole,13,0,63,

@@ -1,0 +1,16 @@
+antibiotic,Intermediate,Resistant,Susceptible,minority_RS
+amoxicillin/clavulanic acid,5,43,75,43
+ceftriaxone,1,41,81,41
+cefoxitin,3,40,80,40
+ceftiofur,2,39,82,39
+chloramphenicol,0,85,38,38
+ampicillin,0,89,34,34
+nalidixic acid,0,34,89,34
+trimethoprim/sulfamethoxazole,0,25,98,25
+tetracycline,0,105,18,18
+sulfisoxazole,0,107,16,16
+kanamycin,2,15,106,15
+ciprofloxacin,3,14,106,14
+gentamicin,0,6,117,6
+azithromycin,0,2,121,2
+streptomycin,0,121,2,2

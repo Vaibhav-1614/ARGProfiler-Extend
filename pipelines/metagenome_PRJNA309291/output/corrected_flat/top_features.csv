@@ -1,0 +1,11 @@
+model,feature,importance
+sklearn,class_other_or_unknown_count,0.7662359604114775
+sklearn,class_richness,0.7050487328318361
+sklearn,class_beta_lactam_ratio,0.49128170488121053
+sklearn,class_phenicol_count,0.43004950077058707
+sklearn,class_beta_lactam_count,0.3903066382600745
+sklearn,class_phenicol_ratio,0.342738043522971
+sklearn,class_sulfonamide_ratio,0.3242418645060379
+sklearn,class_sulfonamide_count,0.3242418645060378
+sklearn,class_aminoglycoside_count,0.31062019348791897
+sklearn,total_ARG_hits,0.27145874778670076

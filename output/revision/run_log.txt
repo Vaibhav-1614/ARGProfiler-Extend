@@ -1,0 +1,247 @@
+
+==================== M3 ====================
+  [M3] permutation done: Gene-level | all runs (day 1 + day 11), 60 runs
+  [M3] permutation done: Gene-level | day 1 only (before treatment)
+  [M3] permutation done: Gene-level | day 11 only
+  [M3] permutation done: Gene-level | paired change (day 11 - day 1)
+  [M3] permutation done: Gene-level | day 1 and day 11 side by side
+  [M3] permutation done: Class-level | all runs (day 1 + day 11), 60 runs
+  [M3] permutation done: Class-level | day 1 only (before treatment)
+  [M3] permutation done: Class-level | day 11 only
+  [M3] permutation done: Class-level | paired change (day 11 - day 1)
+
+[M3] same classifier, same held-out animals
+                                          scheme               model  accuracy_mean  accuracy_sd  macro_f1_mean  roc_auc_mean  roc_auc_sd  roc_auc_p2.5  roc_auc_p97.5  perm_observed_accuracy  perm_p
+ Gene-level | all runs (day 1 + day 11), 60 runs Logistic regression          0.609        0.122          0.601         0.631       0.129         0.347          0.848                   0.667   0.015
+ Gene-level | all runs (day 1 + day 11), 60 runs             XGBoost          0.570        0.132          0.560         0.587       0.143         0.249          0.833                     NaN     NaN
+ Gene-level | all runs (day 1 + day 11), 60 runs            LightGBM          0.518        0.129          0.507         0.495       0.145         0.193          0.806                     NaN     NaN
+      Gene-level | day 1 only (before treatment) Logistic regression          0.670        0.168          0.653         0.707       0.209         0.333          1.000                   0.600   0.210
+      Gene-level | day 1 only (before treatment)             XGBoost          0.715        0.148          0.695         0.809       0.149         0.497          1.000                     NaN     NaN
+      Gene-level | day 1 only (before treatment)            LightGBM          0.500        0.000          0.333         0.500       0.000         0.500          0.500                     NaN     NaN
+                        Gene-level | day 11 only Logistic regression          0.623        0.198          0.606         0.683       0.221         0.222          1.000                   0.600   0.213
+                        Gene-level | day 11 only             XGBoost          0.705        0.182          0.687         0.803       0.192         0.333          1.000                     NaN     NaN
+                        Gene-level | day 11 only            LightGBM          0.500        0.000          0.333         0.500       0.000         0.500          0.500                     NaN     NaN
+     Gene-level | paired change (day 11 - day 1) Logistic regression          0.785        0.157          0.774         0.834       0.177         0.556          1.000                   0.700   0.023
+     Gene-level | paired change (day 11 - day 1)             XGBoost          0.728        0.174          0.715         0.819       0.181         0.444          1.000                     NaN     NaN
+     Gene-level | paired change (day 11 - day 1)            LightGBM          0.500        0.000          0.333         0.500       0.000         0.500          0.500                     NaN     NaN
+      Gene-level | day 1 and day 11 side by side Logistic regression          0.787        0.163          0.774         0.837       0.168         0.497          1.000                   0.700   0.044
+      Gene-level | day 1 and day 11 side by side             XGBoost          0.762        0.157          0.747         0.861       0.154         0.556          1.000                     NaN     NaN
+      Gene-level | day 1 and day 11 side by side            LightGBM          0.500        0.000          0.333         0.500       0.000         0.500          0.500                     NaN     NaN
+Class-level | all runs (day 1 + day 11), 60 runs Logistic regression          0.487        0.121          0.474         0.522       0.123         0.306          0.737                   0.400   0.921
+Class-level | all runs (day 1 + day 11), 60 runs             XGBoost          0.491        0.142          0.475         0.509       0.161         0.206          0.820                     NaN     NaN
+Class-level | all runs (day 1 + day 11), 60 runs            LightGBM          0.390        0.109          0.375         0.355       0.124         0.132          0.583                     NaN     NaN
+     Class-level | day 1 only (before treatment) Logistic regression          0.605        0.182          0.586         0.692       0.210         0.222          1.000                   0.600   0.203
+     Class-level | day 1 only (before treatment)             XGBoost          0.597        0.160          0.567         0.661       0.206         0.275          1.000                     NaN     NaN
+     Class-level | day 1 only (before treatment)            LightGBM          0.500        0.000          0.333         0.500       0.000         0.500          0.500                     NaN     NaN
+                       Class-level | day 11 only Logistic regression          0.425        0.167          0.398         0.422       0.223         0.000          0.778                   0.367   0.884
+                       Class-level | day 11 only             XGBoost          0.447        0.178          0.409         0.427       0.240         0.000          0.889                     NaN     NaN
+                       Class-level | day 11 only            LightGBM          0.500        0.000          0.333         0.500       0.000         0.500          0.500                     NaN     NaN
+    Class-level | paired change (day 11 - day 1) Logistic regression          0.583        0.185          0.559         0.619       0.214         0.164          1.000                   0.633   0.155
+    Class-level | paired change (day 11 - day 1)             XGBoost          0.570        0.202          0.546         0.546       0.214         0.222          1.000                     NaN     NaN
+    Class-level | paired change (day 11 - day 1)            LightGBM          0.500        0.000          0.333         0.500       0.000         0.500          0.500                     NaN     NaN
+                                    paired_minus   metric  mean_difference  sd_over_folds  repeats_paired_better_of_20  min_repeat_difference  max_repeat_difference
+ Gene-level | all runs (day 1 + day 11), 60 runs accuracy            0.176          0.178                           20                  0.033                  0.333
+ Gene-level | all runs (day 1 + day 11), 60 runs  roc_auc            0.203          0.206                           20                  0.061                  0.356
+      Gene-level | day 1 only (before treatment) accuracy            0.115          0.194                           19                 -0.033                  0.233
+      Gene-level | day 1 only (before treatment)  roc_auc            0.128          0.207                           20                  0.044                  0.222
+                        Gene-level | day 11 only accuracy            0.162          0.239                           19                 -0.033                  0.367
+                        Gene-level | day 11 only  roc_auc            0.151          0.276                           20                  0.022                  0.333
+      Gene-level | day 1 and day 11 side by side accuracy           -0.002          0.166                            8                 -0.100                  0.100
+      Gene-level | day 1 and day 11 side by side  roc_auc           -0.002          0.161                            9                 -0.111                  0.089
+Class-level | all runs (day 1 + day 11), 60 runs accuracy            0.298          0.186                           20                  0.183                  0.417
+Class-level | all runs (day 1 + day 11), 60 runs  roc_auc            0.313          0.188                           20                  0.239                  0.433
+     Class-level | day 1 only (before treatment) accuracy            0.180          0.188                           20                  0.067                  0.333
+     Class-level | day 1 only (before treatment)  roc_auc            0.142          0.213                           20                  0.089                  0.222
+                       Class-level | day 11 only accuracy            0.360          0.231                           20                  0.167                  0.533
+                       Class-level | day 11 only  roc_auc            0.412          0.287                           20                  0.267                  0.600
+    Class-level | paired change (day 11 - day 1) accuracy            0.202          0.192                           20                  0.067                  0.333
+    Class-level | paired change (day 11 - day 1)  roc_auc            0.216          0.211                           20                  0.111                  0.356
+
+==================== M4 ====================
+
+[M4] nested CV, metagenome
+                                                                        0                         1                                           2
+scheme                        Gene-level | paired change (day 11 - day 1)  Gene-level | day 11 only  Gene-level | day 1 only (before treatment)
+n_folds                                                               100                       100                                         100
+accuracy_mean                                                       0.728                      0.66                                        0.67
+accuracy_sd                                                         0.182                     0.207                                       0.168
+accuracy_p2.5                                                       0.333                     0.333                                       0.333
+accuracy_p97.5                                                        1.0                       1.0                                         1.0
+macro_f1_mean                                                       0.713                     0.639                                       0.656
+macro_f1_sd                                                         0.197                     0.224                                       0.177
+macro_f1_p2.5                                                       0.333                      0.25                                        0.29
+macro_f1_p97.5                                                        1.0                       1.0                                         1.0
+roc_auc_mean                                                        0.789                     0.728                                       0.719
+roc_auc_sd                                                          0.198                     0.235                                       0.191
+roc_auc_p2.5                                                        0.386                     0.164                                       0.333
+roc_auc_p97.5                                                         1.0                       1.0                                         1.0
+selected_Logistic regression                                           58                        31                                          57
+selected_XGBoost                                                       42                        69                                          43
+selected_LightGBM                                                       0                         0                                           0
+
+==================== I5 ====================
+
+[I5] CMY templates in the matrix (>=95% coverage)
+        template                                                                                                     annotation  reads_76_strain_cohort  reads_all_75  assembly_all_47
+pan_12468_v1.0.1                                                  megares|meg_1974|drugs|betalactams|class_c_betalactamases|cmy                      14            14                0
+ pan_1927_v1.0.1 amrfinderplus|446899258|wp_000976514.1|ng_048814.1|1|1|blacmy-2|blacmy|class_c_beta-lactamase_cmy-2|card_amr|g                       1             1                0
+ pan_9467_v1.0.1                                                  megares|meg_1989|drugs|betalactams|class_c_betalactamases|cmy                       2             2               15
+   pan_87_v1.0.1 amrfinderplus|1028104508|wp_063859829.1|ng_048817.1|1|1|blacmy-22|blacmy|class_c_beta-lactamase_cmy-22|arganno                       1             1                0
+records with .res found: 122 of 122
+                                                                          0                                  1                                                2                                        3                                  4                                                5                                        6                                  7                                                8                                        9                                  10                                               11
+antibiotic                                       amoxicillin_clavulanic_acid        amoxicillin_clavulanic_acid                      amoxicillin_clavulanic_acid                              ceftriaxone                        ceftriaxone                                      ceftriaxone                                cefoxitin                          cefoxitin                                        cefoxitin                                ceftiofur                          ceftiofur                                        ceftiofur
+carriage_definition                  top template pan_12468 (>=95% coverage)  any CMY template (>=95% coverage)  any CMY template reported by KMA (any coverage)  top template pan_12468 (>=95% coverage)  any CMY template (>=95% coverage)  any CMY template reported by KMA (any coverage)  top template pan_12468 (>=95% coverage)  any CMY template (>=95% coverage)  any CMY template reported by KMA (any coverage)  top template pan_12468 (>=95% coverage)  any CMY template (>=95% coverage)  any CMY template reported by KMA (any coverage)
+resistant_strains                                                         26                                 26                                               26                                       24                                 24                                               24                                       24                                 24                                               24                                       23                                 23                                               23
+resistant_carriers                                                        14                                 17                                               23                                       14                                 17                                               23                                       14                                 17                                               23                                       13                                 16                                               22
+susceptible_strains                                                       47                                 47                                               47                                       51                                 51                                               51                                       50                                 50                                               50                                       52                                 52                                               52
+susceptible_carriers                                                       0                                  0                                                0                                        0                                  0                                                0                                        0                                  0                                                0                                        0                                  0                                                0
+mean_TP_per_repeat                                                      17.9                               17.9                                             17.9                                     16.3                               16.3                                             16.3                                     15.3                               15.3                                             15.3                                     14.8                               14.8                                             14.8
+mean_TP_carriers                                                        11.9                               13.0                                             16.3                                     12.8                               13.5                                             15.4                                     12.8                               13.7                                             15.3                                     11.0                               11.6                                             13.9
+mean_TP_non_carriers                                                     6.0                                4.9                                              1.6                                      3.5                                2.8                                              0.9                                      2.5                                1.6                                              0.0                                      3.8                                3.2                                              0.9
+sensitivity_in_carriers                                                 0.85                              0.765                                            0.709                                    0.914                              0.794                                             0.67                                    0.914                              0.806                                            0.665                                    0.846                              0.725                                            0.632
+sensitivity_in_non_carriers                                              0.5                              0.544                                            0.533                                     0.35                                0.4                                              0.9                                     0.25                              0.229                                              0.0                                     0.38                              0.457                                              0.9
+false_positive_rate_in_carriers                                          NaN                                NaN                                              NaN                                      NaN                                NaN                                              NaN                                      NaN                                NaN                                              NaN                                      NaN                                NaN                                              NaN
+false_positive_rate_in_non_carriers                                    0.077                              0.077                                            0.077                                    0.039                              0.039                                            0.039                                    0.034                              0.034                                            0.034                                    0.054                              0.054                                            0.054
+reads_templates                   assembly_templates
+                                                        31
+                                  pan_9467_v1.0.1        5
+pan_12468_v1.0.1                  pan_9467_v1.0.1        8
+pan_12468_v1.0.1;pan_9467_v1.0.1  pan_9467_v1.0.1        1
+pan_87_v1.0.1                     pan_9467_v1.0.1        1
+
+==================== I4 ====================
+  [I4] amoxicillin_clavulanic_acid done
+  [I4] ceftriaxone done
+  [I4] cefoxitin done
+  [I4] ceftiofur done
+  [I4] chloramphenicol done
+  [I4] ampicillin done
+  [I4] nalidixic_acid done
+
+[I4] strain-disjoint transfer on the paired strains (test strains never in training)
+                 antibiotic  n_strains  resistant train_source test_source  balanced_accuracy_mean  sensitivity_mean  specificity_mean  roc_auc_mean most_selected_model
+amoxicillin_clavulanic_acid         44         17        reads       reads                   0.757             0.676             0.837         0.842             XGBoost
+amoxicillin_clavulanic_acid         44         17        reads    assembly                   0.726             0.700             0.752         0.777             XGBoost
+amoxicillin_clavulanic_acid         44         17     assembly       reads                   0.569             0.241             0.896         0.619             XGBoost
+amoxicillin_clavulanic_acid         44         17     assembly    assembly                   0.906             0.871             0.941         0.947             XGBoost
+                ceftriaxone         46         17        reads       reads                   0.758             0.665             0.852         0.845             XGBoost
+                ceftriaxone         46         17        reads    assembly                   0.751             0.765             0.738         0.802             XGBoost
+                ceftriaxone         46         17     assembly       reads                   0.547             0.159             0.934         0.600             XGBoost
+                ceftriaxone         46         17     assembly    assembly                   0.905             0.859             0.952         0.943             XGBoost
+                  cefoxitin         45         16        reads       reads                   0.719             0.606             0.831         0.843             XGBoost
+                  cefoxitin         45         16        reads    assembly                   0.690             0.694             0.686         0.778             XGBoost
+                  cefoxitin         45         16     assembly       reads                   0.533             0.069             0.997         0.653             XGBoost
+                  cefoxitin         45         16     assembly    assembly                   0.967             0.938             0.997         0.969             XGBoost
+                  ceftiofur         45         16        reads       reads                   0.774             0.706             0.841         0.858             XGBoost
+                  ceftiofur         45         16        reads    assembly                   0.745             0.806             0.683         0.801             XGBoost
+                  ceftiofur         45         16     assembly       reads                   0.566             0.181             0.952         0.643             XGBoost
+                  ceftiofur         45         16     assembly    assembly                   0.891             0.844             0.938         0.939             XGBoost
+            chloramphenicol         46         29        reads       reads                   0.735             0.852             0.618         0.844             XGBoost
+            chloramphenicol         46         29        reads    assembly                   0.719             0.703             0.735         0.804             XGBoost
+            chloramphenicol         46         29     assembly       reads                   0.640             0.662             0.618         0.715             XGBoost
+            chloramphenicol         46         29     assembly    assembly                   0.736             0.790             0.682         0.824             XGBoost
+                 ampicillin         46         34        reads       reads                   0.653             0.915             0.392         0.704 Logistic regression
+                 ampicillin         46         34        reads    assembly                   0.514             0.971             0.058         0.596 Logistic regression
+                 ampicillin         46         34     assembly       reads                   0.532             0.556             0.508         0.594             XGBoost
+                 ampicillin         46         34     assembly    assembly                   0.731             0.953             0.508         0.902             XGBoost
+             nalidixic_acid         46         12        reads       reads                   0.582             0.275             0.888         0.655 Logistic regression
+             nalidixic_acid         46         12        reads    assembly                   0.557             0.175             0.938         0.743 Logistic regression
+             nalidixic_acid         46         12     assembly       reads                   0.649             0.375             0.924         0.737 Logistic regression
+             nalidixic_acid         46         12     assembly    assembly                   0.671             0.442             0.900         0.778 Logistic regression
+
+==================== I2 ====================
+  [I2] amoxicillin_clavulanic_acid: BA 0.776  AUC 0.869
+  [I2] ceftriaxone: BA 0.802  AUC 0.907
+  [I2] cefoxitin: BA 0.772  AUC 0.908
+  [I2] ceftiofur: BA 0.769  AUC 0.882
+  [I2] chloramphenicol: BA 0.840  AUC 0.929
+  [I2] ampicillin: BA 0.711  AUC 0.771
+  [I2] nalidixic_acid: BA 0.625  AUC 0.608
+
+[I2] nested CV, 76 strains
+                 antibiotic  n  resistant  accuracy_mean  accuracy_sd  balanced_accuracy_mean  balanced_accuracy_sd  sensitivity_mean  sensitivity_sd  specificity_mean  specificity_sd  macro_f1_mean  macro_f1_sd  roc_auc_mean  roc_auc_sd   TP   FN   FP   TN  selected_Logistic regression  selected_XGBoost  selected_LightGBM
+amoxicillin_clavulanic_acid 73         26          0.818        0.099                   0.776                 0.121             0.631           0.224             0.920           0.093          0.781        0.126         0.869       0.128 16.4  9.6  3.7 43.3                             9                39                  2
+                ceftriaxone 75         24          0.857        0.087                   0.802                 0.115             0.650           0.214             0.955           0.069          0.816        0.118         0.907       0.093 15.6  8.4  2.3 48.7                             4                46                  0
+                  cefoxitin 74         24          0.838        0.089                   0.772                 0.119             0.585           0.216             0.960           0.060          0.787        0.128         0.908       0.091 14.0 10.0  2.0 48.0                             5                45                  0
+                  ceftiofur 75         23          0.833        0.088                   0.769                 0.115             0.600           0.211             0.939           0.079          0.781        0.119         0.882       0.104 13.7  9.3  3.2 48.8                             8                42                  0
+            chloramphenicol 76         55          0.874        0.089                   0.840                 0.134             0.918           0.073             0.761           0.262          0.833        0.130         0.929       0.074 50.5  4.5  5.1 15.9                             3                45                  2
+                 ampicillin 76         55          0.802        0.086                   0.711                 0.121             0.915           0.080             0.507           0.234          0.716        0.133         0.771       0.140 50.3  4.7 10.4 10.6                            44                 6                  0
+             nalidixic_acid 76         21          0.748        0.084                   0.625                 0.119             0.352           0.235             0.898           0.085          0.621        0.139         0.608       0.156  7.4 13.6  5.6 49.4                            46                 4                  0
+
+==================== I3 ====================
+  [I3] amoxicillin_clavulanic_acid done
+  [I3] ceftriaxone done
+  [I3] cefoxitin done
+  [I3] ceftiofur done
+  [I3] chloramphenicol done
+  [I3] ampicillin done
+  [I3] nalidixic_acid done
+
+[I3] all 122 records, split by record vs by strain (strain-weighted test metrics)
+                                                accuracy_mean                      balanced_accuracy_mean                      roc_auc_mean                     
+split                                               by record by strain difference              by record by strain difference    by record by strain difference
+antibiotic                  model                                                                                                                               
+amoxicillin_clavulanic_acid LightGBM                    0.769     0.730      0.039                  0.754     0.699      0.055        0.820     0.764      0.056
+                            Logistic regression         0.859     0.782      0.076                  0.832     0.734      0.098        0.936     0.841      0.095
+                            XGBoost                     0.899     0.878      0.020                  0.885     0.863      0.022        0.968     0.952      0.016
+ampicillin                  LightGBM                    0.798     0.779      0.020                  0.689     0.674      0.015        0.764     0.730      0.034
+                            Logistic regression         0.879     0.819      0.060                  0.809     0.733      0.076        0.902     0.781      0.120
+                            XGBoost                     0.814     0.783      0.031                  0.712     0.682      0.030        0.818     0.760      0.059
+cefoxitin                   LightGBM                    0.785     0.725      0.060                  0.758     0.676      0.082        0.824     0.739      0.085
+                            Logistic regression         0.871     0.790      0.081                  0.836     0.721      0.115        0.945     0.849      0.097
+                            XGBoost                     0.929     0.879      0.050                  0.905     0.845      0.061        0.983     0.949      0.034
+ceftiofur                   LightGBM                    0.794     0.735      0.059                  0.754     0.681      0.073        0.824     0.747      0.077
+                            Logistic regression         0.866     0.805      0.061                  0.816     0.722      0.095        0.942     0.837      0.105
+                            XGBoost                     0.926     0.882      0.044                  0.903     0.839      0.064        0.969     0.949      0.020
+ceftriaxone                 LightGBM                    0.783     0.730      0.053                  0.745     0.686      0.059        0.824     0.722      0.103
+                            Logistic regression         0.882     0.802      0.081                  0.847     0.737      0.110        0.942     0.844      0.098
+                            XGBoost                     0.933     0.911      0.022                  0.913     0.884      0.029        0.975     0.955      0.020
+chloramphenicol             LightGBM                    0.873     0.837      0.036                  0.851     0.795      0.056        0.943     0.917      0.026
+                            Logistic regression         0.907     0.820      0.087                  0.857     0.742      0.116        0.968     0.884      0.084
+                            XGBoost                     0.931     0.907      0.024                  0.932     0.894      0.038        0.980     0.955      0.025
+nalidixic_acid              LightGBM                    0.730     0.693      0.036                  0.611     0.566      0.045        0.705     0.618      0.087
+                            Logistic regression         0.828     0.779      0.049                  0.747     0.696      0.051        0.799     0.688      0.112
+                            XGBoost                     0.749     0.715      0.034                  0.630     0.594      0.036        0.737     0.626      0.111
+                 antibiotic               model  test_record_has_twin_in_training  n_predictions  accuracy  sensitivity  specificity
+amoxicillin_clavulanic_acid Logistic regression                             False            476     0.773        0.481        0.916
+amoxicillin_clavulanic_acid Logistic regression                              True            694     0.918        0.865        0.952
+amoxicillin_clavulanic_acid             XGBoost                             False            476     0.821        0.654        0.903
+amoxicillin_clavulanic_acid             XGBoost                              True            694     0.951        0.942        0.957
+amoxicillin_clavulanic_acid            LightGBM                             False            476     0.689        0.538        0.762
+amoxicillin_clavulanic_acid            LightGBM                              True            694     0.831        0.788        0.860
+                ceftriaxone Logistic regression                             False            448     0.799        0.522        0.923
+                ceftriaxone Logistic regression                              True            762     0.920        0.838        0.965
+                ceftriaxone             XGBoost                             False            448     0.893        0.703        0.977
+                ceftriaxone             XGBoost                              True            762     0.953        0.919        0.971
+                ceftriaxone            LightGBM                             False            448     0.699        0.399        0.832
+                ceftriaxone            LightGBM                              True            762     0.831        0.739        0.882
+                  cefoxitin Logistic regression                             False            442     0.769        0.402        0.909
+                  cefoxitin Logistic regression                              True            748     0.930        0.860        0.972
+                  cefoxitin             XGBoost                             False            442     0.878        0.648        0.966
+                  cefoxitin             XGBoost                              True            748     0.964        0.914        0.994
+                  cefoxitin            LightGBM                             False            442     0.710        0.459        0.806
+                  cefoxitin            LightGBM                              True            748     0.837        0.770        0.877
+                  ceftiofur Logistic regression                             False            450     0.762        0.325        0.932
+                  ceftiofur Logistic regression                              True            750     0.915        0.807        0.973
+                  ceftiofur             XGBoost                             False            450     0.893        0.698        0.969
+                  ceftiofur             XGBoost                              True            750     0.947        0.905        0.969
+                  ceftiofur            LightGBM                             False            450     0.680        0.294        0.830
+                  ceftiofur            LightGBM                              True            750     0.859        0.803        0.889
+            chloramphenicol Logistic regression                             False            468     0.853        0.972        0.454
+            chloramphenicol Logistic regression                              True            752     0.924        0.979        0.827
+            chloramphenicol             XGBoost                             False            468     0.934        0.967        0.824
+            chloramphenicol             XGBoost                              True            752     0.920        0.892        0.971
+            chloramphenicol            LightGBM                             False            468     0.876        0.942        0.657
+            chloramphenicol            LightGBM                              True            752     0.860        0.875        0.835
+                 ampicillin Logistic regression                             False            486     0.846        0.967        0.568
+                 ampicillin Logistic regression                              True            734     0.895        0.955        0.714
+                 ampicillin             XGBoost                             False            486     0.800        0.929        0.507
+                 ampicillin             XGBoost                              True            734     0.823        0.931        0.495
+                 ampicillin            LightGBM                             False            486     0.798        0.941        0.473
+                 ampicillin            LightGBM                              True            734     0.797        0.915        0.440
+             nalidixic_acid Logistic regression                             False            492     0.742        0.375        0.894
+             nalidixic_acid Logistic regression                              True            728     0.880        0.720        0.935
+             nalidixic_acid             XGBoost                             False            492     0.654        0.208        0.839
+             nalidixic_acid             XGBoost                              True            728     0.805        0.489        0.913
+             nalidixic_acid            LightGBM                             False            492     0.665        0.243        0.839
+             nalidixic_acid            LightGBM                              True            728     0.772        0.446        0.884

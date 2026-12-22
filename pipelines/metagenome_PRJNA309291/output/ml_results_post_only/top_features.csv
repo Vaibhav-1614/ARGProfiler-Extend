@@ -1,0 +1,11 @@
+model,feature,importance
+xgb,class_richness,0.11991044878959656
+xgb,class_trimethoprim_count,0.09881910681724548
+xgb,total_ARG_hits,0.07739143818616867
+xgb,class_efflux_count,0.0712384581565857
+xgb,class_tetracycline_ratio,0.07000091671943665
+xgb,class_other_or_unknown_count,0.06867221742868423
+xgb,class_other_or_unknown_ratio,0.06778856366872787
+xgb,class_tetracycline_count,0.05649944394826889
+xgb,class_macrolide_count,0.05566186085343361
+xgb,class_macrolide_ratio,0.05474136769771576

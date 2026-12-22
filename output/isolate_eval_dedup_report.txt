@@ -1,0 +1,104 @@
+Matrix: 76 isolates x 434 genes
+source
+reads       75
+assembly     1
+
+Class distributions...
+Evaluating all models (unweighted)...
+  [dedup] amoxicillin_clavulanic_acid: done
+  [dedup] ceftriaxone: done
+  [dedup] cefoxitin: done
+  [dedup] ceftiofur: done
+  [dedup] chloramphenicol: done
+  [dedup] ampicillin: done
+  [dedup] nalidixic_acid: done
+Evaluating all models (class-weighted)...
+  [dedup_balanced] amoxicillin_clavulanic_acid: done
+  [dedup_balanced] ceftriaxone: done
+  [dedup_balanced] cefoxitin: done
+  [dedup_balanced] ceftiofur: done
+  [dedup_balanced] chloramphenicol: done
+  [dedup_balanced] ampicillin: done
+  [dedup_balanced] nalidixic_acid: done
+
+
+============================================================================================================
+TABLE 1. CLASS DISTRIBUTION (76-isolate deduplicated cohort)
+============================================================================================================
+Antibiotic           n    R    S      %R   ratio   evaluable
+------------------------------------------------------------------------------------------------------------
+Amox/clav           73   26   47   35.6%    1.8:1         yes
+Ceftriaxone         75   24   51   32.0%    2.1:1         yes
+Cefoxitin           74   24   50   32.4%    2.1:1         yes
+Ceftiofur           75   23   52   30.7%    2.3:1         yes
+Chloramphenicol     76   55   21   72.4%    2.6:1         yes
+Ampicillin          76   55   21   72.4%    2.6:1         yes
+Nalidixic acid      76   21   55   27.6%    2.6:1         yes
+Trimeth/sulfa       76   13   63   17.1%    4.8:1    no (<15)
+Tetracycline        76   67    9   88.2%    7.4:1    no (<15)
+Sulfisoxazole       76   68    8   89.5%    8.5:1    no (<15)
+Kanamycin           75   10   65   13.3%    6.5:1    no (<15)
+
+============================================================================================================
+TABLE 2. BEST MODEL PER ANTIBIOTIC -- FULL METRICS
+============================================================================================================
+Antibiotic       Model       Acc  BalAcc  Prec   Rec  Spec    F1   mF1   AUC   Confusion (per repeat)
+------------------------------------------------------------------------------------------------------------
+Amox/clav        XGBoost   0.840   0.805 0.852 0.687 0.923 0.745 0.813 0.917   TP  17.9  FN   8.1 | FP   3.6  TN  43.4
+Ceftriaxone      XGBoost   0.871   0.821 0.901 0.681 0.961 0.757 0.834 0.920   TP  16.3  FN   7.7 | FP   2.0  TN  49.0
+Cefoxitin        XGBoost   0.860   0.803 0.921 0.640 0.966 0.737 0.820 0.930   TP  15.3  FN   8.7 | FP   1.7  TN  48.3
+Ceftiofur        XGBoost   0.853   0.799 0.861 0.651 0.946 0.723 0.811 0.902   TP  14.8  FN   8.2 | FP   2.8  TN  49.2
+Chloramphenicol  XGBoost   0.883   0.857 0.929 0.918 0.796 0.920 0.848 0.940   TP  50.5  FN   4.5 | FP   4.4  TN  16.6
+Ampicillin       LogReg    0.812   0.721 0.838 0.925 0.516 0.877 0.728 0.780   TP  50.9  FN   4.1 | FP  10.2  TN  10.8
+Nalidixic acid   LogReg    0.752   0.631 0.558 0.362 0.900 0.417 0.628 0.627   TP   7.6  FN  13.4 | FP   5.5  TN  49.5
+
+============================================================================================================
+TABLE 3. BEST MODEL +/- SD
+============================================================================================================
+Amox/clav        XGBoost     0.840+/-0.091   0.805+/-0.108   0.813+/-0.107   0.917+/-0.081
+Ceftriaxone      XGBoost     0.871+/-0.083   0.821+/-0.113   0.834+/-0.113   0.920+/-0.085
+Cefoxitin        XGBoost     0.860+/-0.066   0.803+/-0.091   0.820+/-0.092   0.930+/-0.057
+Ceftiofur        XGBoost     0.853+/-0.089   0.799+/-0.115   0.811+/-0.117   0.902+/-0.097
+Chloramphenicol  XGBoost     0.883+/-0.080   0.857+/-0.120   0.848+/-0.116   0.940+/-0.058
+Ampicillin       LogReg      0.812+/-0.080   0.721+/-0.118   0.728+/-0.131   0.780+/-0.135
+Nalidixic acid   LogReg      0.752+/-0.086   0.631+/-0.121   0.628+/-0.142   0.627+/-0.147
+
+============================================================================================================
+TABLE 4. ALL THREE MODELS (unweighted)
+============================================================================================================
+Amox/clav        LogReg      0.731   0.671  0.465  0.878  0.667  0.790
+                 XGBoost     0.840   0.805  0.687  0.923  0.813  0.917
+                 LightGBM    0.708   0.661  0.495  0.827  0.660  0.713
+Ceftriaxone      LogReg      0.752   0.669  0.436  0.902  0.666  0.812
+                 XGBoost     0.871   0.821  0.681  0.961  0.834  0.920
+                 LightGBM    0.716   0.634  0.407  0.860  0.630  0.708
+Cefoxitin        LogReg      0.757   0.672  0.432  0.912  0.673  0.814
+                 XGBoost     0.860   0.803  0.640  0.966  0.820  0.930
+                 LightGBM    0.699   0.617  0.387  0.848  0.614  0.715
+Ceftiofur        LogReg      0.763   0.669  0.422  0.916  0.670  0.806
+                 XGBoost     0.853   0.799  0.651  0.946  0.811  0.902
+                 LightGBM    0.695   0.594  0.335  0.854  0.586  0.698
+Chloramphenicol  LogReg      0.800   0.702  0.922  0.482  0.711  0.890
+                 XGBoost     0.883   0.857  0.918  0.796  0.848  0.940
+                 LightGBM    0.810   0.744  0.893  0.596  0.740  0.885
+Ampicillin       LogReg      0.812   0.721  0.925  0.516  0.728  0.780
+                 XGBoost     0.778   0.690  0.887  0.492  0.693  0.765
+                 LightGBM    0.718   0.590  0.876  0.304  0.581  0.646
+Nalidixic acid   LogReg      0.752   0.631  0.362  0.900  0.628  0.627
+                 XGBoost     0.699   0.572  0.291  0.853  0.559  0.592
+                 LightGBM    0.681   0.500  0.099  0.902  0.465  0.440
+
+============================================================================================================
+TABLE 5. CLASS-WEIGHT SENSITIVITY (best model, unweighted vs balanced)
+============================================================================================================
+Antibiotic          unweighted: Rec/Spec/BalAcc/AUC     balanced: Rec/Spec/BalAcc/AUC  d BalAcc
+------------------------------------------------------------------------------------------------------------
+Amox/clav        0.687 / 0.923 / 0.805 / 0.917 (XGBoost)0.757 / 0.893 / 0.825 / 0.921 (XGBoost)    +0.020
+Ceftriaxone      0.681 / 0.961 / 0.821 / 0.920 (XGBoost)0.708 / 0.931 / 0.819 / 0.911 (XGBoost)    -0.001
+Cefoxitin        0.640 / 0.966 / 0.803 / 0.930 (XGBoost)0.701 / 0.944 / 0.823 / 0.931 (XGBoost)    +0.020
+Ceftiofur        0.651 / 0.946 / 0.799 / 0.902 (XGBoost)0.718 / 0.928 / 0.823 / 0.906 (XGBoost)    +0.024
+Chloramphenicol  0.918 / 0.796 / 0.857 / 0.940 (XGBoost)0.851 / 0.825 / 0.838 / 0.912 (XGBoost)    -0.019
+Ampicillin       0.925 / 0.516 / 0.721 / 0.780 (LogReg)0.909 / 0.541 / 0.725 / 0.781 (LogReg)    +0.004
+Nalidixic acid   0.362 / 0.900 / 0.631 / 0.627 (LogReg)0.399 / 0.882 / 0.640 / 0.624 (LogReg)    +0.009
+
+CSV outputs written to output\isolate_eval_dedup

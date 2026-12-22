@@ -1,0 +1,1846 @@
+genome_id,antibiotic,mic_sign,mic_value,unit,testing_standard,phenotype
+562.26272,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26272,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26274,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26277,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26272,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26274,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26272,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26277,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26277,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.26275,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.26273,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26272,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26272,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.26273,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26278,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26277,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26275,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26273,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26277,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26275,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.26276,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26272,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26274,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26275,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26275,nalidixic acid,=,32.0,mg/L,CLSI,Resistant
+562.26272,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26275,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26277,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26278,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26277,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26275,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26273,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26273,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26277,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26275,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26276,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26274,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26276,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26274,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26275,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26278,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26278,ciprofloxacin,=,0.03,mg/L,CLSI,Susceptible
+562.26274,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26278,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26277,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26273,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26274,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26278,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26276,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.26275,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26276,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26273,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26276,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26272,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26274,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26278,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26273,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26275,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26275,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26274,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26273,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26274,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26272,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26275,ciprofloxacin,=,0.12,mg/L,CLSI,Susceptible
+562.26276,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26272,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26276,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26273,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26277,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26274,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26278,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26278,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26276,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26276,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26278,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26272,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26278,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26278,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26272,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26275,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26277,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26277,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26273,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.26276,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26277,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26275,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.26278,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26278,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26272,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26273,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26278,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26274,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26276,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26274,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.26276,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26277,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26276,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26273,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26273,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26276,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26273,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26274,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26272,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26277,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26274,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26282,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26298,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.26317,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26289,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26281,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26293,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26301,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26308,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26301,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26306,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26314,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26313,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26283,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26305,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26316,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26301,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26292,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.26301,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26291,nalidixic acid,=,32.0,mg/L,CLSI,Resistant
+562.26283,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26296,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26281,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26318,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26290,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26284,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26290,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26289,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26306,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26318,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26296,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26311,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26312,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26281,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26313,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.26314,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26313,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26308,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26292,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26287,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26305,amoxicillin/clavulanic acid,=,16.0,mg/L,CLSI,Intermediate
+562.26293,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26309,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26310,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26295,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26309,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26293,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26315,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.26304,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.26312,amoxicillin/clavulanic acid,<=,1.0,mg/L,CLSI,Susceptible
+562.26280,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.26294,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26296,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26298,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26305,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26298,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26304,ciprofloxacin,=,0.5,mg/L,CLSI,Intermediate
+562.26313,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26307,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26288,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26289,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26314,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26297,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26288,amoxicillin/clavulanic acid,=,16.0,mg/L,CLSI,Intermediate
+562.26281,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26310,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26307,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26280,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26306,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26298,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26315,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26313,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26306,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.26311,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26302,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26310,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26292,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26312,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26283,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.26316,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26279,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26312,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26307,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26313,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26290,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26306,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26285,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26280,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26310,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26285,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26305,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26301,sulfisoxazole,=,32.0,mg/L,CLSI,Susceptible
+562.26310,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26297,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.26308,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26310,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26302,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26288,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26315,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26297,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26291,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.26306,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26303,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26287,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26306,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.26293,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26308,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26318,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26313,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26280,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26282,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26317,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26292,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26305,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26315,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26308,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26307,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26298,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.26305,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26298,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26316,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26307,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26303,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26287,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26314,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26306,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26294,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.26317,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26293,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26309,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26283,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.26302,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26296,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26316,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26295,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26303,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26284,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26297,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26310,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26295,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26316,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26307,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26279,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26293,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.26287,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26281,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26298,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.26302,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26300,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26317,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26301,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26304,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26308,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26296,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26315,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26284,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26284,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26282,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26315,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26281,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26303,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26315,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26279,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26290,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26316,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.26304,gentamicin,>,16.0,mg/L,CLSI,Resistant
+562.26289,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26286,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26317,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26301,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26302,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26296,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26295,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.26310,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26298,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26284,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26300,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26310,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26297,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26279,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26318,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26299,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26286,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26283,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.26312,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.26286,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.26298,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26291,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26300,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26283,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26301,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26302,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26311,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26314,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26295,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26287,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26295,kanamycin,=,32.0,mg/L,CLSI,Intermediate
+562.26297,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26306,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26292,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26308,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26306,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26290,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26317,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26299,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26315,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26307,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26293,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26281,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.26312,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.26315,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26309,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26313,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26298,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26288,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26296,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26292,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26295,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26302,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26300,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26297,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26294,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26304,nalidixic acid,=,16.0,mg/L,CLSI,Susceptible
+562.26303,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26294,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26308,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26305,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.26311,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26285,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26294,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26287,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26300,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26302,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.26282,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.26289,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26281,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26292,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.26310,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26291,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26286,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26299,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26280,cefoxitin,=,2.0,mg/L,CLSI,Susceptible
+562.26314,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.26318,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26318,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26315,amoxicillin/clavulanic acid,<=,1.0,mg/L,CLSI,Susceptible
+562.26305,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26289,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26287,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.26296,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26297,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26286,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26293,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26313,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26302,gentamicin,=,2.0,mg/L,CLSI,Susceptible
+562.26288,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26287,nalidixic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26297,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26287,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26308,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26305,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26312,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26287,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26309,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26280,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26296,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26284,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26295,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26317,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26282,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26318,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26303,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26281,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26285,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26298,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26291,ciprofloxacin,=,0.06,mg/L,CLSI,Susceptible
+562.26300,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26289,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26290,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26295,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26287,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26306,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26304,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26304,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26315,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26289,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26297,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26291,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26316,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26302,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.26279,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26293,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26288,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26303,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26299,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26288,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26285,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26298,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26285,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26303,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26311,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26279,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26291,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26296,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26305,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26285,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26281,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26282,streptomycin,=,8.0,mg/L,NARMS,Susceptible
+562.26286,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26287,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26291,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26309,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26285,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26283,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26288,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26303,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.26294,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26289,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26301,ceftriaxone,=,32.0,mg/L,CLSI,Resistant
+562.26288,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26282,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.26292,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26315,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26301,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26299,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26289,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26316,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26293,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26294,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.26311,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26308,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26299,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26301,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26299,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26294,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26312,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26317,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26281,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26310,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26280,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26280,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26290,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26290,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26300,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26292,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26310,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26292,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26317,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26313,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26290,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26295,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26284,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.26286,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26313,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26288,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26290,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26286,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26279,ceftiofur,=,4.0,mg/L,NARMS,Intermediate
+562.26280,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26280,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26303,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26317,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.26294,gentamicin,=,16.0,mg/L,CLSI,Resistant
+562.26312,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26318,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26282,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26301,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26307,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26305,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26302,ceftriaxone,=,32.0,mg/L,CLSI,Resistant
+562.26290,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26299,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26303,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.26304,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26281,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26300,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26289,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26292,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26295,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26293,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26284,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26303,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26292,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26302,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26307,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.26297,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26279,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26316,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26314,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.26308,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26286,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26286,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.26282,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26294,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26282,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26284,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26313,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26287,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26316,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26287,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.26280,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26316,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26308,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26283,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26316,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26296,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26286,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26292,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26304,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.26280,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26283,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26305,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26307,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26304,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.26289,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26280,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.26291,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26311,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.26288,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26317,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26286,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26291,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26282,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26282,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26285,chloramphenicol,=,32.0,mg/L,CLSI,Resistant
+562.26283,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26288,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26287,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26311,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.26279,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26300,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26302,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26279,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26279,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26301,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26307,cefoxitin,=,16.0,mg/L,CLSI,Intermediate
+562.26295,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26315,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.26304,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26299,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26314,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26281,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26290,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26284,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26314,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26303,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26315,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26295,gentamicin,=,2.0,mg/L,CLSI,Susceptible
+562.26310,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26304,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26284,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.26291,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26296,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26285,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.26293,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26299,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26314,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26311,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26301,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26288,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26279,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.26299,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.26307,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.26318,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26309,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26301,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26286,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26284,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26307,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.26308,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26305,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26308,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26312,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26304,ceftriaxone,=,32.0,mg/L,CLSI,Resistant
+562.26282,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26314,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26306,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26300,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26282,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26299,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26286,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26318,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26286,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26303,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26279,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26279,nalidixic acid,=,1.0,mg/L,CLSI,Susceptible
+562.26282,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26294,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26283,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26285,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26285,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26311,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26291,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.26316,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26289,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26281,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26298,nalidixic acid,=,8.0,mg/L,CLSI,Susceptible
+562.26315,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26316,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26288,ciprofloxacin,=,0.12,mg/L,CLSI,Susceptible
+562.26317,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26317,ciprofloxacin,=,1.0,mg/L,CLSI,Resistant
+562.26280,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26281,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.26300,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26300,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26297,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.26284,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26318,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26300,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26313,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26311,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26309,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26306,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26291,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26309,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.26302,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26312,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26292,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.26290,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26288,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26300,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26314,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26294,azithromycin,>,16.0,mg/L,NARMS,Resistant
+562.26295,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26299,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.26294,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26306,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26297,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26283,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26317,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.26304,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26307,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26307,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.26296,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26314,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.26294,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26292,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26312,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26285,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26295,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26311,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26284,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26298,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26280,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26291,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26291,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26314,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26290,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.26309,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.26300,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26296,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26279,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26293,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26283,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26312,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26318,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26317,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26312,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.26299,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.26309,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26297,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26285,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26309,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.26289,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26304,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26285,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.26318,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26318,gentamicin,>,16.0,mg/L,CLSI,Resistant
+562.26309,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.26309,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26302,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.26289,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26296,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.26308,nalidixic acid,=,1.0,mg/L,CLSI,Susceptible
+562.26293,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26290,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.26312,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.26284,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.26298,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.26314,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26316,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26297,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26311,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26303,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26283,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.26294,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.26306,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.26311,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.26305,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.26318,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.26309,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.26311,amoxicillin/clavulanic acid,<=,1.0,mg/L,CLSI,Susceptible
+562.26283,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26310,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.26293,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.26313,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.26305,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.26299,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.26313,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.26310,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5422,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5420,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5423,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5423,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5422,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5424,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5419,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5419,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5421,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5421,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.5424,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5420,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5420,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5422,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5424,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.5420,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5419,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5419,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5422,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5424,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5420,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5422,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5419,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5419,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5419,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5421,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5420,gentamicin,>,16.0,mg/L,CLSI,Resistant
+562.5422,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5424,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5423,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5424,amoxicillin/clavulanic acid,<=,1.0,mg/L,CLSI,Susceptible
+562.5421,ciprofloxacin,=,1.0,mg/L,CLSI,Resistant
+562.5421,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5421,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5420,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5420,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5420,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5420,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5423,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5424,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5423,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5424,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5424,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5419,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5423,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5419,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5421,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5419,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5423,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5422,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5424,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5421,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5422,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5421,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5422,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5419,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5422,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5423,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5424,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5422,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5424,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5422,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5419,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5423,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5423,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5421,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5421,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5420,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5420,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5423,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5421,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5422,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5420,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5424,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5423,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5420,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5419,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5424,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5420,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5422,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5423,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5423,ciprofloxacin,=,1.0,mg/L,CLSI,Resistant
+562.5419,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5421,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5423,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5421,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5422,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5419,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5421,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5424,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5432,nalidixic acid,=,1.0,mg/L,CLSI,Susceptible
+562.5443,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5462,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5444,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5443,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5452,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5448,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5446,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5443,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5457,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5457,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5445,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5439,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5461,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5437,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5445,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5454,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5463,nalidixic acid,=,1.0,mg/L,CLSI,Susceptible
+562.5458,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5458,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5461,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5439,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5436,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5452,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5448,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5445,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5446,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5429,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5447,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5457,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5433,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5435,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5456,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5439,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5435,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.5428,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5451,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5434,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5441,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5450,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5430,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5447,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.5459,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5448,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5464,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5452,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5436,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5436,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5429,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5425,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5439,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5445,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5448,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5442,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5455,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5441,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5445,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5429,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5437,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5451,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5450,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5463,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5462,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5444,nalidixic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5425,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5447,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5430,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5454,ciprofloxacin,=,0.03,mg/L,CLSI,Susceptible
+562.5426,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5462,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5438,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5445,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5458,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5427,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5463,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5452,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5460,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.5427,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5430,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5451,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5434,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5452,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5441,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5451,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5438,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5434,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5427,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5448,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5432,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5434,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5464,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5450,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5433,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5461,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5433,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5426,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5447,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5440,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5447,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5438,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5441,sulfisoxazole,=,32.0,mg/L,CLSI,Susceptible
+562.5446,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5428,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5457,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5463,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5464,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5435,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5460,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5438,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5441,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5464,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5436,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5460,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5449,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5427,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5444,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5431,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5426,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5462,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5446,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5446,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5430,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5433,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5425,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5441,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5461,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5462,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5462,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5449,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5452,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5461,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5442,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5432,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5447,gentamicin,=,2.0,mg/L,CLSI,Susceptible
+562.5444,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5443,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5432,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5455,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5448,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5449,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5450,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5464,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5440,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5432,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5459,streptomycin,=,8.0,mg/L,NARMS,Susceptible
+562.5443,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.5460,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.5434,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5443,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5438,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5459,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5442,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5437,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5438,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5440,gentamicin,=,2.0,mg/L,CLSI,Susceptible
+562.5428,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.5428,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5446,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5453,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5440,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5447,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5443,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5450,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5451,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5438,amoxicillin/clavulanic acid,=,16.0,mg/L,CLSI,Intermediate
+562.5428,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5462,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5442,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5455,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5464,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5439,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5440,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5425,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5464,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.5454,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5461,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5457,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5425,cefoxitin,=,2.0,mg/L,CLSI,Susceptible
+562.5459,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5442,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5443,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5431,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5431,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5463,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5461,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5436,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5455,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5426,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5440,ceftriaxone,=,32.0,mg/L,CLSI,Resistant
+562.5433,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5458,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5460,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5437,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5438,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5456,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5453,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5440,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5462,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5449,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5445,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5430,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5445,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5449,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.5449,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5447,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5437,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.5430,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5440,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5440,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5448,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5427,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5450,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5463,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5457,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5462,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5449,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5441,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5432,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5462,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5425,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5431,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5436,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5460,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5451,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5427,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5426,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5440,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5441,ceftriaxone,=,32.0,mg/L,CLSI,Resistant
+562.5459,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5433,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5425,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.5429,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5456,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5427,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5458,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5456,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5432,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5449,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5433,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5452,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5444,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5449,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5428,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5437,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5435,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5431,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5435,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5462,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5460,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5457,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5463,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5463,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5450,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5442,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5439,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5429,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5448,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5450,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5454,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5435,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5446,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5453,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5463,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5431,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5463,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5451,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5435,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5462,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5444,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5426,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5459,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5456,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5452,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5427,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5437,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5441,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5457,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5435,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5442,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5455,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5438,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5427,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.5459,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5455,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5433,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5439,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.5463,ceftiofur,=,4.0,mg/L,NARMS,Intermediate
+562.5446,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5454,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5464,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5458,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5456,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5451,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5464,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5429,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5447,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5445,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5436,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5454,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5443,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5442,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5456,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5449,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5453,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5434,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5444,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5435,cefoxitin,=,16.0,mg/L,CLSI,Intermediate
+562.5435,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5455,ciprofloxacin,=,0.03,mg/L,CLSI,Susceptible
+562.5458,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5447,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5453,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5444,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5461,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5459,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5442,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5450,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5447,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5448,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5429,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5457,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5442,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5432,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5458,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5454,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5430,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5450,ciprofloxacin,=,0.06,mg/L,CLSI,Susceptible
+562.5425,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.5450,nalidixic acid,=,32.0,mg/L,CLSI,Resistant
+562.5434,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5455,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5453,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5458,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5464,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5426,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5440,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5444,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5431,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5462,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5460,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5433,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5460,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5464,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5450,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5447,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5447,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5427,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5457,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5437,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5449,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5442,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5452,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5458,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5458,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5431,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5450,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5432,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5460,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5455,ceftriaxone,=,32.0,mg/L,CLSI,Resistant
+562.5445,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5427,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5457,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5436,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5434,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5447,kanamycin,=,32.0,mg/L,CLSI,Intermediate
+562.5457,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5453,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5450,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5444,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5433,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5429,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5433,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5462,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5436,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5429,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5438,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5459,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5456,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5430,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5446,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5437,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5458,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5432,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5455,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5444,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5435,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.5451,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5442,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5431,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5444,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.5437,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5434,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5428,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5429,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5428,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5448,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5460,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5443,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5426,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5451,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5455,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5437,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5461,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5456,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5453,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5427,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5429,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5425,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5456,amoxicillin/clavulanic acid,=,16.0,mg/L,CLSI,Intermediate
+562.5440,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5441,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5462,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5453,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5464,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.5435,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5434,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5435,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5428,amoxicillin/clavulanic acid,<=,1.0,mg/L,CLSI,Susceptible
+562.5448,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.5441,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5430,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5464,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5442,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5437,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5429,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5444,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5432,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5429,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5456,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5434,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.5456,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5440,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5460,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5453,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5452,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5433,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5441,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5461,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5451,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5431,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5454,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5454,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5464,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5426,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5446,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5425,ciprofloxacin,=,0.5,mg/L,CLSI,Intermediate
+562.5454,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5459,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5441,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5463,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5447,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5455,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5428,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5446,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5431,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5436,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5449,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5457,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5430,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5437,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5448,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5428,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5431,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5435,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5434,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5443,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5459,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5425,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5455,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.5443,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5444,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.5454,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5439,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5436,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5432,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5433,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5458,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5446,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5454,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5430,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5430,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5461,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5430,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5456,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5429,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5461,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5461,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5446,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5429,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5427,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5428,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5433,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5437,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5455,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5432,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5438,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5454,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5452,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5437,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5425,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5449,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5452,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5463,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5439,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5442,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5431,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5454,ceftiofur,=,1.0,mg/L,NARMS,Susceptible
+562.5442,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5463,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5435,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5443,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5441,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5464,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5427,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5463,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5438,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5460,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5433,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5446,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5439,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5443,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5450,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5436,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5451,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5449,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.5436,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5430,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5431,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5439,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5445,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5453,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5434,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5453,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5440,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.5448,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5434,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5428,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5425,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5434,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5439,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5425,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5426,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5445,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5452,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5443,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5458,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5460,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5459,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5426,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5452,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5460,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5438,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5446,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5426,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5461,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5457,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5428,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5453,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5459,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5432,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5448,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5457,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5453,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5456,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5451,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5426,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5459,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.5441,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5451,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5459,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5455,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5453,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5427,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5430,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5439,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5432,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5438,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5452,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5436,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5458,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5425,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5445,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5444,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5439,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5445,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5461,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5436,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5439,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5438,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5449,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5456,ciprofloxacin,=,0.12,mg/L,CLSI,Susceptible
+562.5426,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5445,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5451,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5428,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5454,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5440,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5426,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5448,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5431,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5471,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5691,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5693,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5676,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5708,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5698,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5705,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5703,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5706,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5703,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5704,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5701,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5703,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5705,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5681,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5467,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5693,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5697,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5686,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5706,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5686,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5471,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.5466,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5681,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5671,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5704,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5681,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5671,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5697,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.5705,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5697,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5467,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5698,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5708,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5701,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5676,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5686,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5465,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5692,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5681,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5702,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5467,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5696,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5702,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5708,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5693,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5689,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5690,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5671,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5708,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5701,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5703,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5689,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5676,ceftiofur,=,1.0,mg/L,NARMS,Susceptible
+562.5699,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5467,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5708,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5705,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5693,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5704,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5695,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5703,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5466,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5701,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5706,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5708,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5701,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5466,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5691,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5705,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5466,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5699,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5471,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5700,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5699,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5703,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5706,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5702,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5469,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.5700,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5700,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5468,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5696,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5702,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5708,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5696,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5676,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5693,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5465,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5469,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.5703,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5471,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5470,tetracycline,<=,4.0,mg/L,CLSI,Susceptible
+562.5689,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5698,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.5699,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5471,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5698,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5704,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5697,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5471,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5467,ceftriaxone,=,2.0,mg/L,CLSI,Intermediate
+562.5695,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.5695,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5706,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5466,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5681,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5692,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.5690,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5691,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5696,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.5466,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5701,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5708,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5690,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5686,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5681,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5701,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5704,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5695,ampicillin,=,4.0,mg/L,CLSI,Susceptible
+562.5469,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5699,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5704,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5686,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5708,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5469,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5694,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5693,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5686,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5696,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5699,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.5708,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5691,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5681,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5703,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5702,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5686,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5704,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5681,amoxicillin/clavulanic acid,<=,1.0,mg/L,CLSI,Susceptible
+562.5698,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5681,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.5706,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5686,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5467,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5470,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5689,nalidixic acid,=,16.0,mg/L,CLSI,Susceptible
+562.5697,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5698,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5703,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5690,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5696,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5699,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5705,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5706,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5468,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5694,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5695,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5691,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5689,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5700,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5694,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5470,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5698,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5699,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5697,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5700,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5686,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5697,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5465,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5697,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5465,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5693,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5695,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5689,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5694,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5468,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5465,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5466,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5692,gentamicin,=,16.0,mg/L,CLSI,Resistant
+562.5693,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5690,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5698,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5701,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5694,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5466,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5466,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5686,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5465,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5692,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5467,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5681,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5696,ceftiofur,=,1.0,mg/L,NARMS,Susceptible
+562.5703,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.5469,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5695,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5468,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5471,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5689,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5703,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5690,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5693,cefoxitin,=,16.0,mg/L,CLSI,Intermediate
+562.5467,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5706,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5706,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5690,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5690,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5468,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5468,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5693,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5702,ciprofloxacin,=,0.03,mg/L,CLSI,Susceptible
+562.5704,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5470,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5471,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5696,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5708,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5465,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5681,ampicillin,<=,1.0,mg/L,CLSI,Susceptible
+562.5692,azithromycin,>,16.0,mg/L,NARMS,Resistant
+562.5702,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5704,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5466,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5697,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5470,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5699,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5690,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5705,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5708,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5467,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5689,ciprofloxacin,=,0.5,mg/L,CLSI,Intermediate
+562.5706,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5705,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5676,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5692,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5466,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5703,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5671,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5695,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5465,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5694,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5671,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5689,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.5697,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5698,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5698,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5469,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5671,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5681,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5470,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5694,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5698,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5698,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5702,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5700,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5693,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5689,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5705,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5686,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5690,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5694,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5470,sulfisoxazole,<=,16.0,mg/L,CLSI,Susceptible
+562.5691,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5671,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5700,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5708,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5470,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5690,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5470,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5701,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5465,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5695,amoxicillin/clavulanic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5695,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5466,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5698,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5696,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5692,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5705,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5701,cefoxitin,=,2.0,mg/L,CLSI,Susceptible
+562.5690,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5471,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5704,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5671,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5703,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5705,ciprofloxacin,=,0.25,mg/L,CLSI,Susceptible
+562.5695,kanamycin,>,64.0,mg/L,CLSI,Resistant
+562.5691,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5692,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5694,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5699,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5466,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5704,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5697,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5686,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5469,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5692,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5695,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5471,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5691,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5691,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5698,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5706,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.5469,ciprofloxacin,=,0.12,mg/L,CLSI,Susceptible
+562.5697,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5689,amoxicillin/clavulanic acid,>,32.0,mg/L,CLSI,Resistant
+562.5676,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5676,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5692,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5686,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5471,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5694,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5695,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5465,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5700,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5469,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5467,ceftiofur,=,2.0,mg/L,NARMS,Susceptible
+562.5703,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.5706,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5676,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5700,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5702,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5690,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5676,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5671,ceftiofur,=,8.0,mg/L,NARMS,Resistant
+562.5700,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.5697,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5470,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5696,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5689,ceftriaxone,=,32.0,mg/L,CLSI,Resistant
+562.5700,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5702,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5465,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5706,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5699,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5694,nalidixic acid,=,1.0,mg/L,CLSI,Susceptible
+562.5700,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5676,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5702,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5468,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5466,ciprofloxacin,>,4.0,mg/L,CLSI,Resistant
+562.5465,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5697,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5693,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5676,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5468,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5704,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5468,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5692,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5708,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5471,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5702,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5705,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5671,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.5701,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5467,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5692,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5701,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5676,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5681,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5468,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5702,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5704,nalidixic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5692,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5702,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5468,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5470,chloramphenicol,=,8.0,mg/L,CLSI,Susceptible
+562.5692,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5703,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5695,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5471,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5468,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5694,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5467,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5686,cefoxitin,=,4.0,mg/L,CLSI,Susceptible
+562.5681,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5700,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5705,trimethoprim/sulfamethoxazole,=,0.5,mg/L,CLSI,Susceptible
+562.5694,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.5704,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5469,ampicillin,=,2.0,mg/L,CLSI,Susceptible
+562.5469,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5690,amoxicillin/clavulanic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5704,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5701,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5468,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5708,amoxicillin/clavulanic acid,=,32.0,mg/L,CLSI,Resistant
+562.5702,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5471,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5705,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5696,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5694,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5470,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5465,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5706,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5676,amoxicillin/clavulanic acid,=,16.0,mg/L,CLSI,Intermediate
+562.5671,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5467,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5705,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5689,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5691,nalidixic acid,=,2.0,mg/L,CLSI,Susceptible
+562.5468,tetracycline,=,32.0,mg/L,CLSI,Resistant
+562.5469,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5701,chloramphenicol,=,4.0,mg/L,CLSI,Susceptible
+562.5696,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5696,cefoxitin,=,8.0,mg/L,CLSI,Susceptible
+562.5468,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5469,streptomycin,=,64.0,mg/L,NARMS,Resistant
+562.5699,streptomycin,<=,32.0,mg/L,NARMS,Resistant
+562.5693,trimethoprim/sulfamethoxazole,<=,0.12,mg/L,CLSI,Susceptible
+562.5697,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5465,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5699,chloramphenicol,=,32.0,mg/L,CLSI,Resistant
+562.5469,amoxicillin/clavulanic acid,=,4.0,mg/L,CLSI,Susceptible
+562.5691,tetracycline,>,32.0,mg/L,CLSI,Resistant
+562.5467,nalidixic acid,>,32.0,mg/L,CLSI,Resistant
+562.5671,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5470,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5469,nalidixic acid,=,32.0,mg/L,CLSI,Resistant
+562.5690,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5700,azithromycin,=,2.0,mg/L,NARMS,Susceptible
+562.5701,ceftiofur,=,0.25,mg/L,NARMS,Susceptible
+562.5694,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5695,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5692,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5470,ceftiofur,>,8.0,mg/L,NARMS,Resistant
+562.5467,streptomycin,>,64.0,mg/L,NARMS,Resistant
+562.5700,gentamicin,=,0.5,mg/L,CLSI,Susceptible
+562.5698,nalidixic acid,=,8.0,mg/L,CLSI,Susceptible
+562.5689,gentamicin,>,16.0,mg/L,CLSI,Resistant
+562.5699,trimethoprim/sulfamethoxazole,>,4.0,mg/L,CLSI,Resistant
+562.5671,ciprofloxacin,<=,0.015,mg/L,CLSI,Susceptible
+562.5696,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5676,azithromycin,=,8.0,mg/L,NARMS,Susceptible
+562.5471,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5691,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5699,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5693,ceftiofur,=,1.0,mg/L,NARMS,Susceptible
+562.5691,ceftriaxone,<=,0.25,mg/L,CLSI,Susceptible
+562.5706,ampicillin,>,32.0,mg/L,CLSI,Resistant
+562.5689,cefoxitin,>,32.0,mg/L,CLSI,Resistant
+562.5466,azithromycin,=,4.0,mg/L,NARMS,Susceptible
+562.5691,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5465,kanamycin,<=,8.0,mg/L,CLSI,Susceptible
+562.5693,ceftriaxone,=,0.5,mg/L,CLSI,Susceptible
+562.5686,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5470,ceftriaxone,=,16.0,mg/L,CLSI,Resistant
+562.5696,sulfisoxazole,>,256.0,mg/L,CLSI,Resistant
+562.5671,chloramphenicol,>,32.0,mg/L,CLSI,Resistant
+562.5691,ceftiofur,=,0.5,mg/L,NARMS,Susceptible
+562.5676,gentamicin,=,1.0,mg/L,CLSI,Susceptible
+562.5681,trimethoprim/sulfamethoxazole,=,0.25,mg/L,CLSI,Susceptible
+562.5671,streptomycin,>,64.0,mg/L,NARMS,Resistant

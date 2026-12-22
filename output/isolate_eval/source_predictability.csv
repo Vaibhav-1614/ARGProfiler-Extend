@@ -1,0 +1,4 @@
+features,model,roc_auc,roc_auc_std,balanced_accuracy
+full ARG profile (434 genes),sklearn,1.0,0.0,1.0
+full ARG profile (434 genes),xgb,0.9997185185185186,0.0013809600843102407,0.9901111111111112
+gene count only (1 feature),sklearn,0.9837333333333333,0.021939165172128395,0.9383333333333332

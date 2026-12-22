@@ -1,0 +1,2 @@
+reads_mean,reads_median,reads_sd,assembly_mean,assembly_median,assembly_sd,diff_mean,mannwhitney_u,p
+219.77333333333334,219.0,8.039721208917454,199.0,198.0,6.656151127046843,-20.77333333333334,3469.0,2.6751826189219324e-19

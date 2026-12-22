@@ -1,0 +1,405 @@
+genome_id,genome_name,strain,host_common_name,isolation_source,isolation_country,geographic_group,collection_year,genome_status,genome_quality,sra_accession,biosample_accession,assembly_url
+1416674.5,Escherichia coli N37139PS strain N37139PS,N37139PS,Cattle,Dairy Cattle,USA,North America,2012,Deprecated,Good,,SAMN02390173,ftp://ftp.bvbrc.org/genomes/1416674.5/1416674.5.fna
+1416674.6,Escherichia coli N37139PS,N37139PS,Cattle,Dairy Cattle,USA,North America,2012,Deprecated,Good,,SAMN02390173,ftp://ftp.bvbrc.org/genomes/1416674.6/1416674.6.fna
+1416674.7,Escherichia coli N37139PS,N37139PS,Cattle,Dairy Cattle,USA,North America,2012,Plasmid,,,SAMN02390173,ftp://ftp.bvbrc.org/genomes/1416674.7/1416674.7.fna
+1416674.8,Escherichia coli N37139PS,N37139PS,Cattle,Dairy Cattle,USA,North America,,Plasmid,,,SAMN02390173,ftp://ftp.bvbrc.org/genomes/1416674.8/1416674.8.fna
+83334.181,Escherichia coli O157:H7 strain G10,G10,Cattle,feces,Iran,Asia,2006,WGS,Good,,SAMN04235870,ftp://ftp.bvbrc.org/genomes/83334.181/83334.181.fna
+83334.318,Escherichia coli O157:H7 strain FRIK1275,FRIK1275,Cattle,,USA,North America,1996,WGS,Good,,SAMN10531266,ftp://ftp.bvbrc.org/genomes/83334.318/83334.318.fna
+83334.319,Escherichia coli O157:H7 strain FRIK1625,FRIK1625,Cattle,,USA,North America,1996,WGS,Good,,SAMN10531265,ftp://ftp.bvbrc.org/genomes/83334.319/83334.319.fna
+83334.320,Escherichia coli O157:H7 strain FRIK804,FRIK804,Cattle,Calf,USA,North America,1994,Complete,Good,,SAMN10531264,ftp://ftp.bvbrc.org/genomes/83334.320/83334.320.fna
+562.75847,Escherichia coli strain G12,G12,Cattle,,India,Asia,2017,WGS,Good,,SAMN17199865,ftp://ftp.bvbrc.org/genomes/562.75847/562.75847.fna
+562.77349,Escherichia coli strain B-60,B-60,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989362,ftp://ftp.bvbrc.org/genomes/562.77349/562.77349.fna
+562.77350,Escherichia coli strain B-20,B-20,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989354,ftp://ftp.bvbrc.org/genomes/562.77350/562.77350.fna
+562.77351,Escherichia coli strain B-22,B-22,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989355,ftp://ftp.bvbrc.org/genomes/562.77351/562.77351.fna
+562.77352,Escherichia coli strain B-64,B-64,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989364,ftp://ftp.bvbrc.org/genomes/562.77352/562.77352.fna
+562.77353,Escherichia coli strain B-44,B-44,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989359,ftp://ftp.bvbrc.org/genomes/562.77353/562.77353.fna
+562.77354,Escherichia coli strain B-32,B-32,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989356,ftp://ftp.bvbrc.org/genomes/562.77354/562.77354.fna
+562.77355,Escherichia coli strain B-58,B-58,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989361,ftp://ftp.bvbrc.org/genomes/562.77355/562.77355.fna
+562.77356,Escherichia coli strain B-42,B-42,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989358,ftp://ftp.bvbrc.org/genomes/562.77356/562.77356.fna
+562.77357,Escherichia coli strain B-61,B-61,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989363,ftp://ftp.bvbrc.org/genomes/562.77357/562.77357.fna
+562.77358,Escherichia coli strain B-17,B-17,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989351,ftp://ftp.bvbrc.org/genomes/562.77358/562.77358.fna
+562.77359,Escherichia coli strain B-40,B-40,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989357,ftp://ftp.bvbrc.org/genomes/562.77359/562.77359.fna
+562.77360,Escherichia coli strain B-16,B-16,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989350,ftp://ftp.bvbrc.org/genomes/562.77360/562.77360.fna
+562.77361,Escherichia coli strain B-19,B-19,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989353,ftp://ftp.bvbrc.org/genomes/562.77361/562.77361.fna
+562.77362,Escherichia coli strain B-18,B-18,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989352,ftp://ftp.bvbrc.org/genomes/562.77362/562.77362.fna
+562.77363,Escherichia coli strain B-13,B-13,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989348,ftp://ftp.bvbrc.org/genomes/562.77363/562.77363.fna
+562.77364,Escherichia coli strain B-14,B-14,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989349,ftp://ftp.bvbrc.org/genomes/562.77364/562.77364.fna
+562.77365,Escherichia coli strain B-6,B-6,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989345,ftp://ftp.bvbrc.org/genomes/562.77365/562.77365.fna
+562.77366,Escherichia coli strain B-57,B-57,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989360,ftp://ftp.bvbrc.org/genomes/562.77366/562.77366.fna
+562.77367,Escherichia coli strain B-8,B-8,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989346,ftp://ftp.bvbrc.org/genomes/562.77367/562.77367.fna
+562.77368,Escherichia coli strain B-12,B-12,Cattle,bovine,Chile,South America,2018,WGS,Good,,SAMN16989347,ftp://ftp.bvbrc.org/genomes/562.77368/562.77368.fna
+562.89974,Escherichia coli strain not applicable,,Cattle,cattle,China,Asia,2012,Complete,Good,,SAMN20824181,ftp://ftp.bvbrc.org/genomes/562.89974/562.89974.fna
+562.149289,Escherichia coli UMR508,UMR508,Cattle,feces,,,,WGS,Good,,SAMN38910733,ftp://ftp.bvbrc.org/genomes/562.149289/562.149289.fna
+562.152938,Escherichia coli B1,B1,Cattle,feces,China,Asia,2020,Complete,Good,,SAMN41698141,ftp://ftp.bvbrc.org/genomes/562.152938/562.152938.fna
+562.152939,Escherichia coli 800,800,Cattle,feces,China,Asia,2020,Complete,Good,,SAMN41698215,ftp://ftp.bvbrc.org/genomes/562.152939/562.152939.fna
+562.156888,Escherichia coli 164300,164300,Cattle,,China,Asia,2024,Complete,Good,,SAMN41725544,ftp://ftp.bvbrc.org/genomes/562.156888/562.156888.fna
+562.158106,Escherichia coli M2021-10044802/2-E,M2021-10044802/2-E,Cattle,cattle,Hungary,Europe,2021,Complete,Good,,SAMN42505388,ftp://ftp.bvbrc.org/genomes/562.158106/562.158106.fna
+562.158107,Escherichia coli M2021_10043982_E,M2021_10043982_E,Cattle,cattle,Hungary,Europe,2022,Complete,Poor,,SAMN42505390,ftp://ftp.bvbrc.org/genomes/562.158107/562.158107.fna
+562.160602,Escherichia coli 649,649,Cattle,milk,India,Asia,2022,WGS,Good,,SAMN44959675,ftp://ftp.bvbrc.org/genomes/562.160602/562.160602.fna
+562.161293,Escherichia coli UNAP10,UNAP10,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670285,ftp://ftp.bvbrc.org/genomes/562.161293/562.161293.fna
+562.161295,Escherichia coli UNAP8,UNAP8,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670283,ftp://ftp.bvbrc.org/genomes/562.161295/562.161295.fna
+562.161296,Escherichia coli UNAP6,UNAP6,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670281,ftp://ftp.bvbrc.org/genomes/562.161296/562.161296.fna
+562.161297,Escherichia coli UNAP7,UNAP7,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670282,ftp://ftp.bvbrc.org/genomes/562.161297/562.161297.fna
+562.161298,Escherichia coli UNAP9,UNAP9,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670284,ftp://ftp.bvbrc.org/genomes/562.161298/562.161298.fna
+562.161299,Escherichia coli UNAP5,UNAP5,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670280,ftp://ftp.bvbrc.org/genomes/562.161299/562.161299.fna
+562.161300,Escherichia coli UNAP3,UNAP3,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670278,ftp://ftp.bvbrc.org/genomes/562.161300/562.161300.fna
+562.161301,Escherichia coli UNAP4,UNAP4,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670279,ftp://ftp.bvbrc.org/genomes/562.161301/562.161301.fna
+562.161302,Escherichia coli UNAP1,UNAP1,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670276,ftp://ftp.bvbrc.org/genomes/562.161302/562.161302.fna
+562.161303,Escherichia coli UNAP2,UNAP2,Cattle,Puno,Peru,South America,2023,WGS,Good,,SAMN44670277,ftp://ftp.bvbrc.org/genomes/562.161303/562.161303.fna
+562.161454,Escherichia coli EcoSS2501-967,EcoSS2501-967,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706896,ftp://ftp.bvbrc.org/genomes/562.161454/562.161454.fna
+562.161455,Escherichia coli EcoSS2501-966,EcoSS2501-966,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706895,ftp://ftp.bvbrc.org/genomes/562.161455/562.161455.fna
+562.161456,Escherichia coli EcoSS2501-964,EcoSS2501-964,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706893,ftp://ftp.bvbrc.org/genomes/562.161456/562.161456.fna
+562.161457,Escherichia coli EcoSS2501-965,EcoSS2501-965,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706894,ftp://ftp.bvbrc.org/genomes/562.161457/562.161457.fna
+562.161458,Escherichia coli EcoSS2501-962,EcoSS2501-962,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706891,ftp://ftp.bvbrc.org/genomes/562.161458/562.161458.fna
+562.161459,Escherichia coli EcoSS2501-963,EcoSS2501-963,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706892,ftp://ftp.bvbrc.org/genomes/562.161459/562.161459.fna
+562.161460,Escherichia coli EcoSS2501-961,EcoSS2501-961,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706890,ftp://ftp.bvbrc.org/genomes/562.161460/562.161460.fna
+562.161461,Escherichia coli EcoSS2501-960,EcoSS2501-960,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706889,ftp://ftp.bvbrc.org/genomes/562.161461/562.161461.fna
+562.161462,Escherichia coli EcoSS2501-958,EcoSS2501-958,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706887,ftp://ftp.bvbrc.org/genomes/562.161462/562.161462.fna
+562.161463,Escherichia coli EcoSS2501-959,EcoSS2501-959,Cattle,Slurry Solids,United Kingdom,Europe,2018,WGS,Good,,SAMN45706888,ftp://ftp.bvbrc.org/genomes/562.161463/562.161463.fna
+562.161464,Escherichia coli EcoMHE1801-957,EcoMHE1801-957,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706886,ftp://ftp.bvbrc.org/genomes/562.161464/562.161464.fna
+562.161465,Escherichia coli EcoMHE1801-956,EcoMHE1801-956,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706885,ftp://ftp.bvbrc.org/genomes/562.161465/562.161465.fna
+562.161466,Escherichia coli EcoMHE1801-953,EcoMHE1801-953,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706883,ftp://ftp.bvbrc.org/genomes/562.161466/562.161466.fna
+562.161467,Escherichia coli EcoMHE1801-955,EcoMHE1801-955,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706884,ftp://ftp.bvbrc.org/genomes/562.161467/562.161467.fna
+562.161468,Escherichia coli EcoMHE1801-952,EcoMHE1801-952,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706882,ftp://ftp.bvbrc.org/genomes/562.161468/562.161468.fna
+562.161469,Escherichia coli EcoMHE1801-950,EcoMHE1801-950,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706880,ftp://ftp.bvbrc.org/genomes/562.161469/562.161469.fna
+562.161470,Escherichia coli EcoMHE1801-951,EcoMHE1801-951,Cattle,Muck heap effluent,United Kingdom,Europe,2018,WGS,Good,,SAMN45706881,ftp://ftp.bvbrc.org/genomes/562.161470/562.161470.fna
+562.161471,Escherichia coli EcoMHE1212-949,EcoMHE1212-949,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706879,ftp://ftp.bvbrc.org/genomes/562.161471/562.161471.fna
+562.161472,Escherichia coli EcoMHE1212-948,EcoMHE1212-948,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706878,ftp://ftp.bvbrc.org/genomes/562.161472/562.161472.fna
+562.161473,Escherichia coli EcoMHE1212-947,EcoMHE1212-947,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706877,ftp://ftp.bvbrc.org/genomes/562.161473/562.161473.fna
+562.161474,Escherichia coli EcoMHE1212-945,EcoMHE1212-945,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706875,ftp://ftp.bvbrc.org/genomes/562.161474/562.161474.fna
+562.161475,Escherichia coli EcoMHE1212-946,EcoMHE1212-946,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706876,ftp://ftp.bvbrc.org/genomes/562.161475/562.161475.fna
+562.161476,Escherichia coli EcoMHE1212-940,EcoMHE1212-940,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706872,ftp://ftp.bvbrc.org/genomes/562.161476/562.161476.fna
+562.161477,Escherichia coli EcoMHE1212-944,EcoMHE1212-944,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706874,ftp://ftp.bvbrc.org/genomes/562.161477/562.161477.fna
+562.161478,Escherichia coli EcoMHE1212-941,EcoMHE1212-941,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706873,ftp://ftp.bvbrc.org/genomes/562.161478/562.161478.fna
+562.161479,Escherichia coli EcoHS11212-881,EcoHS11212-881,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706870,ftp://ftp.bvbrc.org/genomes/562.161479/562.161479.fna
+562.161480,Escherichia coli EcoMHE1212-939,EcoMHE1212-939,Cattle,Muck heap effluent,United Kingdom,Europe,2017,WGS,Good,,SAMN45706871,ftp://ftp.bvbrc.org/genomes/562.161480/562.161480.fna
+562.161481,Escherichia coli EcoHS11212-880,EcoHS11212-880,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706869,ftp://ftp.bvbrc.org/genomes/562.161481/562.161481.fna
+562.161482,Escherichia coli EcoHS11212-879,EcoHS11212-879,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706868,ftp://ftp.bvbrc.org/genomes/562.161482/562.161482.fna
+562.161483,Escherichia coli EcoHS11212-878,EcoHS11212-878,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706867,ftp://ftp.bvbrc.org/genomes/562.161483/562.161483.fna
+562.161484,Escherichia coli EcoHS11212-877,EcoHS11212-877,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706866,ftp://ftp.bvbrc.org/genomes/562.161484/562.161484.fna
+562.161485,Escherichia coli EcoHS11212-875,EcoHS11212-875,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706864,ftp://ftp.bvbrc.org/genomes/562.161485/562.161485.fna
+562.161486,Escherichia coli EcoHS11212-876,EcoHS11212-876,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706865,ftp://ftp.bvbrc.org/genomes/562.161486/562.161486.fna
+562.161487,Escherichia coli EcoHS11212-874,EcoHS11212-874,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706863,ftp://ftp.bvbrc.org/genomes/562.161487/562.161487.fna
+562.161488,Escherichia coli EcoSL3110-774,EcoSL3110-774,Cattle,Slurry Tank,United Kingdom,Europe,2017,WGS,Good,,SAMN45706861,ftp://ftp.bvbrc.org/genomes/562.161488/562.161488.fna
+562.161489,Escherichia coli EcoHS11212-873,EcoHS11212-873,Cattle,Heifer shed 1 (older cows),United Kingdom,Europe,2017,WGS,Good,,SAMN45706862,ftp://ftp.bvbrc.org/genomes/562.161489/562.161489.fna
+562.161490,Escherichia coli EcoSL1010-687,EcoSL1010-687,Cattle,Slurry Tank,United Kingdom,Europe,2017,WGS,Good,,SAMN45706859,ftp://ftp.bvbrc.org/genomes/562.161490/562.161490.fna
+562.161491,Escherichia coli EcoSL1710-726,EcoSL1710-726,Cattle,Slurry Tank,United Kingdom,Europe,2017,WGS,Good,,SAMN45706860,ftp://ftp.bvbrc.org/genomes/562.161491/562.161491.fna
+562.161938,Escherichia coli COW_26_BTGE,COW_26_BTGE,Cattle,cow dung,Bangladesh,Asia,2020,WGS,Poor,,SAMN17613153,ftp://ftp.bvbrc.org/genomes/562.161938/562.161938.fna
+562.162209,Escherichia coli 1403D25A4 / Onovel24:H20 / fimH30 / 4080 (ST Warwick) strain 1403D25A4 / Onovel24:H20 / fimH30 / 4080 (ST Warwick),1403D25A4 / Onovel24:H20 / fimH30 / 4080 (ST Warwick),Cattle,ZIMBABWE,Zimbabwe,Africa,2014,WGS,Good,,SAMEA8953303,ftp://ftp.bvbrc.org/genomes/562.162209/562.162209.fna
+562.162210,Escherichia coli 765D2C2 / O109:H48 / fimH31 / 8207 (ST Warwick) strain 765D2C2 / O109:H48 / fimH31 / 8207 (ST Warwick),765D2C2 / O109:H48 / fimH31 / 8207 (ST Warwick),Cattle,ZIMBABWE,Zimbabwe,Africa,2014,WGS,Good,,SAMEA8953307,ftp://ftp.bvbrc.org/genomes/562.162210/562.162210.fna
+562.162212,Escherichia coli 767D1 / O117:H7 / fimH221 / 11650 (ST Warwick) strain 767D1 / O117:H7 / fimH221 / 11650 (ST Warwick),767D1 / O117:H7 / fimH221 / 11650 (ST Warwick),Cattle,ZIMBABWE,Zimbabwe,Africa,2014,WGS,Good,,SAMEA8953308,ftp://ftp.bvbrc.org/genomes/562.162212/562.162212.fna
+562.162215,Escherichia coli 1403D2D4 / O131:H32 / fimH31 / 11646 (ST Warwick) strain 1403D2D4 / O131:H32 / fimH31 / 11646 (ST Warwick),1403D2D4 / O131:H32 / fimH31 / 11646 (ST Warwick),Cattle,ZIMBABWE,Zimbabwe,Africa,2014,WGS,Good,,SAMEA8953305,ftp://ftp.bvbrc.org/genomes/562.162215/562.162215.fna
+562.162221,Escherichia coli 1403D25C4 / O110:H34 / fimH470 / 8826 (ST Warwick) strain 1403D25C4 / O110:H34 / fimH470 / 8826 (ST Warwick),1403D25C4 / O110:H34 / fimH470 / 8826 (ST Warwick),Cattle,ZIMBABWE,Zimbabwe,Africa,2014,WGS,Good,,SAMEA8953304,ftp://ftp.bvbrc.org/genomes/562.162221/562.162221.fna
+562.16323,Escherichia coli strain 13E0725,13E0725,Cattle,cattle,Germany,Europe,1998,Complete,Good,,SAMN06554468,ftp://ftp.bvbrc.org/genomes/562.16323/562.16323.fna
+562.16328,Escherichia coli strain 13E0780,13E0780,Cattle,cattle,Germany,Europe,1998,Complete,Good,,SAMN06563569,ftp://ftp.bvbrc.org/genomes/562.16328/562.16328.fna
+562.16329,Escherichia coli strain 13E0767,13E0767,Cattle,Cattle,Germany,Europe,1998,Complete,Good,,SAMN06563579,ftp://ftp.bvbrc.org/genomes/562.16329/562.16329.fna
+562.164264,Escherichia coli 23M24,23M24,Cattle,,Japan,Asia,2023,WGS,Good,,SAMD00840458,ftp://ftp.bvbrc.org/genomes/562.164264/562.164264.fna
+562.164514,Escherichia coli ww73,ww73,Cattle,,China,Asia,2020,WGS,Good,,SAMN32262403,ftp://ftp.bvbrc.org/genomes/562.164514/562.164514.fna
+562.16459,Escherichia coli strain ARS-CC9635,ARS-CC9635,Cattle,feces,USA,North America,2015,WGS,Good,,SAMN06670998,ftp://ftp.bvbrc.org/genomes/562.16459/562.16459.fna
+562.16460,Escherichia coli strain ARS-CC9622,ARS-CC9622,Cattle,feces,USA,North America,2015,WGS,Good,,SAMN06670997,ftp://ftp.bvbrc.org/genomes/562.16460/562.16460.fna
+562.16461,Escherichia coli strain ARS-CC9591,ARS-CC9591,Cattle,feces,USA,North America,2015,WGS,Good,,SAMN06670999,ftp://ftp.bvbrc.org/genomes/562.16461/562.16461.fna
+562.16462,Escherichia coli strain ARS-CC9604,ARS-CC9604,Cattle,feces,USA,North America,2015,WGS,Good,,SAMN06670996,ftp://ftp.bvbrc.org/genomes/562.16462/562.16462.fna
+562.16463,Escherichia coli strain ARS-CC9640,ARS-CC9640,Cattle,feces,USA,North America,2015,WGS,Good,,SAMN06670995,ftp://ftp.bvbrc.org/genomes/562.16463/562.16463.fna
+562.16464,Escherichia coli strain ARS-CC9624,ARS-CC9624,Cattle,feces,USA,North America,2015,WGS,Good,,SAMN06670993,ftp://ftp.bvbrc.org/genomes/562.16464/562.16464.fna
+562.164681,Escherichia coli 23-AB02114,23-AB02114,Cattle,caecal content calf,Germany,Europe,2023,Complete,Good,,SAMN44530545,ftp://ftp.bvbrc.org/genomes/562.164681/562.164681.fna
+562.17598,Escherichia coli strain ECOR30,ECOR30,Cattle,,Canada,North America,,WGS,Poor,,SAMN05004391,ftp://ftp.bvbrc.org/genomes/562.17598/562.17598.fna
+562.185698,Escherichia coli 43175,43175,Cattle,feces,Turkey,Asia,2023,WGS,,,SAMN50665879,ftp://ftp.bvbrc.org/genomes/562.185698/562.185698.fna
+562.187559,Escherichia coli RZ-13,RZ-13,Cattle,visceral organs of a calf at a beef cattle farm,China,Asia,2023,Complete,,,SAMN53512887,ftp://ftp.bvbrc.org/genomes/562.187559/562.187559.fna
+562.187982,Escherichia coli N24,N24,Cattle,feces,China,Asia,2023,WGS,,,SAMN54676497,ftp://ftp.bvbrc.org/genomes/562.187982/562.187982.fna
+562.19167,Escherichia coli strain STEC 514-2,STEC 514-2,Cattle,stool,Israel,Asia,2016,WGS,Good,,SAMN06131776,ftp://ftp.bvbrc.org/genomes/562.19167/562.19167.fna
+562.25123,Escherichia coli strain MOD1-EC6963,MOD1-EC6963,Cattle,"bovine, cow-Food Sample",USA,North America,1998,WGS,Good,,SAMN04992329,ftp://ftp.bvbrc.org/genomes/562.25123/562.25123.fna
+562.25126,Escherichia coli strain MOD1-EC6961,MOD1-EC6961,Cattle,"bovine, cow-Food Sample",USA,North America,1998,WGS,Good,,SAMN04992327,ftp://ftp.bvbrc.org/genomes/562.25126/562.25126.fna
+562.25127,Escherichia coli strain MOD1-EC6960,MOD1-EC6960,Cattle,"bovine, cow-Food Sample",USA,North America,1998,WGS,Good,,SAMN04992326,ftp://ftp.bvbrc.org/genomes/562.25127/562.25127.fna
+562.25128,Escherichia coli strain MOD1-EC6959,MOD1-EC6959,Cattle,"bovine, cow-Food Sample",USA,North America,1998,WGS,Good,,SAMN04992325,ftp://ftp.bvbrc.org/genomes/562.25128/562.25128.fna
+562.25129,Escherichia coli strain MOD1-EC6958,MOD1-EC6958,Cattle,"bovine, cow-Food Sample",USA,North America,1998,WGS,Good,,SAMN04992324,ftp://ftp.bvbrc.org/genomes/562.25129/562.25129.fna
+562.26272,Escherichia coli strain N33429PS,N33429PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26272/562.26272.fna
+562.26273,Escherichia coli strain N33443PS,N33443PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26273/562.26273.fna
+562.26274,Escherichia coli strain N33552PS,N33552PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26274/562.26274.fna
+562.26275,Escherichia coli strain N33561PS,N33561PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26275/562.26275.fna
+562.26276,Escherichia coli strain N33601PS,N33601PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26276/562.26276.fna
+562.26277,Escherichia coli strain N33640PS,N33640PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26277/562.26277.fna
+562.26278,Escherichia coli strain N33653PS,N33653PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26278/562.26278.fna
+562.26279,Escherichia coli strain N33707PS,N33707PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26279/562.26279.fna
+562.26280,Escherichia coli strain N33720PS,N33720PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26280/562.26280.fna
+562.26281,Escherichia coli strain N33804PS,N33804PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26281/562.26281.fna
+562.26282,Escherichia coli strain N33806PS,N33806PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26282/562.26282.fna
+562.26283,Escherichia coli strain N33849PS,N33849PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26283/562.26283.fna
+562.26284,Escherichia coli strain N33825PS,N33825PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26284/562.26284.fna
+562.26285,Escherichia coli strain N33857PS,N33857PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26285/562.26285.fna
+562.26286,Escherichia coli strain N33922PS,N33922PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26286/562.26286.fna
+562.26287,Escherichia coli strain N33978PS,N33978PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26287/562.26287.fna
+562.26288,Escherichia coli strain N34054PS,N34054PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26288/562.26288.fna
+562.26289,Escherichia coli strain N34086PS,N34086PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26289/562.26289.fna
+562.26290,Escherichia coli strain N34351PS,N34351PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26290/562.26290.fna
+562.26291,Escherichia coli strain N34557PS,N34557PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26291/562.26291.fna
+562.26292,Escherichia coli strain N34564PS,N34564PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26292/562.26292.fna
+562.26293,Escherichia coli strain N36093PS,N36093PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26293/562.26293.fna
+562.26294,Escherichia coli strain N36099PS,N36099PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26294/562.26294.fna
+562.26295,Escherichia coli strain N36158PS,N36158PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26295/562.26295.fna
+562.26296,Escherichia coli strain N36204PS,N36204PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26296/562.26296.fna
+562.26297,Escherichia coli strain N36225PS,N36225PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26297/562.26297.fna
+562.26298,Escherichia coli strain N36312PS,N36312PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26298/562.26298.fna
+562.26299,Escherichia coli strain N36393PS,N36393PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26299/562.26299.fna
+562.26300,Escherichia coli strain N36396PS,N36396PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26300/562.26300.fna
+562.26301,Escherichia coli strain N36400PS,N36400PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26301/562.26301.fna
+562.26302,Escherichia coli strain N36401PS,N36401PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26302/562.26302.fna
+562.26303,Escherichia coli strain N36404PS,N36404PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26303/562.26303.fna
+562.26304,Escherichia coli strain N36601PS,N36601PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26304/562.26304.fna
+562.26305,Escherichia coli strain N36609PS,N36609PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26305/562.26305.fna
+562.26306,Escherichia coli strain N36613PS,N36613PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26306/562.26306.fna
+562.26307,Escherichia coli strain N36834PS,N36834PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26307/562.26307.fna
+562.26308,Escherichia coli strain N36918PS,N36918PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26308/562.26308.fna
+562.26309,Escherichia coli strain N37059PS,N37059PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26309/562.26309.fna
+562.26310,Escherichia coli strain N37067PS,N37067PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26310/562.26310.fna
+562.26311,Escherichia coli strain N38381PS,N38381PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26311/562.26311.fna
+562.26312,Escherichia coli strain N38663PS,N38663PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26312/562.26312.fna
+562.26313,Escherichia coli strain N38733PS,N38733PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26313/562.26313.fna
+562.26314,Escherichia coli strain N38796PS,N38796PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26314/562.26314.fna
+562.26315,Escherichia coli strain N38826PS,N38826PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26315/562.26315.fna
+562.26316,Escherichia coli strain N38834PS,N38834PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26316/562.26316.fna
+562.26317,Escherichia coli strain N41498PS,N41498PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26317/562.26317.fna
+562.26318,Escherichia coli strain N41556PS,N41556PS,Cattle,cattle,USA,,2011,WGS,Good,,,ftp://ftp.bvbrc.org/genomes/562.26318/562.26318.fna
+562.28138,Escherichia coli strain SMN197SH3,SMN197SH3,Cattle,cattle,Canada,North America,2004,,,,SAMN07767837,ftp://ftp.bvbrc.org/genomes/562.28138/562.28138.fna
+562.28139,Escherichia coli strain SMN152SH1,SMN152SH1,Cattle,cattle,USA,North America,2004,,,,SAMN07806871,ftp://ftp.bvbrc.org/genomes/562.28139/562.28139.fna
+562.28141,Escherichia coli strain SMN013SH2,SMN013SH2,Cattle,cattle,USA,North America,2004,,,,SAMN07716515,ftp://ftp.bvbrc.org/genomes/562.28141/562.28141.fna
+562.39516,Escherichia coli strain NCTC10444,NCTC10444,Cattle,not available: to be reported later,,,,Complete,Good,,SAMEA3529258,ftp://ftp.bvbrc.org/genomes/562.39516/562.39516.fna
+562.46013,Escherichia coli strain KCJK7033,KCJK7033,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334867,ftp://ftp.bvbrc.org/genomes/562.46013/562.46013.fna
+562.46015,Escherichia coli strain KCJK7052,KCJK7052,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334869,ftp://ftp.bvbrc.org/genomes/562.46015/562.46015.fna
+562.46019,Escherichia coli strain KCJK7195,KCJK7195,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334864,ftp://ftp.bvbrc.org/genomes/562.46019/562.46019.fna
+562.46032,Escherichia coli strain KCJK7713,KCJK7713,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334882,ftp://ftp.bvbrc.org/genomes/562.46032/562.46032.fna
+562.46033,Escherichia coli strain KCJK6269,KCJK6269,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334870,ftp://ftp.bvbrc.org/genomes/562.46033/562.46033.fna
+562.46034,Escherichia coli strain KCJK7164,KCJK7164,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334862,ftp://ftp.bvbrc.org/genomes/562.46034/562.46034.fna
+562.46035,Escherichia coli strain KCJK7105,KCJK7105,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334856,ftp://ftp.bvbrc.org/genomes/562.46035/562.46035.fna
+562.46036,Escherichia coli strain KCJK7020,KCJK7020,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334865,ftp://ftp.bvbrc.org/genomes/562.46036/562.46036.fna
+562.46037,Escherichia coli strain KCJK7706,KCJK7706,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334879,ftp://ftp.bvbrc.org/genomes/562.46037/562.46037.fna
+562.46038,Escherichia coli strain KCJK6915,KCJK6915,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334885,ftp://ftp.bvbrc.org/genomes/562.46038/562.46038.fna
+562.46039,Escherichia coli strain KCJK7710,KCJK7710,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334881,ftp://ftp.bvbrc.org/genomes/562.46039/562.46039.fna
+562.46043,Escherichia coli strain KCJK7708,KCJK7708,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334880,ftp://ftp.bvbrc.org/genomes/562.46043/562.46043.fna
+562.46045,Escherichia coli strain KCJK7121,KCJK7121,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334857,ftp://ftp.bvbrc.org/genomes/562.46045/562.46045.fna
+562.46049,Escherichia coli strain KCJK7162,KCJK7162,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334861,ftp://ftp.bvbrc.org/genomes/562.46049/562.46049.fna
+562.46050,Escherichia coli strain KCJK7187,KCJK7187,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334863,ftp://ftp.bvbrc.org/genomes/562.46050/562.46050.fna
+562.46051,Escherichia coli strain KCJK7027,KCJK7027,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334866,ftp://ftp.bvbrc.org/genomes/562.46051/562.46051.fna
+562.46052,Escherichia coli strain KCJK7704,KCJK7704,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334878,ftp://ftp.bvbrc.org/genomes/562.46052/562.46052.fna
+562.46053,Escherichia coli strain KCJK7675,KCJK7675,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334875,ftp://ftp.bvbrc.org/genomes/562.46053/562.46053.fna
+562.46054,Escherichia coli strain KCJK7715,KCJK7715,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334883,ftp://ftp.bvbrc.org/genomes/562.46054/562.46054.fna
+562.46055,Escherichia coli strain KCJK7301,KCJK7301,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334872,ftp://ftp.bvbrc.org/genomes/562.46055/562.46055.fna
+562.46056,Escherichia coli strain KCJK6780,KCJK6780,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334873,ftp://ftp.bvbrc.org/genomes/562.46056/562.46056.fna
+562.46057,Escherichia coli strain KCJK7298,KCJK7298,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334871,ftp://ftp.bvbrc.org/genomes/562.46057/562.46057.fna
+562.46058,Escherichia coli strain KCJK7684,KCJK7684,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334876,ftp://ftp.bvbrc.org/genomes/562.46058/562.46058.fna
+562.46059,Escherichia coli strain KCJK7142,KCJK7142,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334858,ftp://ftp.bvbrc.org/genomes/562.46059/562.46059.fna
+562.46060,Escherichia coli strain KCJK6920,KCJK6920,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334886,ftp://ftp.bvbrc.org/genomes/562.46060/562.46060.fna
+562.46061,Escherichia coli strain KCJK7146,KCJK7146,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334859,ftp://ftp.bvbrc.org/genomes/562.46061/562.46061.fna
+562.46062,Escherichia coli strain KCJK7695,KCJK7695,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334877,ftp://ftp.bvbrc.org/genomes/562.46062/562.46062.fna
+562.46063,Escherichia coli strain KCJK7048,KCJK7048,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334868,ftp://ftp.bvbrc.org/genomes/562.46063/562.46063.fna
+562.46064,Escherichia coli strain KCJK7003,KCJK7003,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334874,ftp://ftp.bvbrc.org/genomes/562.46064/562.46064.fna
+562.46065,Escherichia coli strain KCJK7719,KCJK7719,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334884,ftp://ftp.bvbrc.org/genomes/562.46065/562.46065.fna
+562.46066,Escherichia coli strain KCJK7150,KCJK7150,Cattle,feces,USA,North America,2016,WGS,Good,,SAMN11334860,ftp://ftp.bvbrc.org/genomes/562.46066/562.46066.fna
+562.46072,Escherichia coli strain KCJK8160,KCJK8160,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334544,ftp://ftp.bvbrc.org/genomes/562.46072/562.46072.fna
+562.46073,Escherichia coli strain KCJK8197,KCJK8197,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334549,ftp://ftp.bvbrc.org/genomes/562.46073/562.46073.fna
+562.46074,Escherichia coli strain KCJK8195,KCJK8195,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334548,ftp://ftp.bvbrc.org/genomes/562.46074/562.46074.fna
+562.46075,Escherichia coli strain KCJK8357,KCJK8357,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334559,ftp://ftp.bvbrc.org/genomes/562.46075/562.46075.fna
+562.46076,Escherichia coli strain KCJK8170,KCJK8170,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334545,ftp://ftp.bvbrc.org/genomes/562.46076/562.46076.fna
+562.46077,Escherichia coli strain KCJK8356,KCJK8356,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334558,ftp://ftp.bvbrc.org/genomes/562.46077/562.46077.fna
+562.46078,Escherichia coli strain KCJK8194,KCJK8194,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334547,ftp://ftp.bvbrc.org/genomes/562.46078/562.46078.fna
+562.46079,Escherichia coli strain KCJK8229,KCJK8229,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334551,ftp://ftp.bvbrc.org/genomes/562.46079/562.46079.fna
+562.46080,Escherichia coli strain KCJK8056,KCJK8056,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334531,ftp://ftp.bvbrc.org/genomes/562.46080/562.46080.fna
+562.46081,Escherichia coli strain KCJK8198,KCJK8198,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334550,ftp://ftp.bvbrc.org/genomes/562.46081/562.46081.fna
+562.46082,Escherichia coli strain KCJK8354,KCJK8354,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334564,ftp://ftp.bvbrc.org/genomes/562.46082/562.46082.fna
+562.46083,Escherichia coli strain KCJK8397,KCJK8397,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334562,ftp://ftp.bvbrc.org/genomes/562.46083/562.46083.fna
+562.46084,Escherichia coli strain KCJK8348,KCJK8348,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334557,ftp://ftp.bvbrc.org/genomes/562.46084/562.46084.fna
+562.46085,Escherichia coli strain KCJK8399,KCJK8399,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334563,ftp://ftp.bvbrc.org/genomes/562.46085/562.46085.fna
+562.46086,Escherichia coli strain KCJK8342,KCJK8342,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334556,ftp://ftp.bvbrc.org/genomes/562.46086/562.46086.fna
+562.46087,Escherichia coli strain KCJK8338,KCJK8338,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334555,ftp://ftp.bvbrc.org/genomes/562.46087/562.46087.fna
+562.46088,Escherichia coli strain KCJK8325,KCJK8325,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334554,ftp://ftp.bvbrc.org/genomes/562.46088/562.46088.fna
+562.46089,Escherichia coli strain KCJK8315,KCJK8315,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334553,ftp://ftp.bvbrc.org/genomes/562.46089/562.46089.fna
+562.46090,Escherichia coli strain KCJK8295,KCJK8295,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334552,ftp://ftp.bvbrc.org/genomes/562.46090/562.46090.fna
+562.46091,Escherichia coli strain KCJK8128,KCJK8128,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334543,ftp://ftp.bvbrc.org/genomes/562.46091/562.46091.fna
+562.46092,Escherichia coli strain KCJK8124,KCJK8124,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334542,ftp://ftp.bvbrc.org/genomes/562.46092/562.46092.fna
+562.46093,Escherichia coli strain KCJK8108,KCJK8108,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334541,ftp://ftp.bvbrc.org/genomes/562.46093/562.46093.fna
+562.46094,Escherichia coli strain KCJK8104,KCJK8104,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334540,ftp://ftp.bvbrc.org/genomes/562.46094/562.46094.fna
+562.46095,Escherichia coli strain KCJK8081,KCJK8081,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334538,ftp://ftp.bvbrc.org/genomes/562.46095/562.46095.fna
+562.46096,Escherichia coli strain KCJK8074,KCJK8074,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334537,ftp://ftp.bvbrc.org/genomes/562.46096/562.46096.fna
+562.46097,Escherichia coli strain KCJK8103,KCJK8103,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334539,ftp://ftp.bvbrc.org/genomes/562.46097/562.46097.fna
+562.46098,Escherichia coli strain KCJK8065,KCJK8065,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334535,ftp://ftp.bvbrc.org/genomes/562.46098/562.46098.fna
+562.46099,Escherichia coli strain KCJK8071,KCJK8071,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334536,ftp://ftp.bvbrc.org/genomes/562.46099/562.46099.fna
+562.46100,Escherichia coli strain KCJK8062,KCJK8062,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334534,ftp://ftp.bvbrc.org/genomes/562.46100/562.46100.fna
+562.46101,Escherichia coli strain KCJK8061,KCJK8061,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334533,ftp://ftp.bvbrc.org/genomes/562.46101/562.46101.fna
+562.46102,Escherichia coli strain KCJK8373,KCJK8373,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334560,ftp://ftp.bvbrc.org/genomes/562.46102/562.46102.fna
+562.46103,Escherichia coli strain KCJK8192,KCJK8192,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334546,ftp://ftp.bvbrc.org/genomes/562.46103/562.46103.fna
+562.46104,Escherichia coli strain KCJK8392,KCJK8392,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334561,ftp://ftp.bvbrc.org/genomes/562.46104/562.46104.fna
+562.46105,Escherichia coli strain KCJK8059,KCJK8059,Cattle,feces,USA,North America,2017,WGS,Good,,SAMN11334532,ftp://ftp.bvbrc.org/genomes/562.46105/562.46105.fna
+562.46712,Escherichia coli strain 150,150,Cattle,cattle,,,2011,Complete,Good,,SAMN08773055,ftp://ftp.bvbrc.org/genomes/562.46712/562.46712.fna
+562.46713,Escherichia coli strain 147,147,Cattle,cattle,,,2011,Complete,Good,,SAMN08773052,ftp://ftp.bvbrc.org/genomes/562.46713/562.46713.fna
+562.46714,Escherichia coli strain 148,148,Cattle,cattle,,,2011,Complete,Good,,SAMN08773053,ftp://ftp.bvbrc.org/genomes/562.46714/562.46714.fna
+562.46715,Escherichia coli strain 149,149,Cattle,cattle,,,2011,Complete,Good,,SAMN08773054,ftp://ftp.bvbrc.org/genomes/562.46715/562.46715.fna
+562.46716,Escherichia coli strain 144,144,Cattle,cattle,,,2011,Complete,Good,,SAMN08773051,ftp://ftp.bvbrc.org/genomes/562.46716/562.46716.fna
+562.46717,Escherichia coli strain 141,141,Cattle,cattle,,,2006,Complete,Good,,SAMN08773048,ftp://ftp.bvbrc.org/genomes/562.46717/562.46717.fna
+562.46718,Escherichia coli strain 137,137,Cattle,cattle,,,2006,Complete,Good,,SAMN08773044,ftp://ftp.bvbrc.org/genomes/562.46718/562.46718.fna
+562.46719,Escherichia coli strain 136,136,Cattle,cattle,,,2006,Complete,Good,,SAMN08773043,ftp://ftp.bvbrc.org/genomes/562.46719/562.46719.fna
+562.46720,Escherichia coli strain 135,135,Cattle,cattle,,,2006,Complete,Good,,SAMN08773042,ftp://ftp.bvbrc.org/genomes/562.46720/562.46720.fna
+562.46721,Escherichia coli strain 134,134,Cattle,cattle,,,2006,Complete,Good,,SAMN08773041,ftp://ftp.bvbrc.org/genomes/562.46721/562.46721.fna
+562.46722,Escherichia coli strain 133,133,Cattle,cattle,,,2006,Complete,Good,,SAMN08773040,ftp://ftp.bvbrc.org/genomes/562.46722/562.46722.fna
+562.46723,Escherichia coli strain 132,132,Cattle,cattle,,,2006,Complete,Good,,SAMN08773039,ftp://ftp.bvbrc.org/genomes/562.46723/562.46723.fna
+562.46724,Escherichia coli strain 130,130,Cattle,cattle,,,2006,Complete,Good,,SAMN08773037,ftp://ftp.bvbrc.org/genomes/562.46724/562.46724.fna
+562.46725,Escherichia coli strain 124,124,Cattle,cattle,,,2006,Complete,Good,,SAMN08773036,ftp://ftp.bvbrc.org/genomes/562.46725/562.46725.fna
+562.46726,Escherichia coli strain 123,123,Cattle,cattle,,,2006,Complete,Good,,SAMN08773035,ftp://ftp.bvbrc.org/genomes/562.46726/562.46726.fna
+562.46727,Escherichia coli strain 120,120,Cattle,cattle,,,2006,Complete,Good,,SAMN08773032,ftp://ftp.bvbrc.org/genomes/562.46727/562.46727.fna
+562.46728,Escherichia coli strain 117,117,Cattle,cattle,,,2006,Complete,Good,,SAMN08773029,ftp://ftp.bvbrc.org/genomes/562.46728/562.46728.fna
+562.46729,Escherichia coli strain 115,115,Cattle,cattle,,,2006,Complete,Good,,SAMN08773027,ftp://ftp.bvbrc.org/genomes/562.46729/562.46729.fna
+562.46730,Escherichia coli strain 116,116,Cattle,cattle,,,2006,Complete,Good,,SAMN08773028,ftp://ftp.bvbrc.org/genomes/562.46730/562.46730.fna
+562.46731,Escherichia coli strain 143,143,Cattle,cattle,,,2009,Complete,Good,,SAMN08773050,ftp://ftp.bvbrc.org/genomes/562.46731/562.46731.fna
+562.46732,Escherichia coli strain 142,142,Cattle,cattle,,,2009,Complete,Good,,SAMN08773049,ftp://ftp.bvbrc.org/genomes/562.46732/562.46732.fna
+562.46733,Escherichia coli strain 140,140,Cattle,cattle,,,2006,Complete,Good,,SAMN08773047,ftp://ftp.bvbrc.org/genomes/562.46733/562.46733.fna
+562.46734,Escherichia coli strain 139,139,Cattle,cattle,,,2006,Complete,Good,,SAMN08773046,ftp://ftp.bvbrc.org/genomes/562.46734/562.46734.fna
+562.46735,Escherichia coli strain 138,138,Cattle,cattle,,,2006,Complete,Good,,SAMN08773045,ftp://ftp.bvbrc.org/genomes/562.46735/562.46735.fna
+562.46736,Escherichia coli strain 131,131,Cattle,cattle,,,2006,Complete,Good,,SAMN08773038,ftp://ftp.bvbrc.org/genomes/562.46736/562.46736.fna
+562.46737,Escherichia coli strain 122,122,Cattle,cattle,,,2006,Complete,Good,,SAMN08773034,ftp://ftp.bvbrc.org/genomes/562.46737/562.46737.fna
+562.46738,Escherichia coli strain 121,121,Cattle,cattle,,,2006,Complete,Good,,SAMN08773033,ftp://ftp.bvbrc.org/genomes/562.46738/562.46738.fna
+562.46739,Escherichia coli strain 119,119,Cattle,cattle,,,2006,Complete,Good,,SAMN08773031,ftp://ftp.bvbrc.org/genomes/562.46739/562.46739.fna
+562.46740,Escherichia coli strain 118,118,Cattle,cattle,,,2006,Complete,Good,,SAMN08773030,ftp://ftp.bvbrc.org/genomes/562.46740/562.46740.fna
+562.46741,Escherichia coli strain 114,114,Cattle,cattle,,,2006,Complete,Good,,SAMN08773026,ftp://ftp.bvbrc.org/genomes/562.46741/562.46741.fna
+562.46742,Escherichia coli strain 112,112,Cattle,cattle,,,2003,Complete,Good,,SAMN08773024,ftp://ftp.bvbrc.org/genomes/562.46742/562.46742.fna
+562.46743,Escherichia coli strain 109,109,Cattle,cattle,,,2003,Complete,Good,,SAMN08773021,ftp://ftp.bvbrc.org/genomes/562.46743/562.46743.fna
+562.46744,Escherichia coli strain 108,108,Cattle,cattle,,,2003,Complete,Good,,SAMN08773020,ftp://ftp.bvbrc.org/genomes/562.46744/562.46744.fna
+562.46745,Escherichia coli strain 106,106,Cattle,cattle,,,2003,Complete,Good,,SAMN08773018,ftp://ftp.bvbrc.org/genomes/562.46745/562.46745.fna
+562.46746,Escherichia coli strain 105,105,Cattle,cattle,,,2003,Complete,Good,,SAMN08773017,ftp://ftp.bvbrc.org/genomes/562.46746/562.46746.fna
+562.46747,Escherichia coli strain 111,111,Cattle,cattle,,,2003,Complete,Good,,SAMN08773023,ftp://ftp.bvbrc.org/genomes/562.46747/562.46747.fna
+562.46748,Escherichia coli strain 113,113,Cattle,cattle,,,2006,Complete,Good,,SAMN08773025,ftp://ftp.bvbrc.org/genomes/562.46748/562.46748.fna
+562.46749,Escherichia coli strain 110,110,Cattle,cattle,,,2003,Complete,Good,,SAMN08773022,ftp://ftp.bvbrc.org/genomes/562.46749/562.46749.fna
+562.46750,Escherichia coli strain 107,107,Cattle,cattle,,,2003,Complete,Good,,SAMN08773019,ftp://ftp.bvbrc.org/genomes/562.46750/562.46750.fna
+562.51584,Escherichia coli strain ERL06-2497,ERL06-2497,Cattle,bovine,New Zealand,Oceania,,Complete,Good,,SAMN10177965,ftp://ftp.bvbrc.org/genomes/562.51584/562.51584.fna
+562.52633,Escherichia coli strain HB6 strain not applicable,,Cattle,cattle,USA,North America,2002,Complete,Good,,SAMN11633027,ftp://ftp.bvbrc.org/genomes/562.52633/562.52633.fna
+562.52634,Escherichia coli strain F1 E4 strain not applicable,,Cattle,cattle,USA,North America,2006,Complete,Good,,SAMN11633026,ftp://ftp.bvbrc.org/genomes/562.52634/562.52634.fna
+562.52635,Escherichia coli strain 21B8 strain not applicable,,Cattle,cattle,USA,North America,2002,Complete,Good,,SAMN11633025,ftp://ftp.bvbrc.org/genomes/562.52635/562.52635.fna
+562.52639,Escherichia coli strain CV261 strain not applicable,,Cattle,cattle,France,Europe,1996,Complete,Good,,SAMN11633021,ftp://ftp.bvbrc.org/genomes/562.52639/562.52639.fna
+562.52642,Escherichia coli strain CV267 strain not applicable,,Cattle,cattle,France,Europe,1996,WGS,Good,,SAMN11633018,ftp://ftp.bvbrc.org/genomes/562.52642/562.52642.fna
+562.5419,Escherichia coli CVM N41586PS,CVM N41586PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239650,SAMN03177690,ftp://ftp.bvbrc.org/genomes/562.5419/562.5419.fna
+562.5420,Escherichia coli CVM N41556PS,CVM N41556PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239649,SAMN03177689,ftp://ftp.bvbrc.org/genomes/562.5420/562.5420.fna
+562.5421,Escherichia coli CVM N41498PS,CVM N41498PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239648,SAMN03177688,ftp://ftp.bvbrc.org/genomes/562.5421/562.5421.fna
+562.5422,Escherichia coli CVM N38834PS,CVM N38834PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239647,SAMN03177687,ftp://ftp.bvbrc.org/genomes/562.5422/562.5422.fna
+562.5423,Escherichia coli CVM N38833PS,CVM N38833PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239646,SAMN03177686,ftp://ftp.bvbrc.org/genomes/562.5423/562.5423.fna
+562.5424,Escherichia coli CVM N38826PS,CVM N38826PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239645,SAMN03177685,ftp://ftp.bvbrc.org/genomes/562.5424/562.5424.fna
+562.5425,Escherichia coli CVM N38823PS,CVM N38823PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239644,SAMN03177684,ftp://ftp.bvbrc.org/genomes/562.5425/562.5425.fna
+562.5426,Escherichia coli CVM N38795PS,CVM N38795PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239642,SAMN03177682,ftp://ftp.bvbrc.org/genomes/562.5426/562.5426.fna
+562.5427,Escherichia coli CVM N38733PS,CVM N38733PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239641,SAMN03177681,ftp://ftp.bvbrc.org/genomes/562.5427/562.5427.fna
+562.5428,Escherichia coli CVM N38663PS,CVM N38663PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239640,SAMN03177680,ftp://ftp.bvbrc.org/genomes/562.5428/562.5428.fna
+562.5429,Escherichia coli CVM N37067PS,CVM N37067PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239636,SAMN03177676,ftp://ftp.bvbrc.org/genomes/562.5429/562.5429.fna
+562.5430,Escherichia coli CVM N37059PS,CVM N37059PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239635,SAMN03177675,ftp://ftp.bvbrc.org/genomes/562.5430/562.5430.fna
+562.5431,Escherichia coli CVM N36963PS,CVM N36963PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239634,SAMN03177674,ftp://ftp.bvbrc.org/genomes/562.5431/562.5431.fna
+562.5432,Escherichia coli CVM N36918PS,CVM N36918PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239633,SAMN03177673,ftp://ftp.bvbrc.org/genomes/562.5432/562.5432.fna
+562.5433,Escherichia coli CVM N36903PS,CVM N36903PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239632,SAMN03177672,ftp://ftp.bvbrc.org/genomes/562.5433/562.5433.fna
+562.5434,Escherichia coli CVM N36837PS,CVM N36837PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239631,SAMN03177671,ftp://ftp.bvbrc.org/genomes/562.5434/562.5434.fna
+562.5435,Escherichia coli CVM N36834PS,CVM N36834PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239630,SAMN03177670,ftp://ftp.bvbrc.org/genomes/562.5435/562.5435.fna
+562.5436,Escherichia coli CVM N36620PS,CVM N36620PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239629,SAMN03177669,ftp://ftp.bvbrc.org/genomes/562.5436/562.5436.fna
+562.5437,Escherichia coli CVM N36613PS,CVM N36613PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239628,SAMN03177668,ftp://ftp.bvbrc.org/genomes/562.5437/562.5437.fna
+562.5438,Escherichia coli CVM N36609PS,CVM N36609PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239627,SAMN03177667,ftp://ftp.bvbrc.org/genomes/562.5438/562.5438.fna
+562.5439,Escherichia coli CVM N36404PS,CVM N36404PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239625,SAMN03177665,ftp://ftp.bvbrc.org/genomes/562.5439/562.5439.fna
+562.5440,Escherichia coli CVM N36401PS,CVM N36401PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239624,SAMN03177664,ftp://ftp.bvbrc.org/genomes/562.5440/562.5440.fna
+562.5441,Escherichia coli CVM N36400PS,CVM N36400PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239623,SAMN03177663,ftp://ftp.bvbrc.org/genomes/562.5441/562.5441.fna
+562.5442,Escherichia coli CVM N36396PS,CVM N36396PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239622,SAMN03177662,ftp://ftp.bvbrc.org/genomes/562.5442/562.5442.fna
+562.5443,Escherichia coli CVM N36393PS,CVM N36393PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239621,SAMN03177661,ftp://ftp.bvbrc.org/genomes/562.5443/562.5443.fna
+562.5444,Escherichia coli CVM N36312PS,CVM N36312PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239620,SAMN03177660,ftp://ftp.bvbrc.org/genomes/562.5444/562.5444.fna
+562.5445,Escherichia coli CVM N36225PS,CVM N36225PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239619,SAMN03177659,ftp://ftp.bvbrc.org/genomes/562.5445/562.5445.fna
+562.5446,Escherichia coli CVM N36204PS,CVM N36204PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239617,SAMN03177657,ftp://ftp.bvbrc.org/genomes/562.5446/562.5446.fna
+562.5447,Escherichia coli CVM N36158PS,CVM N36158PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239616,SAMN03177656,ftp://ftp.bvbrc.org/genomes/562.5447/562.5447.fna
+562.5448,Escherichia coli CVM N36093PS,CVM N36093PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239613,SAMN03177653,ftp://ftp.bvbrc.org/genomes/562.5448/562.5448.fna
+562.5449,Escherichia coli CVM N34562PS,CVM N34562PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239609,SAMN03177649,ftp://ftp.bvbrc.org/genomes/562.5449/562.5449.fna
+562.5450,Escherichia coli CVM N34557PS,CVM N34557PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239608,SAMN03177648,ftp://ftp.bvbrc.org/genomes/562.5450/562.5450.fna
+562.5451,Escherichia coli CVM N34543PS,CVM N34543PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239607,SAMN03177647,ftp://ftp.bvbrc.org/genomes/562.5451/562.5451.fna
+562.5452,Escherichia coli CVM N34352PS,CVM N34352PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239606,SAMN03177646,ftp://ftp.bvbrc.org/genomes/562.5452/562.5452.fna
+562.5453,Escherichia coli CVM N34351PS,CVM N34351PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239605,SAMN03177645,ftp://ftp.bvbrc.org/genomes/562.5453/562.5453.fna
+562.5454,Escherichia coli CVM N34322PS,CVM N34322PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239604,SAMN03177644,ftp://ftp.bvbrc.org/genomes/562.5454/562.5454.fna
+562.5455,Escherichia coli CVM N34077PS,CVM N34077PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239600,SAMN03177640,ftp://ftp.bvbrc.org/genomes/562.5455/562.5455.fna
+562.5456,Escherichia coli CVM N34054PS,CVM N34054PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239599,SAMN03177639,ftp://ftp.bvbrc.org/genomes/562.5456/562.5456.fna
+562.5457,Escherichia coli CVM N33922PS,CVM N33922PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239597,SAMN03177637,ftp://ftp.bvbrc.org/genomes/562.5457/562.5457.fna
+562.5458,Escherichia coli CVM N33849PS,CVM N33849PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239595,SAMN03177635,ftp://ftp.bvbrc.org/genomes/562.5458/562.5458.fna
+562.5459,Escherichia coli CVM N33806PS,CVM N33806PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239593,SAMN03177633,ftp://ftp.bvbrc.org/genomes/562.5459/562.5459.fna
+562.5460,Escherichia coli CVM N33804PS,CVM N33804PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239592,SAMN03177632,ftp://ftp.bvbrc.org/genomes/562.5460/562.5460.fna
+562.5461,Escherichia coli CVM N33742PS,CVM N33742PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239591,SAMN03177631,ftp://ftp.bvbrc.org/genomes/562.5461/562.5461.fna
+562.5462,Escherichia coli CVM N33719PS,CVM N33719PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239589,SAMN03177629,ftp://ftp.bvbrc.org/genomes/562.5462/562.5462.fna
+562.5463,Escherichia coli CVM N33707PS,CVM N33707PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239588,SAMN03177628,ftp://ftp.bvbrc.org/genomes/562.5463/562.5463.fna
+562.5464,Escherichia coli CVM N33687PS,CVM N33687PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239587,SAMN03177627,ftp://ftp.bvbrc.org/genomes/562.5464/562.5464.fna
+562.5465,Escherichia coli CVM N33651PS,CVM N33651PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239585,SAMN03177625,ftp://ftp.bvbrc.org/genomes/562.5465/562.5465.fna
+562.5466,Escherichia coli CVM N33640PS,CVM N33640PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239584,SAMN03177624,ftp://ftp.bvbrc.org/genomes/562.5466/562.5466.fna
+562.5467,Escherichia coli CVM N33633PS,CVM N33633PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239583,SAMN03177623,ftp://ftp.bvbrc.org/genomes/562.5467/562.5467.fna
+562.5468,Escherichia coli CVM N33601PS,CVM N33601PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239581,SAMN03177621,ftp://ftp.bvbrc.org/genomes/562.5468/562.5468.fna
+562.5469,Escherichia coli CVM N33561PS,CVM N33561PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239578,SAMN03177619,ftp://ftp.bvbrc.org/genomes/562.5469/562.5469.fna
+562.5470,Escherichia coli CVM N33552PS,CVM N33552PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239577,SAMN03177617,ftp://ftp.bvbrc.org/genomes/562.5470/562.5470.fna
+562.5471,Escherichia coli CVM N33443PS,CVM N33443PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239576,SAMN03177616,ftp://ftp.bvbrc.org/genomes/562.5471/562.5471.fna
+562.5671,Escherichia coli CVM N38796PS,CVM N38796PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239643,SAMN03177683,ftp://ftp.bvbrc.org/genomes/562.5671/562.5671.fna
+562.5676,Escherichia coli CVM N38428PS,CVM N38428PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239639,SAMN03177679,ftp://ftp.bvbrc.org/genomes/562.5676/562.5676.fna
+562.5681,Escherichia coli CVM N38381PS,CVM N38381PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239638,SAMN03177678,ftp://ftp.bvbrc.org/genomes/562.5681/562.5681.fna
+562.56853,Escherichia coli strain 512-16,512-16,Cattle,cattle,Germany,,2012,WGS,Good,ERS2025493,SAMEA104407551,ftp://ftp.bvbrc.org/genomes/562.56853/562.56853.fna
+562.5686,Escherichia coli CVM N37069PS,CVM N37069PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239637,SAMN03177677,ftp://ftp.bvbrc.org/genomes/562.5686/562.5686.fna
+562.56877,Escherichia coli strain 9-16,9-16,Cattle,cattle,Germany,,2014,WGS,Good,ERS2025519,SAMEA104407577,ftp://ftp.bvbrc.org/genomes/562.56877/562.56877.fna
+562.5689,Escherichia coli CVM N36601PS,CVM N36601PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239626,SAMN03177666,ftp://ftp.bvbrc.org/genomes/562.5689/562.5689.fna
+562.5690,Escherichia coli CVM N36210PS,CVM N36210PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239618,SAMN03177658,ftp://ftp.bvbrc.org/genomes/562.5690/562.5690.fna
+562.5691,Escherichia coli CVM N36113PS,CVM N36113PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239615,SAMN03177655,ftp://ftp.bvbrc.org/genomes/562.5691/562.5691.fna
+562.5692,Escherichia coli CVM N36099PS,CVM N36099PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239614,SAMN03177654,ftp://ftp.bvbrc.org/genomes/562.5692/562.5692.fna
+562.5693,Escherichia coli CVM N35912PS,CVM N35912PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239612,SAMN03177652,ftp://ftp.bvbrc.org/genomes/562.5693/562.5693.fna
+562.5694,Escherichia coli CVM N34577PS,CVM N34577PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239611,SAMN03177651,ftp://ftp.bvbrc.org/genomes/562.5694/562.5694.fna
+562.5695,Escherichia coli CVM N34564PS,CVM N34564PS,Cattle,cattle,USA,,2012,WGS,Good,SRR2239610,SAMN03177650,ftp://ftp.bvbrc.org/genomes/562.5695/562.5695.fna
+562.5696,Escherichia coli CVM N34228PS,CVM N34228PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239603,SAMN03177643,ftp://ftp.bvbrc.org/genomes/562.5696/562.5696.fna
+562.5697,Escherichia coli CVM N34152PS,CVM N34152PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239602,SAMN03177642,ftp://ftp.bvbrc.org/genomes/562.5697/562.5697.fna
+562.5698,Escherichia coli CVM N33978PS,CVM N33978PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239598,SAMN03177638,ftp://ftp.bvbrc.org/genomes/562.5698/562.5698.fna
+562.5699,Escherichia coli CVM N33857PS,CVM N33857PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239596,SAMN03177636,ftp://ftp.bvbrc.org/genomes/562.5699/562.5699.fna
+562.5700,Escherichia coli CVM N33825PS,CVM N33825PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239594,SAMN03177634,ftp://ftp.bvbrc.org/genomes/562.5700/562.5700.fna
+562.5701,Escherichia coli CVM N33720PS,CVM N33720PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239590,SAMN03177630,ftp://ftp.bvbrc.org/genomes/562.5701/562.5701.fna
+562.5702,Escherichia coli CVM N33653PS,CVM N33653PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239586,SAMN03177626,ftp://ftp.bvbrc.org/genomes/562.5702/562.5702.fna
+562.5703,Escherichia coli CVM N33624PS,CVM N33624PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239582,SAMN03177622,ftp://ftp.bvbrc.org/genomes/562.5703/562.5703.fna
+562.5704,Escherichia coli CVM N33591PS,CVM N33591PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239580,SAMN03177620,ftp://ftp.bvbrc.org/genomes/562.5704/562.5704.fna
+562.5705,Escherichia coli CVM N33574PS,CVM N33574PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239579,SAMN03177618,ftp://ftp.bvbrc.org/genomes/562.5705/562.5705.fna
+562.5706,Escherichia coli CVM N33429PS,CVM N33429PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239575,SAMN03177615,ftp://ftp.bvbrc.org/genomes/562.5706/562.5706.fna
+562.5708,Escherichia coli CVM N34086PS,CVM N34086PS,Cattle,cattle,USA,,2011,WGS,Good,SRR2239601,SAMN03177641,ftp://ftp.bvbrc.org/genomes/562.5708/562.5708.fna
+562.59208,Escherichia coli strain UFMG-H10,UFMG-H10,Zebu cattle,urine,Brazil,South America,2019,WGS,Good,,SAMN14470515,ftp://ftp.bvbrc.org/genomes/562.59208/562.59208.fna
+562.59209,Escherichia coli strain UFMG-H6A,UFMG-H6A,Zebu cattle,urine,Brazil,South America,2019,WGS,Good,,SAMN14470510,ftp://ftp.bvbrc.org/genomes/562.59209/562.59209.fna
+562.59210,Escherichia coli strain UFMG-H7C,UFMG-H7C,Zebu cattle,urine,Brazil,South America,2019,WGS,Good,,SAMN14486423,ftp://ftp.bvbrc.org/genomes/562.59210/562.59210.fna
+562.59211,Escherichia coli strain UFMG-H9,UFMG-H9,Zebu cattle,urine,Brazil,South America,2019,WGS,Good,,SAMN14470514,ftp://ftp.bvbrc.org/genomes/562.59211/562.59211.fna
+562.59212,Escherichia coli strain UFMG-H7A,UFMG-H7A,Zebu cattle,urine,Brazil,South America,2019,WGS,Good,,SAMN14470512,ftp://ftp.bvbrc.org/genomes/562.59212/562.59212.fna
+562.62845,Escherichia coli strain EH3160,EH3160,Cattle,feces,Belgium,Europe,2018,WGS,Good,,SAMN14087151,ftp://ftp.bvbrc.org/genomes/562.62845/562.62845.fna
+562.62847,Escherichia coli strain EH3338,EH3338,Cattle,feces,Belgium,Europe,2018,WGS,Good,,SAMN14087161,ftp://ftp.bvbrc.org/genomes/562.62847/562.62847.fna
+562.62848,Escherichia coli strain EH3155,EH3155,Cattle,feces,Belgium,Europe,2018,WGS,Good,,SAMN14087149,ftp://ftp.bvbrc.org/genomes/562.62848/562.62848.fna
+562.62849,Escherichia coli strain EH3320,EH3320,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14087146,ftp://ftp.bvbrc.org/genomes/562.62849/562.62849.fna
+562.62850,Escherichia coli strain EH3154,EH3154,Cattle,feces,Belgium,Europe,2018,WGS,Good,,SAMN14087147,ftp://ftp.bvbrc.org/genomes/562.62850/562.62850.fna
+562.62851,Escherichia coli strain EH3315,EH3315,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14087040,ftp://ftp.bvbrc.org/genomes/562.62851/562.62851.fna
+562.62852,Escherichia coli strain EH3317,EH3317,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14087041,ftp://ftp.bvbrc.org/genomes/562.62852/562.62852.fna
+562.62853,Escherichia coli strain EH2883,EH2883,Cattle,feces,Belgium,Europe,1987,WGS,Good,,SAMN13876258,ftp://ftp.bvbrc.org/genomes/562.62853/562.62853.fna
+562.62854,Escherichia coli strain EH3319,EH3319,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14087012,ftp://ftp.bvbrc.org/genomes/562.62854/562.62854.fna
+562.62855,Escherichia coli strain EH2882,EH2882,Cattle,feces,Belgium,Europe,1987,WGS,Good,,SAMN13876256,ftp://ftp.bvbrc.org/genomes/562.62855/562.62855.fna
+562.62856,Escherichia coli strain EH3322,EH3322,Cattle,feces,Belgium,Europe,2018,WGS,Good,,SAMN14087013,ftp://ftp.bvbrc.org/genomes/562.62856/562.62856.fna
+562.62857,Escherichia coli strain EH3311,EH3311,Cattle,feces,Belgium,Europe,2016,WGS,Good,,SAMN14087039,ftp://ftp.bvbrc.org/genomes/562.62857/562.62857.fna
+562.62858,Escherichia coli strain EH3307,EH3307,Cattle,feces,Belgium,Europe,2016,WGS,Good,,SAMN14087032,ftp://ftp.bvbrc.org/genomes/562.62858/562.62858.fna
+562.62860,Escherichia coli strain EH3310,EH3310,Cattle,feces,Belgium,Europe,2016,WGS,Good,,SAMN14087033,ftp://ftp.bvbrc.org/genomes/562.62860/562.62860.fna
+562.62861,Escherichia coli strain EH3318,EH3318,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14087011,ftp://ftp.bvbrc.org/genomes/562.62861/562.62861.fna
+562.62874,Escherichia coli strain EH3313,EH3313,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14087009,ftp://ftp.bvbrc.org/genomes/562.62874/562.62874.fna
+562.62875,Escherichia coli strain EH3314,EH3314,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14087010,ftp://ftp.bvbrc.org/genomes/562.62875/562.62875.fna
+562.62876,Escherichia coli strain EH3312,EH3312,Cattle,feces,Belgium,Europe,2017,WGS,Good,,SAMN14086995,ftp://ftp.bvbrc.org/genomes/562.62876/562.62876.fna
+562.62877,Escherichia coli strain EH3309,EH3309,Cattle,feces,Belgium,Europe,2016,WGS,Good,,SAMN14086270,ftp://ftp.bvbrc.org/genomes/562.62877/562.62877.fna
+562.62878,Escherichia coli strain EH3308,EH3308,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086269,ftp://ftp.bvbrc.org/genomes/562.62878/562.62878.fna
+562.62879,Escherichia coli strain EH2848,EH2848,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN13876249,ftp://ftp.bvbrc.org/genomes/562.62879/562.62879.fna
+562.62880,Escherichia coli strain EH3299,EH3299,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086249,ftp://ftp.bvbrc.org/genomes/562.62880/562.62880.fna
+562.62881,Escherichia coli strain EH2849,EH2849,Cattle,feces,Belgium,Europe,2014,WGS,Good,,SAMN14087589,ftp://ftp.bvbrc.org/genomes/562.62881/562.62881.fna
+562.62882,Escherichia coli strain EH3300,EH3300,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086250,ftp://ftp.bvbrc.org/genomes/562.62882/562.62882.fna
+562.62883,Escherichia coli strain EH3303,EH3303,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086255,ftp://ftp.bvbrc.org/genomes/562.62883/562.62883.fna
+562.62884,Escherichia coli strain EH3301,EH3301,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086251,ftp://ftp.bvbrc.org/genomes/562.62884/562.62884.fna
+562.62885,Escherichia coli strain EH3306,EH3306,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086268,ftp://ftp.bvbrc.org/genomes/562.62885/562.62885.fna
+562.62886,Escherichia coli strain EH3304,EH3304,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086265,ftp://ftp.bvbrc.org/genomes/562.62886/562.62886.fna
+562.62887,Escherichia coli strain EH3305,EH3305,Cattle,feces,Belgium,Europe,2015,WGS,Good,,SAMN14086266,ftp://ftp.bvbrc.org/genomes/562.62887/562.62887.fna
+562.62888,Escherichia coli strain EH2845,EH2845,Cattle,feces,Belgium,Europe,2012,WGS,Good,,SAMN13876235,ftp://ftp.bvbrc.org/genomes/562.62888/562.62888.fna
+562.62889,Escherichia coli strain EH2846,EH2846,Cattle,feces,Belgium,Europe,2010,WGS,Good,,SAMN13876234,ftp://ftp.bvbrc.org/genomes/562.62889/562.62889.fna
+562.62890,Escherichia coli strain EH2851,EH2851,Cattle,feces,Belgium,Europe,2009,WGS,Good,,SAMN13876233,ftp://ftp.bvbrc.org/genomes/562.62890/562.62890.fna
+562.62891,Escherichia coli strain EH2850,EH2850,Cattle,feces,Belgium,Europe,2009,WGS,Good,,SAMN13876229,ftp://ftp.bvbrc.org/genomes/562.62891/562.62891.fna
+562.67286,Escherichia coli strain EC_1494,EC_1494,Cattle,,USA,North America,,WGS,Good,,SAMN16454173,ftp://ftp.bvbrc.org/genomes/562.67286/562.67286.fna
+562.112329,Escherichia coli 933,933,Cattle,intestine contents,Russia,Europe,2022,WGS,Good,,SAMN31185483,ftp://ftp.bvbrc.org/genomes/562.112329/562.112329.fna
+562.112395,Escherichia coli CD13,CD13,Zebu cattle,,India,Asia,2020,WGS,Good,,SAMN31310212,ftp://ftp.bvbrc.org/genomes/562.112395/562.112395.fna
+562.112397,Escherichia coli C13,C13,Zebu cattle,,India,Asia,2020,WGS,Good,,SAMN31310211,ftp://ftp.bvbrc.org/genomes/562.112397/562.112397.fna
+562.114678,Escherichia coli SMN197SH3,SMN197SH3,Cattle,cattle,Canada,North America,2004,Complete,Good,,SAMN07767837,ftp://ftp.bvbrc.org/genomes/562.114678/562.114678.fna
+562.114679,Escherichia coli SMN152SH1,SMN152SH1,Cattle,cattle,USA,North America,2004,Complete,Good,,SAMN07806871,ftp://ftp.bvbrc.org/genomes/562.114679/562.114679.fna
+562.114681,Escherichia coli SMN013SH2,SMN013SH2,Cattle,cattle,USA,North America,2004,Complete,Good,,SAMN07716515,ftp://ftp.bvbrc.org/genomes/562.114681/562.114681.fna
+562.134968,Escherichia coli BB6d,BB6d,Cattle,feces,Brazil,South America,2015,WGS,Good,,SAMN30195842,ftp://ftp.bvbrc.org/genomes/562.134968/562.134968.fna
+562.137430,Escherichia coli BB1d,BB1d,Cattle,feces,Brazil,South America,2015,WGS,Good,,SAMN30195841,ftp://ftp.bvbrc.org/genomes/562.137430/562.137430.fna
+562.138840,Escherichia coli W24,W24,Cattle,Anal swab,China,Asia,2016,Complete,Good,,SAMN38703811,ftp://ftp.bvbrc.org/genomes/562.138840/562.138840.fna
+562.202604,Escherichia coli PNUSAE012007,PNUSAE012007,Cattle,,USA,North America,2017,WGS,Good,,SAMN08407839,ftp://ftp.bvbrc.org/genomes/562.202604/562.202604.fna
+562.204734,Escherichia coli PNUSAE007469,PNUSAE007469,Cattle,,USA,North America,2017,WGS,Good,,SAMN07617823,ftp://ftp.bvbrc.org/genomes/562.204734/562.204734.fna
+562.204751,Escherichia coli PNUSAE007470,PNUSAE007470,Cattle,,USA,North America,2017,WGS,Good,,SAMN07617824,ftp://ftp.bvbrc.org/genomes/562.204751/562.204751.fna
+562.206795,Escherichia coli PNUSAE006286,PNUSAE006286,Cattle,feces,USA,North America,2006,WGS,Good,,SAMN06563299,ftp://ftp.bvbrc.org/genomes/562.206795/562.206795.fna
