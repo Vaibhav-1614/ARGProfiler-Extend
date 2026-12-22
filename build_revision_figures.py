@@ -188,6 +188,57 @@ def fig7_leakage():
     save(fig, "figure7_R1.png")
 
 
+def fig1_pipeline():
+    """Pipeline diagram with the revised wording (day 1 / day 11, grouped folds, nested selection)."""
+    from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
+    navy = "#1F3864"
+    fig, ax = plt.subplots(figsize=(W2, 110 * MM))
+    ax.set_xlim(0, 180); ax.set_ylim(0, 110); ax.axis("off")
+
+    def box(x, y, w, h, title, body, fc="#EFF3F9", ec=navy, tsize=8.0, bsize=7.0):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.8", fc=fc, ec=ec, lw=1.1))
+        ax.text(x + w / 2, y + h - 4, title, ha="center", va="top", fontsize=tsize,
+                fontweight="bold", color="#222222")
+        ax.text(x + w / 2, y + h / 2 - 4, body, ha="center", va="center", fontsize=bsize,
+                color="#333333", linespacing=1.25)
+
+    def arrow(x0, y0, x1, y1, color=navy):
+        ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=9,
+                                     lw=1.1, color=color, shrinkA=0, shrinkB=0))
+
+    box(3, 84, 52, 23, "Input sequence", "shotgun metagenomes, or\nisolate reads / assemblies")
+    box(63, 84, 52, 23, "ARGProfiler / KMA", "alignment to PanRes\n(14,078 ARGs); .res, .mapstat")
+    box(123, 84, 54, 23, "Bridge extraction", "\u226595% template coverage;\nfragment counts; drug class")
+    arrow(55, 95.5, 63, 95.5); arrow(115, 95.5, 123, 95.5)
+
+    ax.text(45, 77, "Branch A: longitudinal metagenomes\n(PRJNA309291, 30 animals)",
+            fontsize=7.5, fontweight="bold", color=GREEN, va="top", ha="center", linespacing=1.2)
+    box(3, 42, 40, 24, "Abundance features", "class totals, diversity;\ngene abundance (log1p)",
+        fc="#E8F2EA", ec=GREEN, tsize=7, bsize=6.3)
+    box(47, 42, 40, 24, "Design-aware labels", "animal \u00d7 sampling day;\npaired change\n(day 11 \u2212 day 1)",
+        fc="#E8F2EA", ec=GREEN, tsize=7, bsize=6.3)
+    arrow(43, 54, 47, 54, GREEN)
+    arrow(140, 84, 45, 78.5, GREEN)
+
+    ax.text(135, 77, "Branch B: phenotyped isolates\n(PRJNA266657, 76 strains)",
+            fontsize=7.5, fontweight="bold", color=PURPLE, va="top", ha="center", linespacing=1.2)
+    box(93, 42, 40, 24, "Presence / absence", "one genome per row;\nabundance not used",
+        fc="#EFEAF5", ec=PURPLE, tsize=7, bsize=6.3)
+    box(137, 42, 40, 24, "Laboratory AST labels", "MIC \u2192 R/S (CLSI, NARMS);\nstrain deduplication",
+        fc="#EFEAF5", ec=PURPLE, tsize=7, bsize=6.3)
+    arrow(133, 54, 137, 54, PURPLE)
+    arrow(160, 84, 135, 78.5, PURPLE)
+
+    box(30, 3, 120, 28, "Machine-learning runner",
+        "in-fold variance filter and scaling; logistic regression, XGBoost, LightGBM;\n"
+        "repeated stratified k-fold grouped by animal or strain;\n"
+        "classifier chosen in training folds; permutation test;\n"
+        "balanced accuracy, ROC-AUC, confusion matrix",
+        fc="#FDF3EC", ec=ORANGE, bsize=6.6)
+    arrow(45, 42, 70, 31, ORANGE); arrow(135, 42, 110, 31, ORANGE)
+    save(fig, "figure1_R1.png")
+
+
 if __name__ == "__main__":
-    for fn in [fig2_composition, fig3_schemes, fig4_prepost, fig6_isolates, fig7_leakage]:
+    for fn in [fig1_pipeline, fig2_composition, fig3_schemes, fig4_prepost, fig6_isolates, fig7_leakage]:
         fn()

@@ -133,7 +133,7 @@ python revision_analyses.py --only M1 I5     # selected blocks
 
 ```bash
 python build_frontiers_figures.py            # -> frontiers_manuscript/figures/figure1-7.png
-python build_revision_figures.py             # -> figure2_R1, 3_R1, 4_R1, 6_R1, 7_R1
+python build_revision_figures.py             # -> figure1_R1, 2_R1, 3_R1, 4_R1, 6_R1, 7_R1
 ```
 
 ## Notes

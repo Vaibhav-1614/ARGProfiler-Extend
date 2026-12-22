@@ -69,6 +69,24 @@ def parse_args() -> argparse.Namespace:
         help="Minimum Template_Coverage percent to keep a hit (default: 95).",
     )
     parser.add_argument(
+        "--min_identity",
+        type=float,
+        default=0.0,
+        help="Minimum Template_Identity percent to keep a hit (default: 0, no filter).",
+    )
+    parser.add_argument(
+        "--min_depth",
+        type=float,
+        default=0.0,
+        help="Minimum KMA Depth to keep a hit (default: 0, no filter).",
+    )
+    parser.add_argument(
+        "--max_p_value",
+        type=float,
+        default=1.0,
+        help="Maximum KMA p_value to keep a hit (default: 1, no filter).",
+    )
+    parser.add_argument(
         "--force",
         action="store_true",
         help="Overwrite existing gene_summary.tsv files.",
@@ -139,7 +157,8 @@ def parse_panres_res(res_path: Path) -> pd.DataFrame:
         return pd.DataFrame(columns=RES_COLUMNS)
 
     df = pd.DataFrame(rows, columns=RES_COLUMNS)
-    for col in ["Score", "Template_Coverage", "Query_Identity", "Depth", "q_value"]:
+    for col in ["Score", "Template_Identity", "Template_Coverage", "Query_Identity", "Depth",
+                "q_value", "p_value"]:
         df[col] = pd.to_numeric(df[col], errors="coerce")
     return df
 
@@ -184,8 +203,19 @@ def build_gene_summary(
     mapstat_df: pd.DataFrame,
     ann_df: pd.DataFrame,
     min_coverage: float,
+    min_identity: float = 0.0,
+    min_depth: float = 0.0,
+    max_p_value: float = 1.0,
 ) -> pd.DataFrame:
-    filtered = res_df[res_df["Template_Coverage"] >= min_coverage].copy()
+    keep = res_df["Template_Coverage"] >= min_coverage
+    # Optional stricter detection criteria; the defaults leave the coverage rule as the only filter.
+    if min_identity > 0:
+        keep &= res_df["Template_Identity"] >= min_identity
+    if min_depth > 0:
+        keep &= res_df["Depth"] >= min_depth
+    if max_p_value < 1:
+        keep &= res_df["p_value"] <= max_p_value
+    filtered = res_df[keep].copy()
     if filtered.empty:
         return empty_summary()
 
@@ -267,6 +297,9 @@ def main() -> None:
             mapstat_df=mapstat_df,
             ann_df=ann_df,
             min_coverage=args.min_coverage,
+            min_identity=args.min_identity,
+            min_depth=args.min_depth,
+            max_p_value=args.max_p_value,
         )
 
         if summary.empty:
