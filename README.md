@@ -50,7 +50,7 @@ public and are **not** included (about 1 GB):
 Only these two KMA file types are read by the pipeline; BAM/VCF/matrix files were
 omitted to keep the repository small. To regenerate them from raw data, use
 `download_cattle_ecoli_sra.py`, `download_bvbrc_assemblies.py`, ARGProfiler, and
-`run_kma_assemblies.sh` with PanRes v1.0.1 (doi:10.5281/zenodo.8055115).
+`run_kma_assemblies.sh` with PanRes v1.0.1 (doi:10.5281/zenodo.10091602).
 
 ## Reproducing the results
 
@@ -153,5 +153,5 @@ python build_revision_figures.py             # -> figure1_R1, 2_R1, 3_R1, 4_R1, 
   doi:10.3389/fmicb.2018.01715).
 * Isolates: NCBI BioProject PRJNA266657 (Tyson et al., 2015, *J Antimicrob Chemother*);
   laboratory MICs from BV-BRC (https://www.bv-brc.org).
-* Resistance genes: PanRes v1.0.1 (doi:10.5281/zenodo.8055115); `panres_annotations.tsv`
+* Resistance genes: PanRes v1.0.1 (doi:10.5281/zenodo.10091602); `panres_annotations.tsv`
   is the annotation table distributed with PanRes.
